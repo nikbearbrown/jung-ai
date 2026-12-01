@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" width="1584" height="396">
+<title>The header with the corner the profile photo covers marked.</title>
+<rect width="1584" height="396" fill="#FAF7F2"/>
+<line x1="40.00" y1="368.00" x2="1544.00" y2="368.00" stroke="#D9D6CF" stroke-width="1.00"/>
+<g transform="translate(40 28) scale(0.5)">
+<line x1="60.00" y1="44.00" x2="60.00" y2="24.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="46.14" x2="78.00" y2="28.82" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="52.00" x2="91.18" y2="42.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="76.00" y1="60.00" x2="96.00" y2="60.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="68.00" x2="91.18" y2="78.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="73.86" x2="87.00" y2="106.77" stroke="#8C1D18" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="60.00" y1="76.00" x2="60.00" y2="96.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="73.86" x2="42.00" y2="91.18" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="68.00" x2="28.82" y2="78.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="44.00" y1="60.00" x2="14.00" y2="60.00" stroke="#1F4E79" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="52.00" x2="28.82" y2="42.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="46.14" x2="42.00" y2="28.82" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<text x="140" y="82" font-size="64" font-weight="600" fill="#1C1C1C" letter-spacing="-0.5" font-family="Source Serif 4, Georgia, serif">Jung<tspan dx="14.08" fill="#8C1D18">AI</tspan></text>
+</g>
+<text x="500.0" y="186.0" font-size="46" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Know who your brand sounds like.</text>
+<line x1="500.00" y1="208.00" x2="596.00" y2="208.00" stroke="#8C1D18" stroke-width="4.00"/>
+<text x="500.0" y="254.2" font-size="22" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Archetype detection for brand copy.</text>
+<line x1="1436.00" y1="162.80" x2="1436.00" y2="118.80" stroke="#1C1C1C" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1453.60" y1="167.52" x2="1475.60" y2="129.41" stroke="#1C1C1C" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1466.48" y1="180.40" x2="1504.59" y2="158.40" stroke="#1C1C1C" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1471.20" y1="198.00" x2="1515.20" y2="198.00" stroke="#1C1C1C" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1466.48" y1="215.60" x2="1504.59" y2="237.60" stroke="#1C1C1C" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1453.60" y1="228.48" x2="1495.40" y2="300.88" stroke="#8C1D18" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1436.00" y1="233.20" x2="1436.00" y2="277.20" stroke="#1C1C1C" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1418.40" y1="228.48" x2="1396.40" y2="266.59" stroke="#1C1C1C" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1405.52" y1="215.60" x2="1367.41" y2="237.60" stroke="#1C1C1C" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1400.80" y1="198.00" x2="1334.80" y2="198.00" stroke="#1F4E79" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1405.52" y1="180.40" x2="1367.41" y2="158.40" stroke="#1C1C1C" stroke-width="15.40" stroke-linecap="round"/>
+<line x1="1418.40" y1="167.52" x2="1396.40" y2="129.41" stroke="#1C1C1C" stroke-width="15.40" stroke-linecap="round"/>
+<rect x="0" y="150" width="460" height="246" fill="#1C1C1C" fill-opacity="0.10" stroke="#1C1C1C" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="20.0" y="356.0" font-size="13" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Kept clear for the profile photo (estimate)</text>
+</svg>

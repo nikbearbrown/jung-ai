@@ -1,0 +1,1 @@
+{"schema_version":"1.0","run_id":"smoke-too-short","status":"too_short","error":"Input check: the copy has 3 words and the minimum is 20.","input":{"copy":"Just do it.","whose_brand":"organization","copy_type":"ad","intended_archetype":"Hero"},"extractor":{"word_count":3,"enough_signal":false,"evidence":[]},"scorer":null,"coach":null}

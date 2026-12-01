@@ -1,0 +1,177 @@
+{
+  "id": "jungAiCollectCopy01",
+  "name": "jung-ai-collect-copy",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "start",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "executeOnce": true,
+        "command": "cd \"$JUNG_A3_DIR\" && python3 scripts/collect.py home_page"
+      },
+      "id": "source-1-brand-home-pages",
+      "name": "Source 1: brand home pages",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        220,
+        0
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "executeOnce": true,
+        "command": "cd \"$JUNG_A3_DIR\" && python3 scripts/collect.py app_store"
+      },
+      "id": "source-2-app-store-listings",
+      "name": "Source 2: App Store listings",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        440,
+        0
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "executeOnce": true,
+        "command": "cd \"$JUNG_A3_DIR\" && python3 scripts/collect.py rss_feed"
+      },
+      "id": "source-3-brand-rss-feeds",
+      "name": "Source 3: brand RSS feeds",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        660,
+        0
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Read the one-line JSON summary each source printed. A source that crashed, timed out or\n// returned nothing is reported as \"Source unavailable\" and the run carries on with the rest.\nconst names = ['Source 1: brand home pages', 'Source 2: App Store listings', 'Source 3: brand RSS feeds'];\nconst sources = [];\nfor (const n of names) {\n  let s;\n  try {\n    const out = $(n).first().json;\n    s = JSON.parse(String(out.stdout || '').trim().split('\\n').pop());\n  } catch (e) {\n    s = { source: n, status: 'unavailable', message: 'Source unavailable: ' + e.message, records: 0 };\n  }\n  sources.push(s);\n}\nconst available = sources.filter(s => s.status === 'ok').length;\nreturn [{ json: { sources, available, proceed: available > 0 } }];\n"
+      },
+      "id": "check",
+      "name": "Check sources",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "executeOnce": true,
+        "command": "cd \"$JUNG_A3_DIR\" && python3 scripts/clean.py"
+      },
+      "id": "clean,-dedupe,-save",
+      "name": "Clean, dedupe, save",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        0
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// One readable summary of the whole run.\nconst check = $('Check sources').first().json;\nlet clean;\ntry {\n  clean = JSON.parse(String($('Clean, dedupe, save').first().json.stdout || '').trim().split('\\n').pop());\n} catch (e) {\n  clean = { step: 'clean', error: 'Clean step gave no summary: ' + e.message };\n}\nreturn [{ json: {\n  workflow: 'jung-ai-collect-copy',\n  finished: new Date().toISOString(),\n  sources: check.sources.map(s => ({ source: s.source, status: s.status, records: s.records, seconds: s.seconds, message: s.message })),\n  clean,\n  files: ['data/brand_copy.jsonl', 'data/brand_copy.csv', 'data/rejected.jsonl', 'data/quality-report.json']\n} }];\n"
+      },
+      "id": "summary",
+      "name": "Run summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Source 1: brand home pages",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Source 1: brand home pages": {
+      "main": [
+        [
+          {
+            "node": "Source 2: App Store listings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Source 2: App Store listings": {
+      "main": [
+        [
+          {
+            "node": "Source 3: brand RSS feeds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Source 3: brand RSS feeds": {
+      "main": [
+        [
+          {
+            "node": "Check sources",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check sources": {
+      "main": [
+        [
+          {
+            "node": "Clean, dedupe, save",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Clean, dedupe, save": {
+      "main": [
+        [
+          {
+            "node": "Run summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "versionId": "3f0c1a52-7d1e-4a41-9b7e-000000000301"
+}

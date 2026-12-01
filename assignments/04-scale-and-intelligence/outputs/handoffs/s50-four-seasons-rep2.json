@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-four-seasons-rep2",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Discover luxury hotels and resorts worldwide with [brand] Hotels and Resorts. Plan your dream vacation, wedding, or business trip in style. Whether staying for business or leisure, discover our most inspiring properties all around the world. Our luxury villas and residences are available to purchase in the world’s most sought-after destinations. Experience the best of both worlds and explore our remarkable collection of luxury vacation homes. Discover a world that doesn’t just welcome you – but that truly knows you. Across our global collection of destinations, we invite you to experience a more personal, intuitive level of service and care where every moment is tailored to you.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 107,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Discover a world that doesn’t just welcome you – but that truly knows you.",
+        "archetype": "Caregiver",
+        "marker": "personal recognition promise",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "a more personal, intuitive level of service and care",
+        "archetype": "Caregiver",
+        "marker": "attentive care promise",
+        "strength": 3
+      },
+      {
+        "id": "e3",
+        "phrase": "Plan your dream vacation, wedding, or business trip in style.",
+        "archetype": "Magician",
+        "marker": "dream fulfilment promise",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "discover our most inspiring properties all around the world",
+        "archetype": "Explorer",
+        "marker": "worldwide wanderlust invitation",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "our remarkable collection of luxury vacation homes",
+        "archetype": "Ruler",
+        "marker": "prestige and exclusivity signal",
+        "strength": 2
+      },
+      {
+        "id": "e6",
+        "phrase": "the world’s most sought-after destinations",
+        "archetype": "Ruler",
+        "marker": "exclusivity and desirability claim",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 12,
+      "Everyman": 8,
+      "Hero": 6,
+      "Rebel": 3,
+      "Explorer": 36,
+      "Sage": 10,
+      "Magician": 35,
+      "Lover": 24,
+      "Jester": 5,
+      "Caregiver": 68,
+      "Creator": 10,
+      "Ruler": 62
+    },
+    "top_two": [
+      {
+        "archetype": "Caregiver",
+        "score": 68,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Ruler",
+        "score": 62,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Mixed",
+    "label_reason": "Caregiver (68) and Ruler (62) are 6 points apart and both are well ahead of Explorer (36)."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

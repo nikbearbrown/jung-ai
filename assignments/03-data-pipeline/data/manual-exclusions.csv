@@ -1,0 +1,10 @@
+brand,source,reason
+MTV,app_store,"Seller is MURR TELEVISION SAL-MTV, a Lebanese station. Not the MTV on the reference list."
+TOMS,app_store,"App is Tom's Drive In by Tomsons of Appleton. The seller check matched 'toms' inside another name."
+Dr. Martens,app_store,"App is Martens Events by Angelo Martens. The seller check matched the surname."
+Old Spice,rss_feed,"Podcast published under the name Old Spice is a dance-music mix show, not the brand."
+Rolls-Royce,rss_feed,"Podcast published under the name Rolls Royce is a personal show, not the car maker."
+Four Seasons,rss_feed,"Podcast named Four Seasons is a personal chat show, not the hotel company."
+Victoria's Secret,rss_feed,"Podcast is a third-party fragrance review, not the brand's own text."
+IKEA,rss_feed,"Podcast published under the name Ikea is a personal show, not the company."
+M&M's,rss_feed,"Podcast named M&M is a personal show in German, not the brand."

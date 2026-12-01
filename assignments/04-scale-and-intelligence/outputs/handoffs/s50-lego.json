@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-lego",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "[brand] Builder is the official building instructions app for [brand] sets that guides you on an easy, fun, and collaborative digital building adventure. Build your set like never before: - Step into a new way of building with an intuitive 3D building experience that lets you zoom, rotate, and view [brand] sets from every angle. - Use step-by-step digital building instructions to see each brick clearly and bring your set to life with confidence. Build Together with friends and family! - Build Together is a fun, social building experience designed for multiple builders to work together.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 96,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Build Together with friends and family!",
+        "archetype": "Everyman",
+        "marker": "belonging through shared building",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "easy, fun, and collaborative digital building adventure",
+        "archetype": "Jester",
+        "marker": "playful enjoyment framing",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Step into a new way of building",
+        "archetype": "Explorer",
+        "marker": "invitation into new territory",
+        "strength": 1
+      },
+      {
+        "id": "e4",
+        "phrase": "Build your set like never before",
+        "archetype": "Magician",
+        "marker": "transformative promise claim",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "bring your set to life with confidence",
+        "archetype": "Creator",
+        "marker": "making and creation language",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 22,
+      "Everyman": 50,
+      "Hero": 12,
+      "Rebel": 5,
+      "Explorer": 30,
+      "Sage": 18,
+      "Magician": 35,
+      "Lover": 5,
+      "Jester": 42,
+      "Caregiver": 8,
+      "Creator": 58,
+      "Ruler": 5
+    },
+    "top_two": [
+      {
+        "archetype": "Creator",
+        "score": 58,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Everyman",
+        "score": 50,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Confused",
+    "label_reason": "Creator (58) leads Everyman (50) by 8 and Everyman leads Jester (42) by 8, so neither one nor two archetypes clearly lead."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

@@ -1,0 +1,59 @@
+{
+ "seed": 7375,
+ "brands_with_clean_copy": 93,
+ "coach_brands": [
+  "innocent drinks",
+  "IKEA",
+  "Adidas",
+  "Harley-Davidson",
+  "Lonely Planet",
+  "The Economist",
+  "OpenAI",
+  "Chanel",
+  "Ben & Jerry's",
+  "TOMS",
+  "Pinterest",
+  "Four Seasons"
+ ],
+ "other_brands": [
+  "The Honest Company",
+  "Coca-Cola",
+  "Target",
+  "eBay",
+  "FedEx",
+  "Nike",
+  "Dr. Martens",
+  "Converse",
+  "Patagonia",
+  "REI",
+  "TED",
+  "Google",
+  "Dyson",
+  "Polaroid",
+  "Victoria's Secret",
+  "Godiva",
+  "Cards Against Humanity",
+  "Old Spice",
+  "Volvo",
+  "Johnson & Johnson",
+  "LEGO",
+  "Adobe",
+  "Rolls-Royce",
+  "Louis Vuitton",
+  "Hallmark"
+ ],
+ "distinct_brands": 37,
+ "requests": 61,
+ "requests_per_stage": {
+  "s1": 1,
+  "s10": 10,
+  "s50": 50
+ },
+ "planned_model_calls_without_retries": 134,
+ "source_of_chosen_record": {
+  "home_page": 24,
+  "app_store": 13,
+  "rss_feed": 0
+ },
+ "masked_copies": 34
+}

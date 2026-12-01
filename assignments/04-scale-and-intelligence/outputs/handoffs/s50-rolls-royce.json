@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-rolls-royce",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Inspiring Greatness – [brand] Motor Cars is an everlasting expression of the exceptional. From the world’s pinnacle motor car Phantom to the bold attitude of Black Badge and beyond. Explore the world of [brand]. Dynamic. Powerful. Potent. Presenting the most capable [brand] yet. Choose from our exclusive collections or collaborate with our craftspeople and designers to create a [brand] wholly unique to you. This is [brand] Bespoke. A pre-owned [brand] features the same unrivalled attention to detail as a motor car leaving Goodwood today. Search for a pre-owned [brand] with Provenance. rolls-roycemotorcars.com is currently not available in your language. We have switched to English and apologise for any inconvenience this may have caused.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 113,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "the world’s pinnacle motor car Phantom",
+        "archetype": "Ruler",
+        "marker": "aspirational pinnacle positioning",
+        "strength": 3
+      },
+      {
+        "id": "e2",
+        "phrase": "an everlasting expression of the exceptional",
+        "archetype": "Ruler",
+        "marker": "claim of exclusive excellence",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Presenting the most capable [brand] yet",
+        "archetype": "Hero",
+        "marker": "proof of superior capability",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "collaborate with our craftspeople and designers to create a [brand] wholly unique to you",
+        "archetype": "Creator",
+        "marker": "bespoke co-creation promise",
+        "strength": 3
+      },
+      {
+        "id": "e5",
+        "phrase": "features the same unrivalled attention to detail as a motor car leaving Goodwood today",
+        "archetype": "Creator",
+        "marker": "craftsmanship pride",
+        "strength": 2
+      },
+      {
+        "id": "e6",
+        "phrase": "the bold attitude of Black Badge",
+        "archetype": "Rebel",
+        "marker": "bold attitude positioning",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 3,
+      "Everyman": 5,
+      "Hero": 45,
+      "Rebel": 25,
+      "Explorer": 18,
+      "Sage": 8,
+      "Magician": 15,
+      "Lover": 8,
+      "Jester": 3,
+      "Caregiver": 5,
+      "Creator": 68,
+      "Ruler": 80
+    },
+    "top_two": [
+      {
+        "archetype": "Ruler",
+        "score": 80,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Creator",
+        "score": 68,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Mixed",
+    "label_reason": "Ruler (80) and Creator (68) are 12 points apart and both are well ahead of Hero (45)."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

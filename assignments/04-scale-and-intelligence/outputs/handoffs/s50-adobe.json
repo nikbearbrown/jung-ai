@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-adobe",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "[brand] Express is the quick and easy app to create on-brand content that helps your business stand out and make an impact. Whether you're a beginner or a seasoned creator, [brand] Express empowers you and your team to make high-quality marketing and business materials while maintaining brand consistency. VIDEO MADE EASY Looking for the best free video editor? [brand] Express makes video editing simple. Use customizable templates, upload clips from your camera roll, trim and combine footage, add text, music, transitions, and sound effects. Automatically add captions, reframe for social channels, and remove background noise -- all in one place.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 100,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Whether you're a beginner or a seasoned creator",
+        "archetype": "Everyman",
+        "marker": "inclusive for all skill levels",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "empowers you and your team to make high-quality marketing and business materials",
+        "archetype": "Creator",
+        "marker": "enabling team creation",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "helps your business stand out and make an impact",
+        "archetype": "Hero",
+        "marker": "proving worth through impact",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "VIDEO MADE EASY",
+        "archetype": "Innocent",
+        "marker": "simplicity promise",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "while maintaining brand consistency",
+        "archetype": "Ruler",
+        "marker": "control and order",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 48,
+      "Everyman": 38,
+      "Hero": 28,
+      "Rebel": 4,
+      "Explorer": 8,
+      "Sage": 10,
+      "Magician": 12,
+      "Lover": 5,
+      "Jester": 6,
+      "Caregiver": 14,
+      "Creator": 72,
+      "Ruler": 22
+    },
+    "top_two": [
+      {
+        "archetype": "Creator",
+        "score": 72,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Innocent",
+        "score": 48,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Creator leads at 72, 24 points ahead of Innocent."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

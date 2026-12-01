@@ -1,0 +1,13 @@
+{
+ "source": "app_store",
+ "status": "ok",
+ "message": null,
+ "records": 75,
+ "attempts": 96,
+ "results": {
+  "ok": 75,
+  "skipped": 21
+ },
+ "seconds": 347.6,
+ "fetch_date": "2026-11-30"
+}

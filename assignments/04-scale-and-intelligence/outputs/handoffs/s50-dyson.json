@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-dyson",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Explore [brand] technology across hair care, floorcare and vacuum cleaners, air treatment, oral care and audio. Discover engineered solutions designed to solve everyday problems. All I want this Cyber Week is a [brand]. Last chance to save up to $400 across select products. Last chance to save up to $170 across the hair care range. Last chance to save up to $400 across the floor care range. Orders containing a tool, spare part, accessory, or gift with purchase may ship separately.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 81,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Discover engineered solutions designed to solve everyday problems",
+        "archetype": "Creator",
+        "marker": "engineered problem-solving voice",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "All I want this Cyber Week is a [brand]",
+        "archetype": "Lover",
+        "marker": "personal desire framing",
+        "strength": 1
+      },
+      {
+        "id": "e3",
+        "phrase": "Explore [brand] technology across hair care, floorcare and vacuum cleaners",
+        "archetype": "Explorer",
+        "marker": "invitation to explore",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 4,
+      "Everyman": 12,
+      "Hero": 10,
+      "Rebel": 3,
+      "Explorer": 28,
+      "Sage": 8,
+      "Magician": 9,
+      "Lover": 24,
+      "Jester": 3,
+      "Caregiver": 5,
+      "Creator": 52,
+      "Ruler": 12
+    },
+    "top_two": [
+      {
+        "archetype": "Creator",
+        "score": 52,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Explorer",
+        "score": 28,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Creator leads at 52, 24 points ahead of Explorer."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

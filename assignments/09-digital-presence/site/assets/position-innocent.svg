@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<title>Innocent: position 1 of 12 on the archetype wheel</title>
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="32.00" y2="6.00" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="32.0" cy="6.0" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</svg>

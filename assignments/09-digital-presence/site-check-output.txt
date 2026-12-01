@@ -1,0 +1,13 @@
+Serving /Users/bear/Documents/CoWork/jung-ai/assignments/09-digital-presence/site at http://127.0.0.1:60240/
+archetypes.html            HTTP 200  lang=en  h1=1  headings=21  images=15 (all with alt: True)  local links and assets checked=37  OK
+how-it-works.html          HTTP 200  lang=en  h1=1  headings=14  images=3 (all with alt: True)  local links and assets checked=24  OK
+index.html                 HTTP 200  lang=en  h1=1  headings=22  images=14 (all with alt: True)  local links and assets checked=51  OK
+mayas-story.html           HTTP 200  lang=en  h1=1  headings=11  images=2 (all with alt: True)  local links and assets checked=24  OK
+not-built-yet.html         HTTP 200  lang=en  h1=1  headings=7  images=5 (all with alt: True)  local links and assets checked=27  OK
+whats-an-archetype.html    HTTP 200  lang=en  h1=1  headings=19  images=3 (all with alt: True)  local links and assets checked=26  OK
+Distinct local URLs fetched: 25, all HTTP 200: True
+External links (listed, not fetched):
+  https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap
+  https://www.humanitarians.ai/jung-ai
+Server stopped (exit code -15).
+RESULT: all checks passed

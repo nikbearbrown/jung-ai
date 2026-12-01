@@ -1,0 +1,312 @@
+start 2026-12-01T03:26:00Z
+Permissions 0644 for n8n settings file /Users/bear/Documents/CoWork/jung-ai/assignments/03-data-pipeline/.n8n-local/.n8n/config are too wide. This is ignored for now, but in the future n8n will attempt to change the permissions automatically. To automatically enforce correct permissions now set N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true (recommended), or turn this check off set N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=false.
+Error tracking disabled because this release is older than 6 weeks.
+
+There are deprecations related to your environment variables. Please take the recommended actions to update your configuration:
+ - DB_SQLITE_POOL_SIZE -> Running SQLite without a pool of read connections is deprecated. Please set `DB_SQLITE_POOL_SIZE` to a value higher than zero. See: https://docs.n8n.io/hosting/configuration/environment-variables/database/#sqlite
+ - N8N_RUNNERS_ENABLED -> Running n8n without task runners is deprecated. Task runners will be turned on by default in a future version. Please set `N8N_RUNNERS_ENABLED=true` to enable task runners now and avoid potential issues in the future. Learn more: https://docs.n8n.io/hosting/configuration/task-runners/
+ - N8N_BLOCK_ENV_ACCESS_IN_NODE -> The default value of N8N_BLOCK_ENV_ACCESS_IN_NODE will be changed from false to true in a future version. If you need to access environment variables from the Code Node or from expressions, please set N8N_BLOCK_ENV_ACCESS_IN_NODE=false. Learn more: https://docs.n8n.io/hosting/configuration/environment-variables/security/
+ - N8N_GIT_NODE_DISABLE_BARE_REPOS -> Support for bare repositories in the Git Node will be removed in a future version due to security concerns. If you are not using bare repositories in the Git Node, please set N8N_GIT_NODE_DISABLE_BARE_REPOS=true. Learn more: https://docs.n8n.io/hosting/configuration/environment-variables/security/
+
+Execution was successful:
+====================================
+{
+  "data": {
+    "startData": {},
+    "resultData": {
+      "runData": {
+        "Start": [
+          {
+            "startTime": 1796095561535,
+            "executionIndex": 0,
+            "source": [],
+            "hints": [],
+            "executionTime": 1,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {},
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Source 1: brand home pages": [
+          {
+            "startTime": 1796095561536,
+            "executionIndex": 1,
+            "source": [
+              {
+                "previousNode": "Start"
+              }
+            ],
+            "hints": [],
+            "executionTime": 109,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "exitCode": 0,
+                      "stderr": "",
+                      "stdout": "{\"source\": \"home_page\", \"status\": \"ok\", \"reused\": true, \"message\": \"Reused data saved on 2026-11-30; nothing was fetched.\", \"records\": 84, \"seconds\": 0.0, \"fetch_date\": \"2026-11-30\"}"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Source 2: App Store listings": [
+          {
+            "startTime": 1796095561645,
+            "executionIndex": 2,
+            "source": [
+              {
+                "previousNode": "Source 1: brand home pages"
+              }
+            ],
+            "hints": [],
+            "executionTime": 70,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "exitCode": 0,
+                      "stderr": "",
+                      "stdout": "{\"source\": \"app_store\", \"status\": \"ok\", \"reused\": true, \"message\": \"Reused data saved on 2026-11-30; nothing was fetched.\", \"records\": 75, \"seconds\": 0.0, \"fetch_date\": \"2026-11-30\"}"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Source 3: brand RSS feeds": [
+          {
+            "startTime": 1796095561715,
+            "executionIndex": 3,
+            "source": [
+              {
+                "previousNode": "Source 2: App Store listings"
+              }
+            ],
+            "hints": [],
+            "executionTime": 64,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "exitCode": 0,
+                      "stderr": "",
+                      "stdout": "{\"source\": \"rss_feed\", \"status\": \"ok\", \"reused\": true, \"message\": \"Reused data saved on 2026-11-30; nothing was fetched.\", \"records\": 42, \"seconds\": 0.0, \"fetch_date\": \"2026-11-30\"}"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Check sources": [
+          {
+            "startTime": 1796095561779,
+            "executionIndex": 4,
+            "source": [
+              {
+                "previousNode": "Source 3: brand RSS feeds"
+              }
+            ],
+            "hints": [
+              {
+                "message": "To make sure expressions after this node work, return the input items that produced each output item. <a target=\"_blank\" href=\"https://docs.n8n.io/data/data-mapping/data-item-linking/item-linking-code-node/\">More info</a>",
+                "location": "outputPane"
+              }
+            ],
+            "executionTime": 16,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "sources": [
+                        {
+                          "source": "home_page",
+                          "status": "ok",
+                          "reused": true,
+                          "message": "Reused data saved on 2026-11-30; nothing was fetched.",
+                          "records": 84,
+                          "seconds": 0,
+                          "fetch_date": "2026-11-30"
+                        },
+                        {
+                          "source": "app_store",
+                          "status": "ok",
+                          "reused": true,
+                          "message": "Reused data saved on 2026-11-30; nothing was fetched.",
+                          "records": 75,
+                          "seconds": 0,
+                          "fetch_date": "2026-11-30"
+                        },
+                        {
+                          "source": "rss_feed",
+                          "status": "ok",
+                          "reused": true,
+                          "message": "Reused data saved on 2026-11-30; nothing was fetched.",
+                          "records": 42,
+                          "seconds": 0,
+                          "fetch_date": "2026-11-30"
+                        }
+                      ],
+                      "available": 3,
+                      "proceed": true
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Clean, dedupe, save": [
+          {
+            "startTime": 1796095561796,
+            "executionIndex": 5,
+            "source": [
+              {
+                "previousNode": "Check sources"
+              }
+            ],
+            "hints": [],
+            "executionTime": 48,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "exitCode": 0,
+                      "stderr": "",
+                      "stdout": "{\"step\": \"clean\", \"raw\": 201, \"clean\": 179, \"rejected\": 22, \"sources_unavailable\": [], \"all_checks_pass\": true}"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Run summary": [
+          {
+            "startTime": 1796095561844,
+            "executionIndex": 6,
+            "source": [
+              {
+                "previousNode": "Clean, dedupe, save"
+              }
+            ],
+            "hints": [
+              {
+                "message": "To make sure expressions after this node work, return the input items that produced each output item. <a target=\"_blank\" href=\"https://docs.n8n.io/data/data-mapping/data-item-linking/item-linking-code-node/\">More info</a>",
+                "location": "outputPane"
+              }
+            ],
+            "executionTime": 2,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "workflow": "jung-ai-collect-copy",
+                      "finished": "2026-12-01T03:26:01.846Z",
+                      "sources": [
+                        {
+                          "source": "home_page",
+                          "status": "ok",
+                          "records": 84,
+                          "seconds": 0,
+                          "message": "Reused data saved on 2026-11-30; nothing was fetched."
+                        },
+                        {
+                          "source": "app_store",
+                          "status": "ok",
+                          "records": 75,
+                          "seconds": 0,
+                          "message": "Reused data saved on 2026-11-30; nothing was fetched."
+                        },
+                        {
+                          "source": "rss_feed",
+                          "status": "ok",
+                          "records": 42,
+                          "seconds": 0,
+                          "message": "Reused data saved on 2026-11-30; nothing was fetched."
+                        }
+                      ],
+                      "clean": {
+                        "step": "clean",
+                        "raw": 201,
+                        "clean": 179,
+                        "rejected": 22,
+                        "sources_unavailable": [],
+                        "all_checks_pass": true
+                      },
+                      "files": [
+                        "data/brand_copy.jsonl",
+                        "data/brand_copy.csv",
+                        "data/rejected.jsonl",
+                        "data/quality-report.json"
+                      ]
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "lastNodeExecuted": "Run summary"
+    },
+    "executionData": {
+      "contextData": {},
+      "nodeExecutionStack": [],
+      "metadata": {},
+      "waitingExecution": {},
+      "waitingExecutionSource": {}
+    }
+  },
+  "mode": "cli",
+  "startedAt": "2026-12-01T03:26:01.535Z",
+  "stoppedAt": "2026-12-01T03:26:01.846Z",
+  "status": "running",
+  "finished": true
+}
+exit 0
+end 2026-12-01T03:26:01Z

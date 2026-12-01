@@ -140,6 +140,8 @@ build the world that personality lives in.
 | [docs/agent-architecture.md](docs/agent-architecture.md) | The three-agent design (Pattern Extractor, Scorer, Voice Coach), the Rebel-first focus, and where it differs from the strategy board |
 | [docs/visualizations.md](docs/visualizations.md) | Suggested ways to show a blend of archetypes |
 | [docs/existing-material.md](docs/existing-material.md) | What the Branding and AI book, Madison and the films already hold: shadows for all 12, the five-input reading, where brand mappings disagree, and what is missing |
+| [docs/consistency-second-axis.md](docs/consistency-second-axis.md) | Research notes: consistency as a second axis (does this sound like our other copy, or like another brand), with methods, validation and open decisions |
+| [assignments/](assignments/) | Every INFO 7375 Branding and AI assignment worked with Jung AI as the project, including a pipeline that was built and run |
 
 The first six files in `docs/` were transcribed on 30 November 2026 from the two Figma files linked at the top.
 The Figma files are the source; if they change, these files need updating.

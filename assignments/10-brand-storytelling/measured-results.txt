@@ -1,0 +1,22 @@
+Source: assignments/04-scale-and-intelligence/runs/s50.jsonl
+Run finished: 2026-11-30T22:31:03, via n8n
+Requests: 50, status ok: 50, output contract pass: 50
+Distinct pieces of copy: 37, from 37 brands
+Labels: Single 24, Mixed 7, Confused 19
+Board's reference archetype was the top score: 20 of 50
+Board's reference archetype was in the top two: 29 of 50
+Pieces of copy scored more than once: 12
+  same top archetype every time: 9 of 12
+  same label every time: 7 of 12
+  adidas--app_store--1               Hero/Magician Single; Hero/Ruler Single
+  ben-jerry-s--home_page--1          Caregiver/Rebel Single; Caregiver/Jester Single
+  chanel--app_store--1               Lover/Creator Mixed; Creator/Ruler Single
+  four-seasons--home_page--1         Caregiver/Ruler Mixed; Caregiver/Ruler Mixed; Ruler/Caregiver Confused
+  harley-davidson--home_page--1      Everyman/Creator Confused; Creator/Everyman Confused
+  ikea--app_store--1                 Creator/Magician Single; Creator/Magician Mixed
+  innocent-drinks--home_page--1      Caregiver/Jester Single; Caregiver/Innocent Single
+  lonely-planet--home_page--1        Explorer/Sage Single; Explorer/Sage Mixed
+  openai--app_store--1               Creator/Magician Single; Creator/Magician Confused
+  pinterest--app_store--1            Magician/Creator Confused; Magician/Creator Confused
+  the-economist--app_store--1        Sage/Ruler Single; Sage/Explorer Single
+  toms--home_page--1                 Caregiver/Everyman Single; Caregiver/Hero Single

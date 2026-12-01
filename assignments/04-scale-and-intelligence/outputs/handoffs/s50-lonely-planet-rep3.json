@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-lonely-planet-rep3",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "[brand] has helped people explore the world for over 50 years. View travel guides, expert tips, and itineraries for every budget and travel style. Love travel? Discover, plan and book your perfect trip with expert advice, travel guides, destination information and inspiration from [brand].",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 44,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "helped people explore the world for over 50 years",
+        "archetype": "Explorer",
+        "marker": "heritage of exploration",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "for every budget and travel style",
+        "archetype": "Everyman",
+        "marker": "inclusive for all travelers",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Discover, plan and book your perfect trip",
+        "archetype": "Magician",
+        "marker": "promise of dream trip",
+        "strength": 1
+      },
+      {
+        "id": "e4",
+        "phrase": "with expert advice, travel guides, destination information",
+        "archetype": "Sage",
+        "marker": "expertise and knowledge positioning",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 12,
+      "Everyman": 40,
+      "Hero": 8,
+      "Rebel": 3,
+      "Explorer": 78,
+      "Sage": 60,
+      "Magician": 34,
+      "Lover": 18,
+      "Jester": 5,
+      "Caregiver": 10,
+      "Creator": 14,
+      "Ruler": 12
+    },
+    "top_two": [
+      {
+        "archetype": "Explorer",
+        "score": 78,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Sage",
+        "score": 60,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Explorer leads at 78, 18 points ahead of Sage."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

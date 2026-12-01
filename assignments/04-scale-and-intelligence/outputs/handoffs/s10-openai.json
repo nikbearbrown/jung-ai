@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s10-openai",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Introducing ChatGPT for iOS: [brand] latest advancements at your fingertips. This official app is free, syncs your history across devices, and brings you the latest from [brand], including the new image generator. With ChatGPT in your pocket, you’ll find: · Image generation–Generate original images from a description, or transform existing ones with a few simple words. · Advanced Voice Mode–Tap the soundwave icon to have a real-time convo on the go. Settle a dinner table debate, or practice a new language. · Photo upload—Snap or upload a picture to transcribe a handwritten recipe or get info about a landmark. · Creative inspiration—Find custom birthday gift ideas or create a personalized greeting card.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": "Magician"
+  },
+  "extractor": {
+    "word_count": 112,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Generate original images from a description",
+        "archetype": "Creator",
+        "marker": "original creation promise",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "Find custom birthday gift ideas or create a personalized greeting card",
+        "archetype": "Creator",
+        "marker": "personal creation invitation",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Settle a dinner table debate, or practice a new language",
+        "archetype": "Sage",
+        "marker": "everyday learning and debate",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "get info about a landmark",
+        "archetype": "Explorer",
+        "marker": "discovery through everyday tasks",
+        "strength": 1
+      },
+      {
+        "id": "e5",
+        "phrase": "Tap the soundwave icon to have a real-time convo on the go",
+        "archetype": "Everyman",
+        "marker": "casual conversational companionship",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 10,
+      "Everyman": 30,
+      "Hero": 5,
+      "Rebel": 3,
+      "Explorer": 25,
+      "Sage": 45,
+      "Magician": 25,
+      "Lover": 5,
+      "Jester": 12,
+      "Caregiver": 8,
+      "Creator": 72,
+      "Ruler": 15
+    },
+    "top_two": [
+      {
+        "archetype": "Creator",
+        "score": 72,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Sage",
+        "score": 45,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Creator leads at 72, 27 points ahead of Sage."
+  },
+  "coach": {
+    "intended_archetype": "Magician",
+    "match": "mismatch",
+    "flagged_phrases": [
+      {
+        "evidence_id": "e1",
+        "phrase": "Generate original images from a description",
+        "pulls_toward": "Creator",
+        "reason": "Framing the feature as making \"original images\" centers on producing something new and lasting. Magician's promise is making a dream real, not building an artifact to keep."
+      },
+      {
+        "evidence_id": "e2",
+        "phrase": "Find custom birthday gift ideas or create a personalized greeting card",
+        "pulls_toward": "Creator",
+        "reason": "Personal gift ideas and custom greeting cards invite the reader to make something meaningful for others. That is Creator's craft, not Magician's transformation of wishes into reality."
+      },
+      {
+        "evidence_id": "e3",
+        "phrase": "Settle a dinner table debate, or practice a new language",
+        "pulls_toward": "Sage",
+        "reason": "Settling debates and practicing a language emphasize learning and knowledge. Sage seeks understanding, while Magician seeks to make the impossible happen."
+      }
+    ],
+    "summary": "The copy reads as a practical feature list that stresses creating things and gaining knowledge. Its Magician touches, such as \"at your fingertips\" and the image generator, appear only faintly against that focus."
+  }
+}

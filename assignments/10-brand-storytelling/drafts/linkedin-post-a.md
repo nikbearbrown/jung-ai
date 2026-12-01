@@ -1,0 +1,1 @@
+We scored public copy from 37 well-known brands against all twelve brand archetypes. The archetype on our own reference sheet came out on top in 20 of 50 readings, and in one case a brand filed under Ruler read as Caregiver first. Here is why that is not a failure, and four habits for reading the blend. [link]

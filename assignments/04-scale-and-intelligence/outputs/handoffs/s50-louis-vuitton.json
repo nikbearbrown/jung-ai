@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-louis-vuitton",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "A – AN INSPIRING DIGITAL COMPANION Explore [brand] news and products in an immersive way Discover the ideal gift for every special moment or celebration Watch and relive the latest fashion shows Find products that caught your eye Enjoy monthly product selections just for you Explore cafés and restaurants around you and easily reserve a table B – AN IMMERSIVE SHOPPING EXPERIENCE Discover [brand] creations in detail, from the latest collections to the Maison’s most iconic pieces Get notified when the Maison unveils a new release or a collaboration Order your favorite products directly from the app Try on collections virtually Find the nearest stores around you and discover the services they offer Purchase through a simplified checkout",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 118,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Discover the ideal gift for every special moment or celebration",
+        "archetype": "Lover",
+        "marker": "emotional gifting promise",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "Enjoy monthly product selections just for you",
+        "archetype": "Lover",
+        "marker": "personal indulgence promise",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Explore [brand] news and products in an immersive way",
+        "archetype": "Explorer",
+        "marker": "immersive discovery invitation",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "from the latest collections to the Maison’s most iconic pieces",
+        "archetype": "Creator",
+        "marker": "heritage craft pride",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "AN INSPIRING DIGITAL COMPANION",
+        "archetype": "Caregiver",
+        "marker": "companion support role",
+        "strength": 1
+      },
+      {
+        "id": "e6",
+        "phrase": "Try on collections virtually",
+        "archetype": "Magician",
+        "marker": "virtual dream realization",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 4,
+      "Everyman": 8,
+      "Hero": 5,
+      "Rebel": 3,
+      "Explorer": 38,
+      "Sage": 8,
+      "Magician": 24,
+      "Lover": 42,
+      "Jester": 5,
+      "Caregiver": 22,
+      "Creator": 34,
+      "Ruler": 16
+    },
+    "top_two": [
+      {
+        "archetype": "Lover",
+        "score": 42,
+        "confidence": "low"
+      },
+      {
+        "archetype": "Explorer",
+        "score": 38,
+        "confidence": "low"
+      }
+    ],
+    "label": "Confused",
+    "label_reason": "No archetype reaches 50. The highest is Lover at 42."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

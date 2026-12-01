@@ -1,0 +1,14 @@
+{
+ "source": "home_page",
+ "status": "ok",
+ "message": null,
+ "records": 84,
+ "attempts": 96,
+ "results": {
+  "ok": 84,
+  "failed": 9,
+  "skipped": 3
+ },
+ "seconds": 18.3,
+ "fetch_date": "2026-11-30"
+}

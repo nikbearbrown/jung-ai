@@ -1,0 +1,1 @@
+Sentiment tells you how copy feels, and a style guide tells you whether it follows the rules. Neither tells you who it sounds like, and "one brand, one archetype" turns out to be too simple an answer. We ran the numbers on 37 brands and wrote up what we now do instead. [link]

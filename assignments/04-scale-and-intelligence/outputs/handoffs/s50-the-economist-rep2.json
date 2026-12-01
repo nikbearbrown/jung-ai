@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-the-economist-rep2",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "The world is complex—and changing fast. A free trial of [brand] in the app offers easy access to independent, global news analysis. With articles, [brand] Insider shows, podcasts, short-form videos, games and more, the app is a simple way for curious, globally minded people to make sense of what today’s world news means for tomorrow. Start your free trial today for full access. Or you can register to read one free article in the app and one on the web every month. What does [brand] cover? [brand] reports on American and world politics, finance, economics, business, science, technology, culture and more. Why choose [brand] app?",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 105,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "The world is complex—and changing fast.",
+        "archetype": "Sage",
+        "marker": "framing the world as complex",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "make sense of what today’s world news means for tomorrow",
+        "archetype": "Sage",
+        "marker": "promise of understanding",
+        "strength": 3
+      },
+      {
+        "id": "e3",
+        "phrase": "independent, global news analysis",
+        "archetype": "Sage",
+        "marker": "independent analysis positioning",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "curious, globally minded people",
+        "archetype": "Sage",
+        "marker": "appeal to curious thinkers",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "a simple way",
+        "archetype": "Innocent",
+        "marker": "simplicity promise",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 10,
+      "Everyman": 10,
+      "Hero": 4,
+      "Rebel": 8,
+      "Explorer": 16,
+      "Sage": 84,
+      "Magician": 5,
+      "Lover": 1,
+      "Jester": 2,
+      "Caregiver": 3,
+      "Creator": 5,
+      "Ruler": 6
+    },
+    "top_two": [
+      {
+        "archetype": "Sage",
+        "score": 84,
+        "confidence": "high"
+      },
+      {
+        "archetype": "Explorer",
+        "score": 16,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Sage leads at 84, 68 points ahead of Explorer."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

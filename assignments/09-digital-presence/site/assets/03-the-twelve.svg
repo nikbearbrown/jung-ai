@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1284 576" width="1284" height="576">
+<title>A grid of the twelve brand archetypes, each with its fixed position on the wheel and its motto.</title>
+<rect width="1284" height="576" fill="#FAF7F2"/>
+<text x="40.0" y="56.0" font-size="30" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Twelve archetypes, twelve fixed positions</text>
+<text x="40.0" y="84.0" font-size="14" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >All twelve are scored on every run. Nobody's copy is all one archetype.</text>
+<rect x="40" y="112" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(56 140)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="32.00" y2="6.00" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="32.0" cy="6.0" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="136.0" y="164.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Innocent</text>
+<text x="136.0" y="188.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Keep it simple, keep it</text>
+<text x="136.0" y="206.8" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >good</text>
+<rect x="346" y="112" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(362 140)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="45.00" y2="9.48" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="45.0" cy="9.5" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="442.0" y="164.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Everyman</text>
+<text x="442.0" y="188.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Made for everyone</text>
+<rect x="652" y="112" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(668 140)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="54.52" y2="19.00" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="54.5" cy="19.0" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="748.0" y="164.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Hero</text>
+<text x="748.0" y="188.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Rise to the challenge</text>
+<rect x="958" y="112" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(974 140)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="58.0" cy="32.0" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="1054.0" y="164.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Rebel</text>
+<text x="1054.0" y="188.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Break the rules that</text>
+<text x="1054.0" y="206.8" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >don't work</text>
+<rect x="40" y="248" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(56 276)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="54.52" y2="45.00" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="54.5" cy="45.0" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="136.0" y="300.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Explorer</text>
+<text x="136.0" y="324.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Go further</text>
+<rect x="346" y="248" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(362 276)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="45.00" y2="54.52" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="45.0" cy="54.5" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="442.0" y="300.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Sage</text>
+<text x="442.0" y="324.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Seek the truth</text>
+<rect x="652" y="248" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(668 276)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="32.00" y2="58.00" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="32.0" cy="58.0" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="748.0" y="300.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Magician</text>
+<text x="748.0" y="324.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Make the impossible real</text>
+<rect x="958" y="248" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(974 276)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="19.00" y2="54.52" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="19.0" cy="54.5" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="1054.0" y="300.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Lover</text>
+<text x="1054.0" y="324.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Indulge the senses</text>
+<rect x="40" y="384" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(56 412)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="9.48" y2="45.00" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="9.5" cy="45.0" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="136.0" y="436.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Jester</text>
+<text x="136.0" y="460.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Life's too short to be</text>
+<text x="136.0" y="478.9" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >serious</text>
+<rect x="346" y="384" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(362 412)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="6.0" cy="32.0" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="442.0" y="436.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Caregiver</text>
+<text x="442.0" y="460.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Protect and nurture</text>
+<rect x="652" y="384" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(668 412)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="9.48" y2="19.00" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="9.5" cy="19.0" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="748.0" y="436.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Creator</text>
+<text x="748.0" y="460.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >If you can imagine it,</text>
+<text x="748.0" y="478.9" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >make it</text>
+<rect x="958" y="384" width="290" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<g transform="translate(974 412)">
+<circle cx="32.0" cy="32.0" r="26.0" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<line x1="32.00" y1="12.00" x2="32.00" y2="6.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="14.68" x2="45.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="22.00" x2="54.52" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="52.00" y1="32.00" x2="58.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="49.32" y1="42.00" x2="54.52" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="42.00" y1="49.32" x2="45.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="52.00" x2="32.00" y2="58.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="49.32" x2="19.00" y2="54.52" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="42.00" x2="9.48" y2="45.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="12.00" y1="32.00" x2="6.00" y2="32.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="14.68" y1="22.00" x2="9.48" y2="19.00" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="22.00" y1="14.68" x2="19.00" y2="9.48" stroke="#8A877F" stroke-width="1.50"/>
+<line x1="32.00" y1="32.00" x2="19.00" y2="9.48" stroke="#8C1D18" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="19.0" cy="9.5" r="4.5" fill="#8C1D18"/>
+<circle cx="32.0" cy="32.0" r="2.5" fill="#1C1C1C"/>
+</g>
+<text x="1054.0" y="436.0" font-size="22" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Ruler</text>
+<text x="1054.0" y="460.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Lead with authority</text>
+<text x="40.0" y="552.0" font-size="12" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Archetypes after Margaret Mark and Carol Pearson, The Hero and the Outlaw (2001). They call the Rebel the Outlaw. Drawn by script, not AI-generated.</text>
+</svg>

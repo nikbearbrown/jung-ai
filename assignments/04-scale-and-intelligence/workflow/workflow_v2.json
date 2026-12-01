@@ -1,0 +1,274 @@
+{
+  "id": "jungAiCopyTest0002",
+  "name": "jung-ai-copy-test",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "jung-ai-copy-test",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "jung-ai-copy-test"
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Code 1: check the request, count words, build the hand-off (contract v1.0), base64-encode it.\n// Raw copy never reaches a shell command: only the base64 text does.\nconst ARCH = ['Innocent','Everyman','Hero','Rebel','Explorer','Sage','Magician','Lover','Jester','Caregiver','Creator','Ruler'];\nconst TYPES = { me: ['linkedin_headline','linkedin_about','resume_summary','portfolio_bio','cover_letter','social_post'],\n                organization: ['website','ad','social_post','mission_statement','email'] };\nconst MIN_WORDS = 20, MAX_CHARS = 5000;\nconst body = ($input.first().json.body) || {};\nconst copy = typeof body.copy === 'string' ? body.copy : '';\nconst intended = body.intended_archetype === undefined ? null : body.intended_archetype;\nconst h = { schema_version: '1.0',\n  run_id: String(body.run_id || ('run-' + Date.now() + '-' + Math.floor(Math.random() * 1e6))),\n  status: 'ok', error: null,\n  input: { copy, whose_brand: body.whose_brand ?? null, copy_type: body.copy_type ?? null, intended_archetype: intended },\n  extractor: null, scorer: null, coach: null };\nlet problem = null;\nif (!copy.trim()) problem = 'Input check: the request has no copy.';\nelse if (!TYPES[body.whose_brand]) problem = 'Input check: whose_brand must be me or organization.';\nelse if (!TYPES[body.whose_brand].includes(body.copy_type)) problem = 'Input check: copy_type does not belong to this whose_brand.';\nelse if (intended !== null && !ARCH.includes(intended)) problem = 'Input check: intended_archetype must be one of the 12 names or null.';\nelse if (copy.length > MAX_CHARS) problem = 'Input check: the copy is over the ' + MAX_CHARS + '-character limit.';\nif (problem) { h.status = 'error'; h.error = problem; }\nelse {\n  const n = copy.split(/\\s+/).filter(Boolean).length;\n  h.extractor = { word_count: n, enough_signal: n >= MIN_WORDS, evidence: [] };\n  if (n < MIN_WORDS) { h.status = 'too_short'; h.error = 'Input check: the copy has ' + n + ' words and the minimum is ' + MIN_WORDS + '.'; }\n}\nreturn [{ json: { proceed: h.status === 'ok', handoff: h, b64: Buffer.from(JSON.stringify(h), 'utf8').toString('base64') } }];\n"
+      },
+      "id": "code1",
+      "name": "Code 1: check input, build hand-off",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c-proceed",
+              "leftValue": "={{ $json.proceed }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "if",
+      "name": "If: enough copy and valid input?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json.handoff) }}",
+        "options": {}
+      },
+      "id": "respond-early",
+      "name": "Respond: stopped early (too_short or input error)",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "executeOnce": true,
+        "command": "=echo '{{ $json.b64 }}' | python3 \"$JUNG_A4_DIR/pipeline/jung.py\" step extractor"
+      },
+      "id": "exec-extractor",
+      "name": "Agent 1: Pattern Extractor",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        660,
+        -100
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "executeOnce": true,
+        "command": "=echo '{{ $json.stdout }}' | python3 \"$JUNG_A4_DIR/pipeline/jung.py\" step scorer"
+      },
+      "id": "exec-scorer",
+      "name": "Agent 2: Archetype Scorer",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        880,
+        -100
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Code 2: read the hand-off after the Extractor and Scorer steps. If a step crashed and printed\n// nothing usable, build a clear error hand-off instead of failing. Then re-check the label rule\n// here, independently of the Python step, so the same scores always give the same label.\nconst first = $('Code 1: check input, build hand-off').first().json.handoff;\nlet h;\ntry {\n  h = JSON.parse(Buffer.from(String($input.first().json.stdout || '').trim(), 'base64').toString('utf8'));\n  if (!h || h.schema_version !== '1.0') throw new Error('not a hand-off');\n} catch (e) {\n  h = { ...first, status: 'error', error: 'Pattern Extractor or Archetype Scorer step failed: the step returned nothing usable.', extractor: first.extractor, scorer: null, coach: null };\n}\nif (h.status === 'ok') {\n  const s = Object.values(h.scorer.scores).sort((a, b) => b - a);\n  const label = (s[0] >= 50 && s[0] - s[1] >= 15) ? 'Single'\n              : (s[0] >= 50 && s[0] - s[1] < 15 && s[1] - s[2] >= 15) ? 'Mixed' : 'Confused';\n  if (label !== h.scorer.label) {\n    h = { ...h, status: 'error', error: 'Label rule check failed: the two copies of the rule disagree.', scorer: null, coach: null };\n  }\n}\nreturn [{ json: { handoff: h, b64: Buffer.from(JSON.stringify(h), 'utf8').toString('base64') } }];\n"
+      },
+      "id": "code2",
+      "name": "Code 2: read steps, re-check label rule",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        -100
+      ]
+    },
+    {
+      "parameters": {
+        "executeOnce": true,
+        "command": "=echo '{{ $json.b64 }}' | python3 \"$JUNG_A4_DIR/pipeline/jung.py\" step coach"
+      },
+      "id": "exec-coach",
+      "name": "Agent 3: Voice Coach",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        -100
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "\n// Code 3: read the hand-off after the Voice Coach and get it ready to send back.\nconst before = $('Code 2: read steps, re-check label rule').first().json.handoff;\nlet h;\ntry {\n  h = JSON.parse(Buffer.from(String($input.first().json.stdout || '').trim(), 'base64').toString('utf8'));\n  if (!h || h.schema_version !== '1.0') throw new Error('not a hand-off');\n} catch (e) {\n  // an earlier failure keeps its own message\n  h = before.status !== 'ok' ? before\n    : { ...before, status: 'error', error: 'Voice Coach step failed: the step returned nothing usable.', scorer: null, coach: null };\n}\nreturn [{ json: { handoff: h } }];\n"
+      },
+      "id": "code3",
+      "name": "Code 3: assemble result",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        -100
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json.handoff) }}",
+        "options": {}
+      },
+      "id": "respond-full",
+      "name": "Respond: full hand-off",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1760,
+        -100
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Code 1: check input, build hand-off",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code 1: check input, build hand-off": {
+      "main": [
+        [
+          {
+            "node": "If: enough copy and valid input?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If: enough copy and valid input?": {
+      "main": [
+        [
+          {
+            "node": "Agent 1: Pattern Extractor",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Respond: stopped early (too_short or input error)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agent 1: Pattern Extractor": {
+      "main": [
+        [
+          {
+            "node": "Agent 2: Archetype Scorer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agent 2: Archetype Scorer": {
+      "main": [
+        [
+          {
+            "node": "Code 2: read steps, re-check label rule",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code 2: read steps, re-check label rule": {
+      "main": [
+        [
+          {
+            "node": "Agent 3: Voice Coach",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agent 3: Voice Coach": {
+      "main": [
+        [
+          {
+            "node": "Code 3: assemble result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code 3: assemble result": {
+      "main": [
+        [
+          {
+            "node": "Respond: full hand-off",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "versionId": "3f0c1a52-7d1e-4a41-9b7e-000000000402"
+}

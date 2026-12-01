@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-toms-rep2",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "[brand].com. By creating an account, you will be automatically enrolled in our [brand] Rewards Program and you agree to our:. Faux fur lined boots for every cold-weather day. In Water Resistant Chocolate Brown Nubuck Leather w/ Faux Fur. In Water Resistant Forged Iron Suede w/ Faux Fur. Your [brand] purchase helps support children’s education, health and well-being, giving kids everywhere the gift of better tomorrows. 408,000 lives were positively impacted just by you shopping with [brand]. Learn more about how you helped make a difference. Send in your gently worn shoes, clothing and accessories in exchange for [brand].com credit via our partnership with thredUP. Looking to buy shoes online that provide comfort and style?",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 114,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "giving kids everywhere the gift of better tomorrows",
+        "archetype": "Caregiver",
+        "marker": "nurturing promise for children",
+        "strength": 3
+      },
+      {
+        "id": "e2",
+        "phrase": "408,000 lives were positively impacted just by you shopping with [brand].",
+        "archetype": "Caregiver",
+        "marker": "collective impact on lives",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Your [brand] purchase helps support children’s education, health and well-being",
+        "archetype": "Caregiver",
+        "marker": "protective giving for children",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "Learn more about how you helped make a difference.",
+        "archetype": "Caregiver",
+        "marker": "credit for helping others",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 12,
+      "Everyman": 22,
+      "Hero": 3,
+      "Rebel": 0,
+      "Explorer": 8,
+      "Sage": 2,
+      "Magician": 3,
+      "Lover": 14,
+      "Jester": 2,
+      "Caregiver": 74,
+      "Creator": 4,
+      "Ruler": 5
+    },
+    "top_two": [
+      {
+        "archetype": "Caregiver",
+        "score": 74,
+        "confidence": "high"
+      },
+      {
+        "archetype": "Everyman",
+        "score": 22,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Caregiver leads at 74, 52 points ahead of Everyman."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

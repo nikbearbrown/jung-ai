@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-adidas-rep2",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "YOUR [brand] - MORE THAN A SHOPPING EXPERIENCE. [brand] puts you closer to the action with instant access to fashion releases, products, sports apparel, and sneakers. Discover exclusive online deals on clothes, shoes, and gear. Shop online, get athlete inspiration, stories, and app exclusives – all available on [brand]. Running, training, basketball, baseball, soccer or golf? The [brand] app has what you need and more. Whether you’re putting time in on the court, the gym, the golf course, or the track, [brand] brings you the shoes and apparel to elevate your sport and your style. [brand] brings you exclusive savings and deals on sneakers, sportswear, sports gear, and men's and women’s clothing. Online shopping for streetwear?",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 116,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "puts you closer to the action",
+        "archetype": "Hero",
+        "marker": "proximity to the action",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "Shop online, get athlete inspiration, stories, and app exclusives",
+        "archetype": "Hero",
+        "marker": "athlete role-model inspiration",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "putting time in on the court, the gym, the golf course, or the track",
+        "archetype": "Hero",
+        "marker": "dedicated athletic grind",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "to elevate your sport and your style",
+        "archetype": "Magician",
+        "marker": "transformation promise",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "Online shopping for streetwear?",
+        "archetype": "Everyman",
+        "marker": "subculture belonging cue",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 0,
+      "Everyman": 30,
+      "Hero": 72,
+      "Rebel": 4,
+      "Explorer": 14,
+      "Sage": 8,
+      "Magician": 36,
+      "Lover": 12,
+      "Jester": 6,
+      "Caregiver": 2,
+      "Creator": 10,
+      "Ruler": 24
+    },
+    "top_two": [
+      {
+        "archetype": "Hero",
+        "score": 72,
+        "confidence": "high"
+      },
+      {
+        "archetype": "Magician",
+        "score": 36,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Hero leads at 72, 36 points ahead of Magician."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

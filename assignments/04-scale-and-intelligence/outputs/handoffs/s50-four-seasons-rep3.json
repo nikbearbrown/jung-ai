@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-four-seasons-rep3",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Discover luxury hotels and resorts worldwide with [brand] Hotels and Resorts. Plan your dream vacation, wedding, or business trip in style. Whether staying for business or leisure, discover our most inspiring properties all around the world. Our luxury villas and residences are available to purchase in the world’s most sought-after destinations. Experience the best of both worlds and explore our remarkable collection of luxury vacation homes. Discover a world that doesn’t just welcome you – but that truly knows you. Across our global collection of destinations, we invite you to experience a more personal, intuitive level of service and care where every moment is tailored to you.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 107,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Plan your dream vacation, wedding, or business trip in style",
+        "archetype": "Magician",
+        "marker": "dream fulfillment promise",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "Discover a world that doesn’t just welcome you – but that truly knows you",
+        "archetype": "Lover",
+        "marker": "intimate recognition promise",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "a more personal, intuitive level of service and care",
+        "archetype": "Caregiver",
+        "marker": "personal attentive care promise",
+        "strength": 3
+      },
+      {
+        "id": "e4",
+        "phrase": "Our luxury villas and residences are available to purchase in the world’s most sought-after destinations",
+        "archetype": "Ruler",
+        "marker": "exclusive status signaling",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "Discover luxury hotels and resorts worldwide",
+        "archetype": "Explorer",
+        "marker": "worldwide destination discovery",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 12,
+      "Everyman": 14,
+      "Hero": 4,
+      "Rebel": 0,
+      "Explorer": 30,
+      "Sage": 8,
+      "Magician": 38,
+      "Lover": 42,
+      "Jester": 4,
+      "Caregiver": 52,
+      "Creator": 6,
+      "Ruler": 55
+    },
+    "top_two": [
+      {
+        "archetype": "Ruler",
+        "score": 55,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Caregiver",
+        "score": 52,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Confused",
+    "label_reason": "Ruler (55) leads Caregiver (52) by 3 and Caregiver leads Lover (42) by 10, so neither one nor two archetypes clearly lead."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

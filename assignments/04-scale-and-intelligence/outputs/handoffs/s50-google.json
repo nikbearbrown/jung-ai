@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-google",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Learn more about [brand]. Explore our innovative AI products and services, and how we're using technology to help improve lives around the world. Introducing Gemini 4 Neon. Neon brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. Explore our products and features across Search, [brand] Workspace, and more. Learn all about our leading AI models — and discover their capabilities. See how we’re tackling some of the most challenging problems in computer science. Link to Youtube Video (visible only when JS is disabled).",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 91,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "See how we’re tackling some of the most challenging problems in computer science",
+        "archetype": "Hero",
+        "marker": "confronting hard challenges",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "Learn all about our leading AI models",
+        "archetype": "Sage",
+        "marker": "knowledge-sharing authority",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Explore our innovative AI products and services",
+        "archetype": "Explorer",
+        "marker": "invitation to discover",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 6,
+      "Everyman": 12,
+      "Hero": 42,
+      "Rebel": 8,
+      "Explorer": 38,
+      "Sage": 62,
+      "Magician": 30,
+      "Lover": 4,
+      "Jester": 3,
+      "Caregiver": 28,
+      "Creator": 35,
+      "Ruler": 26
+    },
+    "top_two": [
+      {
+        "archetype": "Sage",
+        "score": 62,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Hero",
+        "score": 42,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Sage leads at 62, 20 points ahead of Hero."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

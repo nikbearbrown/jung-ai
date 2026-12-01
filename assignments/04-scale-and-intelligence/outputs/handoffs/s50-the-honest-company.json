@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-the-honest-company",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Shop [brand] for innovative formulas and designs on beauty, baby, cleaning products, and more. [brand] started with one core belief – personal care shouldn't be complicated. But let’s be real, it usually is. And finding products that actually work (and you feel good about you and your family using) often means scrutinizing labels, researching ingredients, and navigating what should be simple. We knew there had to be a better way. So we built it. From day one, our purpose has been to make life a little easier, and a lot more joyful, with thoughtfully crafted baby and personal care essentials you can trust. No compromises. No guesswork. No label decoding marathons.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 111,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "personal care shouldn't be complicated",
+        "archetype": "Innocent",
+        "marker": "simplicity as a core value",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "We knew there had to be a better way",
+        "archetype": "Rebel",
+        "marker": "challenges the status quo",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "So we built it",
+        "archetype": "Creator",
+        "marker": "builds its own solution",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "No label decoding marathons",
+        "archetype": "Jester",
+        "marker": "playful exaggeration of hassle",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "you feel good about you and your family using",
+        "archetype": "Caregiver",
+        "marker": "protective family focus",
+        "strength": 3
+      },
+      {
+        "id": "e6",
+        "phrase": "thoughtfully crafted baby and personal care essentials you can trust",
+        "archetype": "Caregiver",
+        "marker": "promise of trustworthy care",
+        "strength": 3
+      },
+      {
+        "id": "e7",
+        "phrase": "make life a little easier, and a lot more joyful",
+        "archetype": "Jester",
+        "marker": "promise of everyday joy",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 30,
+      "Everyman": 12,
+      "Hero": 8,
+      "Rebel": 38,
+      "Explorer": 6,
+      "Sage": 10,
+      "Magician": 14,
+      "Lover": 6,
+      "Jester": 30,
+      "Caregiver": 68,
+      "Creator": 40,
+      "Ruler": 10
+    },
+    "top_two": [
+      {
+        "archetype": "Caregiver",
+        "score": 68,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Creator",
+        "score": 40,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Caregiver leads at 68, 28 points ahead of Creator."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

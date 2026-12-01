@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-ebay",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "It's all here For over 30 years, [brand] has been a leading online shopping destination and the trusted marketplace where millions of buyers and sellers connect every day. Whether you're looking to buy vintage fashion, electronics, shoes, clothes, rare, or hard-to-find items, you can get them on the [brand] shopping app. Discover collectibles, luxury handbags, jewelry, watches, trading cards, home goods, auto parts, refurbished tech, and everyday essentials. Whether you're shopping for vintage, pre-loved, or brand-new finds, millions of listings from trusted sellers make it easy to find exactly what you're looking for. Stream it live Experience the thrill of [brand] Live.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 102,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "For over 30 years, [brand] has been a leading online shopping destination",
+        "archetype": "Ruler",
+        "marker": "heritage and market leadership claim",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "the trusted marketplace where millions of buyers and sellers connect every day",
+        "archetype": "Everyman",
+        "marker": "community connection promise",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Whether you're shopping for vintage, pre-loved, or brand-new finds",
+        "archetype": "Explorer",
+        "marker": "treasure-hunt discovery promise",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "It's all here",
+        "archetype": "Ruler",
+        "marker": "abundance and completeness claim",
+        "strength": 1
+      },
+      {
+        "id": "e5",
+        "phrase": "Experience the thrill of [brand] Live.",
+        "archetype": "Jester",
+        "marker": "live-in-the-moment excitement",
+        "strength": 2
+      },
+      {
+        "id": "e6",
+        "phrase": "Stream it live",
+        "archetype": "Jester",
+        "marker": "live-in-the-moment excitement",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 6,
+      "Everyman": 42,
+      "Hero": 4,
+      "Rebel": 2,
+      "Explorer": 44,
+      "Sage": 8,
+      "Magician": 8,
+      "Lover": 12,
+      "Jester": 30,
+      "Caregiver": 10,
+      "Creator": 6,
+      "Ruler": 45
+    },
+    "top_two": [
+      {
+        "archetype": "Ruler",
+        "score": 45,
+        "confidence": "low"
+      },
+      {
+        "archetype": "Explorer",
+        "score": 44,
+        "confidence": "low"
+      }
+    ],
+    "label": "Confused",
+    "label_reason": "No archetype reaches 50. The highest is Ruler at 45."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

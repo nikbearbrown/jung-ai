@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-converse",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "NEVER MISS A BEAT. UP TO 40% OFF SELECT STYLES! Shop Now. A pop of color is the secret ingredient to a stand-out look.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 24,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "NEVER MISS A BEAT.",
+        "archetype": "Jester",
+        "marker": "urgency to seize the moment",
+        "strength": 1
+      },
+      {
+        "id": "e2",
+        "phrase": "A pop of color is the secret ingredient to a stand-out look.",
+        "archetype": "Magician",
+        "marker": "transformative secret ingredient promise",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "A pop of color",
+        "archetype": "Lover",
+        "marker": "sensory delight language",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 4,
+      "Everyman": 8,
+      "Hero": 6,
+      "Rebel": 5,
+      "Explorer": 6,
+      "Sage": 2,
+      "Magician": 38,
+      "Lover": 30,
+      "Jester": 36,
+      "Caregiver": 3,
+      "Creator": 14,
+      "Ruler": 10
+    },
+    "top_two": [
+      {
+        "archetype": "Magician",
+        "score": 38,
+        "confidence": "low"
+      },
+      {
+        "archetype": "Jester",
+        "score": 36,
+        "confidence": "low"
+      }
+    ],
+    "label": "Confused",
+    "label_reason": "No archetype reaches 50. The highest is Magician at 38."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

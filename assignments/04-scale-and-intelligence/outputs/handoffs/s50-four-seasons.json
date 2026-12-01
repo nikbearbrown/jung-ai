@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-four-seasons",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Discover luxury hotels and resorts worldwide with [brand] Hotels and Resorts. Plan your dream vacation, wedding, or business trip in style. Whether staying for business or leisure, discover our most inspiring properties all around the world. Our luxury villas and residences are available to purchase in the world’s most sought-after destinations. Experience the best of both worlds and explore our remarkable collection of luxury vacation homes. Discover a world that doesn’t just welcome you – but that truly knows you. Across our global collection of destinations, we invite you to experience a more personal, intuitive level of service and care where every moment is tailored to you.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": "Ruler"
+  },
+  "extractor": {
+    "word_count": 107,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Discover a world that doesn’t just welcome you – but that truly knows you.",
+        "archetype": "Caregiver",
+        "marker": "personal recognition promise",
+        "strength": 3
+      },
+      {
+        "id": "e2",
+        "phrase": "we invite you to experience a more personal, intuitive level of service and care",
+        "archetype": "Caregiver",
+        "marker": "attentive service promise",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "in the world’s most sought-after destinations",
+        "archetype": "Ruler",
+        "marker": "exclusivity and prestige signal",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "Experience the best of both worlds",
+        "archetype": "Lover",
+        "marker": "indulgent experience promise",
+        "strength": 1
+      },
+      {
+        "id": "e5",
+        "phrase": "Plan your dream vacation",
+        "archetype": "Magician",
+        "marker": "dream fulfillment promise",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 8,
+      "Everyman": 10,
+      "Hero": 8,
+      "Rebel": 3,
+      "Explorer": 35,
+      "Sage": 12,
+      "Magician": 30,
+      "Lover": 45,
+      "Jester": 5,
+      "Caregiver": 72,
+      "Creator": 10,
+      "Ruler": 60
+    },
+    "top_two": [
+      {
+        "archetype": "Caregiver",
+        "score": 72,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Ruler",
+        "score": 60,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Mixed",
+    "label_reason": "Caregiver (72) and Ruler (60) are 12 points apart and both are well ahead of Lover (45)."
+  },
+  "coach": {
+    "intended_archetype": "Ruler",
+    "match": "partial",
+    "flagged_phrases": [
+      {
+        "evidence_id": "e1",
+        "phrase": "Discover a world that doesn’t just welcome you – but that truly knows you.",
+        "pulls_toward": "Caregiver",
+        "reason": "The promise that the brand truly knows the guest and welcomes them personally centers on attentive care, which is the Caregiver's protective role. The Ruler intent is about authority and prestige, not personal intimacy."
+      },
+      {
+        "evidence_id": "e2",
+        "phrase": "we invite you to experience a more personal, intuitive level of service and care",
+        "pulls_toward": "Caregiver",
+        "reason": "A more personal, intuitive level of service and care frames the brand as a nurturing host. A Ruler voice would emphasize the standard of service and command over it."
+      },
+      {
+        "evidence_id": "e5",
+        "phrase": "Plan your dream vacation",
+        "pulls_toward": "Magician",
+        "reason": "Dream fulfillment language promises to make wishes come true, which is the Magician's transformative role. A Ruler voice would describe success and control rather than wish-granting."
+      }
+    ],
+    "summary": "The copy reads as a blend, leaning more toward personal care and attentive service than toward authority and prestige. Its luxury and exclusivity signals, such as the world's most sought-after destinations, support the Ruler intent, but the guest-recognition and service-care language is the stronger voice."
+  }
+}

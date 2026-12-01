@@ -1,0 +1,99 @@
+{
+ "generated": "2026-11-30T22:26:01",
+ "raw_records": 201,
+ "clean_records": 179,
+ "rejected_records": 22,
+ "quality_rate_percent": 89.1,
+ "sources_with_data": 3,
+ "sources_unavailable": [],
+ "per_source": {
+  "home_page": {
+   "raw": 84,
+   "clean": 77
+  },
+  "app_store": {
+   "raw": 75,
+   "clean": 71
+  },
+  "rss_feed": {
+   "raw": 42,
+   "clean": 31
+  }
+ },
+ "rejected_by_reason": {
+  "too short: under 20 words": 6,
+  "empty: no copy could be read from the page": 2,
+  "language: does not look like English": 5,
+  "reviewed by hand: not the brand's own text": 9
+ },
+ "brands_in_reference_list": 96,
+ "brands_with_at_least_one_clean_record": 93,
+ "per_archetype": {
+  "Innocent": {
+   "records": 12,
+   "brands": 8
+  },
+  "Everyman": {
+   "records": 16,
+   "brands": 8
+  },
+  "Hero": {
+   "records": 17,
+   "brands": 8
+  },
+  "Rebel": {
+   "records": 10,
+   "brands": 6
+  },
+  "Explorer": {
+   "records": 13,
+   "brands": 8
+  },
+  "Sage": {
+   "records": 20,
+   "brands": 8
+  },
+  "Magician": {
+   "records": 15,
+   "brands": 7
+  },
+  "Lover": {
+   "records": 13,
+   "brands": 8
+  },
+  "Jester": {
+   "records": 13,
+   "brands": 8
+  },
+  "Caregiver": {
+   "records": 19,
+   "brands": 8
+  },
+  "Creator": {
+   "records": 15,
+   "brands": 8
+  },
+  "Ruler": {
+   "records": 16,
+   "brands": 8
+  }
+ },
+ "with_published_date": 102,
+ "word_count": {
+  "min": 20,
+  "median": 103,
+  "max": 120,
+  "total": 16059
+ },
+ "checks": {
+  "every clean record has all essential fields": true,
+  "every fetch_date is a valid YYYY-MM-DD date": true,
+  "every published_date is empty or a valid YYYY-MM-DD date": true,
+  "record_id is unique": true,
+  "no two clean records share the same text": true,
+  "word_count matches the text": true,
+  "every text is 20 to 120 words": true,
+  "every source_url starts with https://": true
+ },
+ "all_checks_pass": true
+}

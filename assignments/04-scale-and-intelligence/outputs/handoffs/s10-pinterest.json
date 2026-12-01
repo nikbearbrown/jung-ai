@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s10-pinterest",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "[brand] is a place of endless possibilities. You can: - Discover everyday inspiration - Shop styles you love - Try and learn something new Create boards, save Pins and make collages of all your inspiration. Unlock billions of ideas, from fashion tips and easy recipes to DIY projects and fresh ways to redo your space. Creating the life you love? It's Possible.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": "Creator"
+  },
+  "extractor": {
+    "word_count": 62,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Creating the life you love?",
+        "archetype": "Magician",
+        "marker": "promise of transformation",
+        "strength": 3
+      },
+      {
+        "id": "e2",
+        "phrase": "[brand] is a place of endless possibilities.",
+        "archetype": "Magician",
+        "marker": "promise of limitless possibility",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Create boards, save Pins and make collages of all your inspiration",
+        "archetype": "Creator",
+        "marker": "tools for personal creation",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "Unlock billions of ideas",
+        "archetype": "Creator",
+        "marker": "abundance of ideas",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "Try and learn something new",
+        "archetype": "Explorer",
+        "marker": "invitation to try new things",
+        "strength": 1
+      },
+      {
+        "id": "e6",
+        "phrase": "Discover everyday inspiration",
+        "archetype": "Explorer",
+        "marker": "invitation to discover",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 10,
+      "Everyman": 12,
+      "Hero": 4,
+      "Rebel": 3,
+      "Explorer": 48,
+      "Sage": 22,
+      "Magician": 66,
+      "Lover": 15,
+      "Jester": 8,
+      "Caregiver": 6,
+      "Creator": 72,
+      "Ruler": 5
+    },
+    "top_two": [
+      {
+        "archetype": "Creator",
+        "score": 72,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Magician",
+        "score": 66,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Mixed",
+    "label_reason": "Creator (72) and Magician (66) are 6 points apart and both are well ahead of Explorer (48)."
+  },
+  "coach": {
+    "intended_archetype": "Creator",
+    "match": "partial",
+    "flagged_phrases": [
+      {
+        "evidence_id": "e1",
+        "phrase": "Creating the life you love?",
+        "pulls_toward": "Magician",
+        "reason": "The promise that the reader's life can be transformed is Magician wish-fulfilment. Creator is about making something of lasting value with one's own hands, not about a changed life being delivered."
+      },
+      {
+        "evidence_id": "e2",
+        "phrase": "[brand] is a place of endless possibilities.",
+        "pulls_toward": "Magician",
+        "reason": "'Endless possibilities' promises limitless magic rather than making. Creator focuses on building specific things, so this reads more like Magician's dream-making."
+      },
+      {
+        "evidence_id": "e5",
+        "phrase": "Try and learn something new",
+        "pulls_toward": "Explorer",
+        "reason": "Inviting readers to try and learn new things points to Explorer's search for new experience. Creator's emphasis is on the act of making, not on the novelty of trying."
+      },
+      {
+        "evidence_id": "e6",
+        "phrase": "Discover everyday inspiration",
+        "pulls_toward": "Explorer",
+        "reason": "Discovery language frames the reader as someone finding things, which is Explorer's core motivation. Creator frames the reader as someone who makes."
+      }
+    ],
+    "summary": "The copy's tools for making boards, collages and pins, along with its abundance of ideas, sound like Creator. Its promise language and invitations to discover and try new things pull toward Magician and Explorer."
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-johnson-johnson",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Welcome to the official event app powered by [brand] MedTech. Designed exclusively for [brand] MedTech educational event attendees, this app is your all-access pass to an unforgettable experience. Download the app and enhance your event experience by exploring Agendas, sessions, and all the essential information about the event.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 48,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Designed exclusively for [brand] MedTech educational event attendees",
+        "archetype": "Ruler",
+        "marker": "exclusive membership framing",
+        "strength": 1
+      },
+      {
+        "id": "e2",
+        "phrase": "this app is your all-access pass to an unforgettable experience",
+        "archetype": "Explorer",
+        "marker": "all-access freedom promise",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Welcome to the official event app powered by [brand] MedTech",
+        "archetype": "Ruler",
+        "marker": "official authority positioning",
+        "strength": 1
+      },
+      {
+        "id": "e4",
+        "phrase": "all the essential information about the event",
+        "archetype": "Sage",
+        "marker": "knowledge access emphasis",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 5,
+      "Everyman": 12,
+      "Hero": 4,
+      "Rebel": 2,
+      "Explorer": 30,
+      "Sage": 24,
+      "Magician": 8,
+      "Lover": 3,
+      "Jester": 4,
+      "Caregiver": 6,
+      "Creator": 5,
+      "Ruler": 44
+    },
+    "top_two": [
+      {
+        "archetype": "Ruler",
+        "score": 44,
+        "confidence": "low"
+      },
+      {
+        "archetype": "Explorer",
+        "score": 30,
+        "confidence": "low"
+      }
+    ],
+    "label": "Confused",
+    "label_reason": "No archetype reaches 50. The highest is Ruler at 44."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-ted",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "[brand] is a nonprofit that shares educational and inspiring ideas with billions of people worldwide. Watch [brand] Talks and find ideas worth spreading. [brand]: Ideas change everything. With more information at our fingertips than ever before, learning should be getting easier ... yet the opposite seems to be true, says cognitive scientist Tania Lombrozo. Drawing on her research into how our minds understand and reason, she explores why more information can actually make learning harder — and shares the critical skill all great learners possess.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 85,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "shares educational and inspiring ideas with billions of people worldwide",
+        "archetype": "Sage",
+        "marker": "knowledge-sharing mission",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "Watch [brand] Talks and find ideas worth spreading.",
+        "archetype": "Sage",
+        "marker": "wisdom-spreading invitation",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Ideas change everything.",
+        "archetype": "Magician",
+        "marker": "transformative promise",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "why more information can actually make learning harder",
+        "archetype": "Sage",
+        "marker": "truth-seeking inquiry",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "shares the critical skill all great learners possess",
+        "archetype": "Sage",
+        "marker": "expert knowledge authority",
+        "strength": 2
+      },
+      {
+        "id": "e6",
+        "phrase": "Drawing on her research into how our minds understand and reason",
+        "archetype": "Sage",
+        "marker": "research-based understanding",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 4,
+      "Everyman": 10,
+      "Hero": 6,
+      "Rebel": 5,
+      "Explorer": 12,
+      "Sage": 88,
+      "Magician": 30,
+      "Lover": 3,
+      "Jester": 3,
+      "Caregiver": 10,
+      "Creator": 14,
+      "Ruler": 8
+    },
+    "top_two": [
+      {
+        "archetype": "Sage",
+        "score": 88,
+        "confidence": "high"
+      },
+      {
+        "archetype": "Magician",
+        "score": 30,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Sage leads at 88, 58 points ahead of Magician."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

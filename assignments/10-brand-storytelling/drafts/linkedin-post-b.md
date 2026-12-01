@@ -1,0 +1,1 @@
+Take your About page and a pencil, and mark each sentence with the archetype it sounds like. Most pages will not come out as one archetype, and ours did not either when we ran 50 readings to check. The piece explains how to read a blend, and when a blend is a voice and when it is drift. [link]

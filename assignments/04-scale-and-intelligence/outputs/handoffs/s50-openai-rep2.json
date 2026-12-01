@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-openai-rep2",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Introducing ChatGPT for iOS: [brand] latest advancements at your fingertips. This official app is free, syncs your history across devices, and brings you the latest from [brand], including the new image generator. With ChatGPT in your pocket, you’ll find: · Image generation–Generate original images from a description, or transform existing ones with a few simple words. · Advanced Voice Mode–Tap the soundwave icon to have a real-time convo on the go. Settle a dinner table debate, or practice a new language. · Photo upload—Snap or upload a picture to transcribe a handwritten recipe or get info about a landmark. · Creative inspiration—Find custom birthday gift ideas or create a personalized greeting card.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 112,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Generate original images from a description",
+        "archetype": "Creator",
+        "marker": "original creation promise",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "transform existing ones with a few simple words",
+        "archetype": "Magician",
+        "marker": "effortless transformation promise",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Find custom birthday gift ideas or create a personalized greeting card",
+        "archetype": "Creator",
+        "marker": "personalized creative expression",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "have a real-time convo on the go",
+        "archetype": "Everyman",
+        "marker": "casual conversational tone",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "With ChatGPT in your pocket",
+        "archetype": "Everyman",
+        "marker": "constant companion framing",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 10,
+      "Everyman": 40,
+      "Hero": 5,
+      "Rebel": 3,
+      "Explorer": 18,
+      "Sage": 32,
+      "Magician": 42,
+      "Lover": 4,
+      "Jester": 12,
+      "Caregiver": 8,
+      "Creator": 62,
+      "Ruler": 12
+    },
+    "top_two": [
+      {
+        "archetype": "Creator",
+        "score": 62,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Magician",
+        "score": 42,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Creator leads at 62, 20 points ahead of Magician."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

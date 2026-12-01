@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-coca-cola",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Experience the official Coca‑Cola® site to find your favorite drink and discover new products, promos & offers, and more. Shop all [brand] sodas here. The Coca‑Cola® Official Site for Drinks & Experiences. Spin the Coca‑Cola Holiday Wheel and play for your chance to win an instant prize - plus enter for a chance to win an Alaska trip for two. Whether you're a lifelong fan or experiencing the magic for the first time, the Caravan is where holiday traditions come to life. Enter today for a chance to win 24 (or equivalent) of your favorite Coca‑Cola drinks a month for an entire year. From vitaminwater to Sprite, and so much more, a year supply could be yours.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 117,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "experiencing the magic for the first time",
+        "archetype": "Magician",
+        "marker": "promise of wonder and magic",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "the Caravan is where holiday traditions come to life",
+        "archetype": "Everyman",
+        "marker": "shared holiday ritual belonging",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Spin the Coca‑Cola Holiday Wheel and play for your chance to win an instant prize",
+        "archetype": "Jester",
+        "marker": "playful chance-based fun",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "a year supply could be yours",
+        "archetype": "Ruler",
+        "marker": "abundance and prosperity promise",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "Whether you're a lifelong fan",
+        "archetype": "Everyman",
+        "marker": "loyal community membership",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 12,
+      "Everyman": 50,
+      "Hero": 5,
+      "Rebel": 3,
+      "Explorer": 22,
+      "Sage": 8,
+      "Magician": 55,
+      "Lover": 12,
+      "Jester": 35,
+      "Caregiver": 5,
+      "Creator": 8,
+      "Ruler": 40
+    },
+    "top_two": [
+      {
+        "archetype": "Magician",
+        "score": 55,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Everyman",
+        "score": 50,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Confused",
+    "label_reason": "Magician (55) leads Everyman (50) by 5 and Everyman leads Ruler (40) by 10, so neither one nor two archetypes clearly lead."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

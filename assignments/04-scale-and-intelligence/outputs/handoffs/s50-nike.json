@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-nike",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Black Friday is here. Use code BFRIDAY for up to 50% off select [brand] shoes, clothing and gear through 11/28. [brand] delivers innovative products, experiences and services to inspire athletes. The gymnast's holiday picks pair plush warmth with effortless style. Eight storied names. Eight unmistakable identities. Introducing the Specter Edition Collection. Explore top picks from cozy fleece to iconic kicks. ACG Lava jackets are designed to suit your specific idea of cold-weather adventure. Timeless silhouettes, elevated for effortless style. Introducing iconic shapes and athletic details in a collection inspired by the classics. Eight storied names. Eight unmistakable identities.Introducing the Specter Edition Collection. Timeless silhouettes, elevated for effortless style.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 108,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "ACG Lava jackets are designed to suit your specific idea of cold-weather adventure.",
+        "archetype": "Explorer",
+        "marker": "adventure defined by personal freedom",
+        "strength": 3
+      },
+      {
+        "id": "e2",
+        "phrase": "The gymnast's holiday picks pair plush warmth with effortless style.",
+        "archetype": "Lover",
+        "marker": "sensory comfort and indulgence",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Eight unmistakable identities.",
+        "archetype": "Explorer",
+        "marker": "distinct self-expression",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "[brand] delivers innovative products, experiences and services to inspire athletes.",
+        "archetype": "Hero",
+        "marker": "inspiring athletes to achieve",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "Introducing iconic shapes and athletic details in a collection inspired by the classics.",
+        "archetype": "Creator",
+        "marker": "classic designs reimagined",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 5,
+      "Everyman": 6,
+      "Hero": 32,
+      "Rebel": 3,
+      "Explorer": 40,
+      "Sage": 8,
+      "Magician": 10,
+      "Lover": 28,
+      "Jester": 3,
+      "Caregiver": 8,
+      "Creator": 36,
+      "Ruler": 18
+    },
+    "top_two": [
+      {
+        "archetype": "Explorer",
+        "score": 40,
+        "confidence": "low"
+      },
+      {
+        "archetype": "Creator",
+        "score": 36,
+        "confidence": "low"
+      }
+    ],
+    "label": "Confused",
+    "label_reason": "No archetype reaches 50. The highest is Explorer at 40."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

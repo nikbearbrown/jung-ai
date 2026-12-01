@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s10-lonely-planet",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "[brand] has helped people explore the world for over 50 years. View travel guides, expert tips, and itineraries for every budget and travel style. Love travel? Discover, plan and book your perfect trip with expert advice, travel guides, destination information and inspiration from [brand].",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": "Explorer"
+  },
+  "extractor": {
+    "word_count": 44,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "has helped people explore the world for over 50 years",
+        "archetype": "Explorer",
+        "marker": "heritage of exploration",
+        "strength": 3
+      },
+      {
+        "id": "e2",
+        "phrase": "Discover, plan and book your perfect trip",
+        "archetype": "Explorer",
+        "marker": "invitation to discover",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "with expert advice, travel guides, destination information and inspiration",
+        "archetype": "Sage",
+        "marker": "expert authority and guidance",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "itineraries for every budget and travel style",
+        "archetype": "Everyman",
+        "marker": "inclusive for every traveler",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 8,
+      "Everyman": 24,
+      "Hero": 5,
+      "Rebel": 2,
+      "Explorer": 78,
+      "Sage": 52,
+      "Magician": 12,
+      "Lover": 14,
+      "Jester": 4,
+      "Caregiver": 10,
+      "Creator": 12,
+      "Ruler": 6
+    },
+    "top_two": [
+      {
+        "archetype": "Explorer",
+        "score": 78,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Sage",
+        "score": 52,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Explorer leads at 78, 26 points ahead of Sage."
+  },
+  "coach": {
+    "intended_archetype": "Explorer",
+    "match": "match",
+    "flagged_phrases": [
+      {
+        "evidence_id": "e3",
+        "phrase": "with expert advice, travel guides, destination information and inspiration",
+        "pulls_toward": "Sage",
+        "reason": "Phrases like \"expert advice\" and \"expert advice, travel guides\" position the brand as an authority guiding the reader. Explorer is about personal discovery, not being told what to know."
+      },
+      {
+        "evidence_id": "e4",
+        "phrase": "itineraries for every budget and travel style",
+        "pulls_toward": "Everyman",
+        "reason": "\"For every budget and travel style\" frames the offer around fitting everyone in. That emphasis on belonging and inclusion is Everyman's, not Explorer's focus on the open road and personal freedom."
+      }
+    ],
+    "summary": "The copy mostly reads as Explorer, with its heritage of helping people explore and its invitation to discover and plan a trip. Its emphasis on expert guidance and on serving every type of traveler pulls somewhat toward Sage and Everyman."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-polaroid",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Capture your holiday memories with [brand] this Black Friday. Discover exclusive deals on our cameras, printers & accessories, perfect for gifting or keeping. Bundle up for Black Friday. From stocking up on film to making gifts, start getting creative for the wild season ahead. Share our love of instant photography? Become a [brand] Member to get 10% off your first order (within 30 days of signing up). You’ll join a growing community of like-minded creators who get early access to special events and offers, and 30% off all accessories all year long. It’s free and easy to sign up, so what’s not to love?",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 104,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Capture your holiday memories with [brand] this Black Friday",
+        "archetype": "Innocent",
+        "marker": "nostalgic memory-keeping",
+        "strength": 1
+      },
+      {
+        "id": "e2",
+        "phrase": "start getting creative for the wild season ahead",
+        "archetype": "Creator",
+        "marker": "invitation to make and create",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Share our love of instant photography?",
+        "archetype": "Lover",
+        "marker": "expressed passion for craft",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "join a growing community of like-minded creators",
+        "archetype": "Everyman",
+        "marker": "belonging through community",
+        "strength": 3
+      },
+      {
+        "id": "e5",
+        "phrase": "what’s not to love?",
+        "archetype": "Jester",
+        "marker": "playful rhetorical lightness",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 22,
+      "Everyman": 45,
+      "Hero": 5,
+      "Rebel": 3,
+      "Explorer": 12,
+      "Sage": 8,
+      "Magician": 10,
+      "Lover": 30,
+      "Jester": 22,
+      "Caregiver": 12,
+      "Creator": 55,
+      "Ruler": 14
+    },
+    "top_two": [
+      {
+        "archetype": "Creator",
+        "score": 55,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Everyman",
+        "score": 45,
+        "confidence": "low"
+      }
+    ],
+    "label": "Mixed",
+    "label_reason": "Creator (55) and Everyman (45) are 10 points apart and both are well ahead of Lover (30)."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

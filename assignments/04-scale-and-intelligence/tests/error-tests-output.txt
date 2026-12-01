@@ -1,0 +1,16 @@
+| # | Case | Expected status | Got | Stand-in calls (expected) | Contract check | error field |
+|---|---|---|---|---|---|---|
+| 1 | too short (7 words) | too_short | too_short | 0 (0) | PASS | Input check: the copy has 7 words and the minimum is 20. |
+| 2 | empty copy | error | error | 0 (0) | PASS | Input check: the request has no copy. |
+| 3 | copy field missing | error | error | 0 (0) | PASS | Input check: the request has no copy. |
+| 4 | copy over 5,000 characters | error | error | 0 (0) | PASS | Input check: the copy is over the 5000-character limit. |
+| 5 | copy_type from the wrong track | error | error | 0 (0) | PASS | Input check: copy_type does not belong to this whose_brand. |
+| 6 | intended archetype 'Outlaw' (not one of the 12 names) | error | error | 0 (0) | PASS | Input check: intended_archetype must be one of the 12 names or null. |
+| 7 | malformed reply once, then a good one (retry works) | ok | ok | 6 (6) | PASS |  |
+| 8 | malformed reply every time | error | error | 2 (2) | PASS | Pattern Extractor failed: malformed reply: no JSON object in the reply. |
+| 9 | extractor invents its phrases | error | error | 1 (1) | PASS | Pattern Extractor failed: every phrase it quoted was missing from the copy. |
+| 10 | model call slower than the timeout (timeout set to 2 s for the test) | error | error | 2 (2) | PASS | Pattern Extractor failed: timed out after 2 seconds. |
+| 11 | model process exits with an error | error | error | 2 (2) | PASS | Pattern Extractor failed: exit code 1. |
+| 12 | no intended archetype (coach makes no call) | ok | ok | 2 (2) | PASS |  |
+
+12 of 12 cases behaved as expected.

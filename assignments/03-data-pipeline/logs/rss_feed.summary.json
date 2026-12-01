@@ -1,0 +1,13 @@
+{
+ "source": "rss_feed",
+ "status": "ok",
+ "message": null,
+ "records": 42,
+ "attempts": 148,
+ "results": {
+  "ok": 92,
+  "skipped": 56
+ },
+ "seconds": 355.3,
+ "fetch_date": "2026-11-30"
+}

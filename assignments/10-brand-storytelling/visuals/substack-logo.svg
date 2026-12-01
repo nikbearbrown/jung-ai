@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>Jung AI</title>
+<rect width="256" height="256" fill="#FAF7F2"/>
+<line x1="128.00" y1="97.60" x2="128.00" y2="59.60" stroke="#1C1C1C" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="143.20" y1="101.67" x2="162.20" y2="68.76" stroke="#1C1C1C" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="154.33" y1="112.80" x2="187.24" y2="93.80" stroke="#1C1C1C" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="158.40" y1="128.00" x2="196.40" y2="128.00" stroke="#1C1C1C" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="154.33" y1="143.20" x2="187.24" y2="162.20" stroke="#1C1C1C" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="143.20" y1="154.33" x2="179.30" y2="216.85" stroke="#8C1D18" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="128.00" y1="158.40" x2="128.00" y2="196.40" stroke="#1C1C1C" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="112.80" y1="154.33" x2="93.80" y2="187.24" stroke="#1C1C1C" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="101.67" y1="143.20" x2="68.76" y2="162.20" stroke="#1C1C1C" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="97.60" y1="128.00" x2="40.60" y2="128.00" stroke="#1F4E79" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="101.67" y1="112.80" x2="68.76" y2="93.80" stroke="#1C1C1C" stroke-width="13.30" stroke-linecap="round"/>
+<line x1="112.80" y1="101.67" x2="93.80" y2="68.76" stroke="#1C1C1C" stroke-width="13.30" stroke-linecap="round"/>
+</svg>

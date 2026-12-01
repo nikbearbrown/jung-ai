@@ -1,0 +1,10 @@
+[
+ {
+  "brand": "Google",
+  "feed": "https://about.google/index.rss"
+ },
+ {
+  "brand": "Johnson & Johnson",
+  "feed": "https://www.jnj.com/index.rss"
+ }
+]

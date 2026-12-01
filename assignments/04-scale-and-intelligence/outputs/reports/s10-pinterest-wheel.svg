@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 640" width="660" height="640" role="img" aria-label="Archetype wheel. Top two: Creator 72, Magician 66. Label: Mixed.">
+<rect width="660" height="640" fill="#ffffff"/>
+<text x="32" y="40" font-size="20" font-weight="700" fill="#1c1c1c" font-family="Inter, Helvetica, Arial, sans-serif">Archetype wheel: Pinterest</text>
+<text x="32" y="64" font-size="14" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Label: Mixed. Two archetypes share the lead.</text>
+<polygon points="330.0,267.3 361.4,275.7 384.3,298.6 392.7,330.0 384.3,361.4 361.4,384.3 330.0,392.7 298.7,384.3 275.7,361.4 267.3,330.0 275.7,298.6 298.6,275.7" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<polygon points="330.0,204.6 392.7,221.4 438.6,267.3 455.4,330.0 438.6,392.7 392.7,438.6 330.0,455.4 267.3,438.6 221.4,392.7 204.6,330.0 221.4,267.3 267.3,221.4" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<polygon points="330.0,140.0 425.0,165.5 494.5,235.0 520.0,330.0 494.5,425.0 425.0,494.5 330.0,520.0 235.0,494.5 165.5,425.0 140.0,330.0 165.5,235.0 235.0,165.5" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<line x1="330" y1="330" x2="330.0" y2="140.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="330.0" y="126.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Innocent 10</text>
+<line x1="330" y1="330" x2="425.0" y2="165.5" stroke="#d9d6cf" stroke-width="1"/>
+<text x="434.0" y="153.9" text-anchor="start" font-size="13" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Everyman 12</text>
+<line x1="330" y1="330" x2="494.5" y2="235.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="510.1" y="230.0" text-anchor="start" font-size="13" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Hero 4</text>
+<line x1="330" y1="330" x2="520.0" y2="330.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="538.0" y="334.0" text-anchor="start" font-size="13" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Rebel 3</text>
+<line x1="330" y1="330" x2="494.5" y2="425.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="510.1" y="438.0" text-anchor="start" font-size="13" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Explorer 48</text>
+<line x1="330" y1="330" x2="425.0" y2="494.5" stroke="#d9d6cf" stroke-width="1"/>
+<text x="434.0" y="514.1" text-anchor="start" font-size="13" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Sage 22</text>
+<line x1="330" y1="330" x2="330.0" y2="520.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="330.0" y="542.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c1c1c" font-family="Inter, Helvetica, Arial, sans-serif">Magician 66</text>
+<line x1="330" y1="330" x2="235.0" y2="494.5" stroke="#d9d6cf" stroke-width="1"/>
+<text x="226.0" y="514.1" text-anchor="end" font-size="13" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Lover 15</text>
+<line x1="330" y1="330" x2="165.5" y2="425.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="149.9" y="438.0" text-anchor="end" font-size="13" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Jester 8</text>
+<line x1="330" y1="330" x2="140.0" y2="330.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="122.0" y="334.0" text-anchor="end" font-size="13" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Caregiver 6</text>
+<line x1="330" y1="330" x2="165.5" y2="235.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="149.9" y="230.0" text-anchor="end" font-size="13" font-weight="700" fill="#1c1c1c" font-family="Inter, Helvetica, Arial, sans-serif">Creator 72 (intended)</text>
+<line x1="330" y1="330" x2="235.0" y2="165.5" stroke="#d9d6cf" stroke-width="1"/>
+<text x="226.0" y="153.9" text-anchor="end" font-size="13" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Ruler 5</text>
+<polygon points="330.0,311.0 341.4,310.3 336.6,326.2 335.7,330.0 409.0,375.6 350.9,366.2 330.0,455.4 315.8,354.7 316.8,337.6 318.6,330.0 211.5,261.6 325.2,321.8" fill="#2a78d6" fill-opacity="0.15" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="330.0" cy="311.0" r="2.5" fill="#2a78d6"/>
+<circle cx="341.4" cy="310.3" r="2.5" fill="#2a78d6"/>
+<circle cx="336.6" cy="326.2" r="2.5" fill="#2a78d6"/>
+<circle cx="335.7" cy="330.0" r="2.5" fill="#2a78d6"/>
+<circle cx="409.0" cy="375.6" r="2.5" fill="#2a78d6"/>
+<circle cx="350.9" cy="366.2" r="2.5" fill="#2a78d6"/>
+<circle cx="330.0" cy="455.4" r="4" fill="#2a78d6"/>
+<circle cx="315.8" cy="354.7" r="2.5" fill="#2a78d6"/>
+<circle cx="316.8" cy="337.6" r="2.5" fill="#2a78d6"/>
+<circle cx="318.6" cy="330.0" r="2.5" fill="#2a78d6"/>
+<circle cx="211.5" cy="261.6" r="4" fill="#2a78d6"/>
+<circle cx="325.2" cy="321.8" r="2.5" fill="#2a78d6"/>
+<circle cx="165.5" cy="235.0" r="6" fill="none" stroke="#eb6834" stroke-width="2.5"/>
+<text x="32" y="620" font-size="12" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Scores from a real run (s10-pinterest). Orange ring: the intended archetype. Not calibrated.</text>
+</svg>

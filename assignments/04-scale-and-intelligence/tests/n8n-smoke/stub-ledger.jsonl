@@ -1,0 +1,13 @@
+{"kind": "call", "ts": "2026-11-30T22:32:03", "run_id": "n8n-errtest-malformed", "agent": "extractor", "attempt": 1, "model": "stub", "seconds": 0.02, "outcome": "ok"}
+{"kind": "note", "note": "malformed", "run_id": "n8n-errtest-malformed", "agent": "extractor", "attempt": 1, "detail": "malformed reply: no JSON object in the reply"}
+{"kind": "call", "ts": "2026-11-30T22:32:03", "run_id": "n8n-errtest-malformed", "agent": "extractor", "attempt": 2, "model": "stub", "seconds": 0.02, "outcome": "ok"}
+{"kind": "note", "note": "malformed", "run_id": "n8n-errtest-malformed", "agent": "extractor", "attempt": 2, "detail": "malformed reply: no JSON object in the reply"}
+{"kind": "call", "ts": "2026-11-30T22:32:10", "run_id": "n8n-errtest-retry", "agent": "extractor", "attempt": 1, "model": "stub", "seconds": 0.02, "outcome": "ok"}
+{"kind": "note", "note": "malformed", "run_id": "n8n-errtest-retry", "agent": "extractor", "attempt": 1, "detail": "malformed reply: no JSON object in the reply"}
+{"kind": "call", "ts": "2026-11-30T22:32:10", "run_id": "n8n-errtest-retry", "agent": "extractor", "attempt": 2, "model": "stub", "seconds": 0.02, "outcome": "ok"}
+{"kind": "call", "ts": "2026-11-30T22:32:10", "run_id": "n8n-errtest-retry", "agent": "scorer", "attempt": 1, "model": "stub", "seconds": 0.02, "outcome": "ok"}
+{"kind": "note", "note": "malformed", "run_id": "n8n-errtest-retry", "agent": "scorer", "attempt": 1, "detail": "malformed reply: no JSON object in the reply"}
+{"kind": "call", "ts": "2026-11-30T22:32:10", "run_id": "n8n-errtest-retry", "agent": "scorer", "attempt": 2, "model": "stub", "seconds": 0.02, "outcome": "ok"}
+{"kind": "call", "ts": "2026-11-30T22:32:10", "run_id": "n8n-errtest-retry", "agent": "coach", "attempt": 1, "model": "stub", "seconds": 0.02, "outcome": "ok"}
+{"kind": "note", "note": "malformed", "run_id": "n8n-errtest-retry", "agent": "coach", "attempt": 1, "detail": "malformed reply: no JSON object in the reply"}
+{"kind": "call", "ts": "2026-11-30T22:32:10", "run_id": "n8n-errtest-retry", "agent": "coach", "attempt": 2, "model": "stub", "seconds": 0.02, "outcome": "ok"}

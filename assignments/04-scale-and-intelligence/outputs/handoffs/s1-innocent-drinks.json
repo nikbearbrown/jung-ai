@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s1-innocent-drinks",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "We're [brand] and we make natural, tasty little drinks. Find out more about our big dreams to help people and the planet. give us a follow. Since we started doing business back in 1999, we've been committed to doing it in the right way – standing up for what matters and leaving things better than we find them. We've been a proud B Corp since 2018, meaning we're officially using business as a force for good. And we put people and the planet at the heart of everything we do, like giving 10% of our profits to good causes and building our all-electric drinks factory, the Blender. People say we're weirdly obsessed with fruit and veg.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": "Innocent"
+  },
+  "extractor": {
+    "word_count": 116,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "we make natural, tasty little drinks",
+        "archetype": "Innocent",
+        "marker": "simple wholesome product voice",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "Find out more about our big dreams to help people and the planet",
+        "archetype": "Caregiver",
+        "marker": "care for people and planet",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "standing up for what matters and leaving things better than we find them",
+        "archetype": "Hero",
+        "marker": "principled stand for what matters",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "using business as a force for good",
+        "archetype": "Hero",
+        "marker": "business as force for good",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "giving 10% of our profits to good causes",
+        "archetype": "Caregiver",
+        "marker": "profits given to causes",
+        "strength": 2
+      },
+      {
+        "id": "e6",
+        "phrase": "People say we're weirdly obsessed with fruit and veg.",
+        "archetype": "Jester",
+        "marker": "playful self-aware quirk",
+        "strength": 3
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 30,
+      "Everyman": 8,
+      "Hero": 42,
+      "Rebel": 6,
+      "Explorer": 5,
+      "Sage": 12,
+      "Magician": 22,
+      "Lover": 4,
+      "Jester": 30,
+      "Caregiver": 58,
+      "Creator": 14,
+      "Ruler": 6
+    },
+    "top_two": [
+      {
+        "archetype": "Caregiver",
+        "score": 58,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Hero",
+        "score": 42,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Caregiver leads at 58, 16 points ahead of Hero."
+  },
+  "coach": {
+    "intended_archetype": "Innocent",
+    "match": "mismatch",
+    "flagged_phrases": [
+      {
+        "evidence_id": "e2",
+        "phrase": "Find out more about our big dreams to help people and the planet",
+        "pulls_toward": "Caregiver",
+        "reason": "Talk of \"big dreams to help people and the planet\" centres on caring for others, which is Caregiver's protective purpose rather than Innocent's simple pleasure in good things."
+      },
+      {
+        "evidence_id": "e3",
+        "phrase": "standing up for what matters and leaving things better than we find them",
+        "pulls_toward": "Hero",
+        "reason": "\"Standing up for what matters\" frames the brand as taking a principled stand, a Hero's proof of worth through action, not the unforced goodness of Innocent."
+      },
+      {
+        "evidence_id": "e4",
+        "phrase": "using business as a force for good",
+        "pulls_toward": "Hero",
+        "reason": "\"Using business as a force for good\" is a mission-driven claim about changing the world through effort, which reads as Hero rather than Innocent's uncomplicated optimism."
+      },
+      {
+        "evidence_id": "e5",
+        "phrase": "giving 10% of our profits to good causes",
+        "pulls_toward": "Caregiver",
+        "reason": "Giving a share of profits to causes signals care for others through giving back, a Caregiver act, where Innocent would stay with the product and its simplicity."
+      },
+      {
+        "evidence_id": "e6",
+        "phrase": "People say we're weirdly obsessed with fruit and veg.",
+        "pulls_toward": "Jester",
+        "reason": "The self-aware joke about being \"weirdly obsessed\" with fruit and veg is playful teasing that puts fun first, a Jester move rather than Innocent's earnest simplicity."
+      }
+    ],
+    "summary": "The copy describes simple, tasty drinks in an Innocent way, but most of it focuses on purpose, causes, and standards, which read as Caregiver and Hero. The result is a socially committed brand voice more than a pure, unforced one."
+  }
+}

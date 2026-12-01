@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-cards-against-humanity",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "[brand] is a party game for horrible people. [brand]. Sant-O-Naise® is here! Our jolly red egg-noggy spread with 30 cards submerged in every jar! [brand] is a fill-in-the-blank party game that turns your awkward personality and lackluster social skills into hours of fun! Wow. The game is simple. Each round, one player asks a question from a black card, and everyone else answers with their funniest white card. Since day one, [brand] has been available as a free download on our website. You can download the PDFs and printing instructions right here—all you need is a printer, scissors, and a prehensile appendage.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 102,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "[brand] is a party game for horrible people.",
+        "archetype": "Jester",
+        "marker": "irreverent self-mocking tone",
+        "strength": 3
+      },
+      {
+        "id": "e2",
+        "phrase": "turns your awkward personality and lackluster social skills into hours of fun!",
+        "archetype": "Jester",
+        "marker": "playful mockery of players",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "Our jolly red egg-noggy spread with 30 cards submerged in every jar!",
+        "archetype": "Jester",
+        "marker": "whimsical festive product voice",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "all you need is a printer, scissors, and a prehensile appendage.",
+        "archetype": "Jester",
+        "marker": "absurd comic wit",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "Since day one, [brand] has been available as a free download on our website.",
+        "archetype": "Everyman",
+        "marker": "free access for all",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 3,
+      "Everyman": 30,
+      "Hero": 4,
+      "Rebel": 12,
+      "Explorer": 5,
+      "Sage": 5,
+      "Magician": 8,
+      "Lover": 4,
+      "Jester": 86,
+      "Caregiver": 3,
+      "Creator": 14,
+      "Ruler": 3
+    },
+    "top_two": [
+      {
+        "archetype": "Jester",
+        "score": 86,
+        "confidence": "high"
+      },
+      {
+        "archetype": "Everyman",
+        "score": 30,
+        "confidence": "low"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Jester leads at 86, 56 points ahead of Everyman."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

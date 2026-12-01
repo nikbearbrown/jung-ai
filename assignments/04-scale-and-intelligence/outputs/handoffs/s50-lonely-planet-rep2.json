@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-lonely-planet-rep2",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "[brand] has helped people explore the world for over 50 years. View travel guides, expert tips, and itineraries for every budget and travel style. Love travel? Discover, plan and book your perfect trip with expert advice, travel guides, destination information and inspiration from [brand].",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 44,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "helped people explore the world for over 50 years",
+        "archetype": "Explorer",
+        "marker": "heritage of exploration",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "for every budget and travel style",
+        "archetype": "Everyman",
+        "marker": "inclusive for all travellers",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "with expert advice, travel guides, destination information and inspiration",
+        "archetype": "Sage",
+        "marker": "expert knowledge authority",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "Discover, plan and book your perfect trip",
+        "archetype": "Magician",
+        "marker": "promise of perfect experience",
+        "strength": 1
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 12,
+      "Everyman": 42,
+      "Hero": 5,
+      "Rebel": 2,
+      "Explorer": 68,
+      "Sage": 62,
+      "Magician": 30,
+      "Lover": 18,
+      "Jester": 6,
+      "Caregiver": 10,
+      "Creator": 8,
+      "Ruler": 8
+    },
+    "top_two": [
+      {
+        "archetype": "Explorer",
+        "score": 68,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Sage",
+        "score": 62,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Mixed",
+    "label_reason": "Explorer (68) and Sage (62) are 6 points apart and both are well ahead of Everyman (42)."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

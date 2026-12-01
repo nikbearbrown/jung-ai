@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-openai-rep3",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Introducing ChatGPT for iOS: [brand] latest advancements at your fingertips. This official app is free, syncs your history across devices, and brings you the latest from [brand], including the new image generator. With ChatGPT in your pocket, you’ll find: · Image generation–Generate original images from a description, or transform existing ones with a few simple words. · Advanced Voice Mode–Tap the soundwave icon to have a real-time convo on the go. Settle a dinner table debate, or practice a new language. · Photo upload—Snap or upload a picture to transcribe a handwritten recipe or get info about a landmark. · Creative inspiration—Find custom birthday gift ideas or create a personalized greeting card.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 112,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Generate original images from a description",
+        "archetype": "Creator",
+        "marker": "original creation on demand",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "transform existing ones with a few simple words",
+        "archetype": "Magician",
+        "marker": "effortless transformation promise",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "latest advancements at your fingertips",
+        "archetype": "Magician",
+        "marker": "instant access to power",
+        "strength": 2
+      },
+      {
+        "id": "e4",
+        "phrase": "Find custom birthday gift ideas or create a personalized greeting card",
+        "archetype": "Lover",
+        "marker": "personal gifts for loved ones",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "Settle a dinner table debate, or practice a new language",
+        "archetype": "Jester",
+        "marker": "playful everyday fun",
+        "strength": 1
+      },
+      {
+        "id": "e6",
+        "phrase": "Tap the soundwave icon to have a real-time convo on the go",
+        "archetype": "Everyman",
+        "marker": "casual friendly register",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 8,
+      "Everyman": 30,
+      "Hero": 5,
+      "Rebel": 5,
+      "Explorer": 12,
+      "Sage": 15,
+      "Magician": 40,
+      "Lover": 25,
+      "Jester": 20,
+      "Caregiver": 10,
+      "Creator": 45,
+      "Ruler": 15
+    },
+    "top_two": [
+      {
+        "archetype": "Creator",
+        "score": 45,
+        "confidence": "low"
+      },
+      {
+        "archetype": "Magician",
+        "score": 40,
+        "confidence": "low"
+      }
+    ],
+    "label": "Confused",
+    "label_reason": "No archetype reaches 50. The highest is Creator at 45."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}

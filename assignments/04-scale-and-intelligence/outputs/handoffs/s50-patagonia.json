@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "run_id": "s50-patagonia",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Our values reflect those of a business started by a band of climbers and surfers, and the minimalist style they promoted in their lives and their sports. Our Core Values. Black Friday and every day, we offer new and used gear that lasts. After we invest in business priorities like product innovation and working to clean up our own mess, the rest of our profits go to saving our home planet. Find the perfect gifts for the ones you love. This holiday season, give gear built for big airs, long trails and the quiet moments in between. Everything we make is backed by our Ironclad Guarantee. Orders are shipped within 1-2 business days and arrive within 3-10 business days.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": null
+  },
+  "extractor": {
+    "word_count": 119,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "a business started by a band of climbers and surfers",
+        "archetype": "Explorer",
+        "marker": "adventurous founding story",
+        "strength": 2
+      },
+      {
+        "id": "e2",
+        "phrase": "the minimalist style they promoted in their lives and their sports",
+        "archetype": "Innocent",
+        "marker": "simplicity as a way of life",
+        "strength": 2
+      },
+      {
+        "id": "e3",
+        "phrase": "the rest of our profits go to saving our home planet",
+        "archetype": "Caregiver",
+        "marker": "planet-protecting mission",
+        "strength": 3
+      },
+      {
+        "id": "e4",
+        "phrase": "Find the perfect gifts for the ones you love.",
+        "archetype": "Lover",
+        "marker": "affection for loved ones",
+        "strength": 2
+      },
+      {
+        "id": "e5",
+        "phrase": "give gear built for big airs, long trails and the quiet moments in between",
+        "archetype": "Explorer",
+        "marker": "adventure paired with stillness",
+        "strength": 2
+      },
+      {
+        "id": "e6",
+        "phrase": "Everything we make is backed by our Ironclad Guarantee.",
+        "archetype": "Caregiver",
+        "marker": "promise of protection",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 40,
+      "Everyman": 12,
+      "Hero": 12,
+      "Rebel": 4,
+      "Explorer": 72,
+      "Sage": 10,
+      "Magician": 4,
+      "Lover": 25,
+      "Jester": 5,
+      "Caregiver": 55,
+      "Creator": 18,
+      "Ruler": 5
+    },
+    "top_two": [
+      {
+        "archetype": "Explorer",
+        "score": 72,
+        "confidence": "medium"
+      },
+      {
+        "archetype": "Caregiver",
+        "score": 55,
+        "confidence": "medium"
+      }
+    ],
+    "label": "Single",
+    "label_reason": "Explorer leads at 72, 17 points ahead of Caregiver."
+  },
+  "coach": {
+    "intended_archetype": null,
+    "match": "not_checked",
+    "flagged_phrases": [],
+    "summary": "No intended archetype was given, so nothing was compared."
+  }
+}
