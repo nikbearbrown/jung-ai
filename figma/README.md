@@ -5,10 +5,13 @@ repo, then paste one prompt per board. Each prompt tells Claude to read a folder
 build a FigJam board from it on your own Figma account. There are sixteen prompts in
 [`prompts/`](prompts/).
 
-**Not yet tested.** These prompts have not been run through the Figma connector. The boards on Nik
-Bear Brown's account ([list](../FIGMA-BOARDS.md)) were built a different way, by a script in the
-browser, because the connector would not sign in that day. Treat the first board you build as the
-test, and open an issue or a pull request with what you had to change.
+**Tested once.** On 1 December 2026 the Assignment 2 prompt was run as written in Claude Code on
+Nik Bear Brown's account. It built [this board](https://www.figma.com/board/rdqqKOV0p8QZ0XesNVKxDB):
+seven sections of editable text, 16 tables and all four diagrams, in about 22 minutes. The other
+fifteen prompts have not been run, and no prompt with graphics has been run, so placing SVG and PNG
+files is still untested. What that run taught is in [What the test run found](#what-the-test-run-found).
+The older boards on that account ([list](../FIGMA-BOARDS.md)) were built a different way, by a
+script in the browser, and hold pictures of pages in place of editable text.
 
 ## What you need
 
@@ -55,8 +58,11 @@ other repos, such as Figma to Godot, is needed.
    cd jung-ai && claude
    ```
 
-3. In Claude Code, type `/mcp`, choose **figma**, and sign in. A browser window opens; approve
-   access and come back.
+3. In Claude Code, type `/mcp`, choose **plugin:figma:figma**, and sign in. A browser window opens;
+   approve access and come back. If you also see an entry called **claude.ai Figma**, that is a
+   separate connector from your Claude account with its own sign-in. Sign in to one of them and
+   tell Claude which one to use; in the test, Claude reached for the one that was not signed in
+   and stopped.
 4. Check it worked. Paste: `Use the Figma MCP whoami tool and tell me which account and plans I have.`
    You should see your own Figma email.
 
@@ -97,6 +103,22 @@ Read figma/README.md. Then build the boards in figma/prompts/ one at a time, in 
 table in that README. For each one, follow the prompt in its file exactly. After each board, give me
 its link and what you could not place, and wait for me to say "next".
 ```
+
+## What the test run found
+
+- **It works, and it is slow.** One board of text and four diagrams took about 22 minutes and 54
+  steps. Boards with many graphics will take longer. It uses a fair amount of a Claude plan; build
+  one or two boards in a sitting, not sixteen.
+- **Two Figma entries can exist.** See step 3 of the setup.
+- **Two plans means a question.** If your account has more than one Figma plan (for example a
+  personal one and a school one), Claude asks which to use. Answer with the plan name.
+- **A new board could be opened by link without logging in.** That is how the test board behaved on
+  a student plan. If you want it private, change it under Share in Figma.
+- **Diagrams land loose and tall.** Each diagram arrives at the top level of the board, and Claude
+  then moves it into its section. A top-to-bottom flowchart can be very tall, so one section on the
+  test board is far taller than the rest.
+- **Sections came out unnamed** and one image linked from the write-up was left out. The prompts now
+  ask for section names and for linked images to be placed.
 
 ## Rules for every board
 
