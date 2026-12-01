@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 418" role="img" aria-labelledby="title desc">
+<title id="title">Three-archetype pull map</title><desc id="desc">A point near Explorer leans that way. Show how much of the corpus the three represent. Fictional example, not brand measurements.</desc>
+<rect x="0" y="0" width="900" height="418" rx="18" fill="#f2f5ef"/>
+<text x="30" y="31" fill="#47615c" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="start">JUNG AI  /  SUGGESTED VISUALIZATION  /  FICTIONAL EXAMPLE</text>
+<text x="30" y="65" fill="#172825" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Three-archetype pull map</text>
+<path d="M 435 112 L 250 334 L 622 334 Z" fill="#ffffff" stroke="#9db4ad" stroke-width="2"/>
+<line x1="435" y1="112" x2="436" y2="334" stroke="#dce6e1" stroke-width="1.5" stroke-dasharray=""/>
+<line x1="250" y1="334" x2="529" y2="223" stroke="#dce6e1" stroke-width="1.5" stroke-dasharray=""/>
+<line x1="622" y1="334" x2="342" y2="223" stroke="#dce6e1" stroke-width="1.5" stroke-dasharray=""/>
+<text x="435" y="102" fill="#087e76" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">EXPLORER</text>
+<text x="235" y="357" fill="#346193" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="start">SAGE</text>
+<text x="571" y="357" fill="#7551a3" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="start">CREATOR</text>
+<circle cx="417" cy="201" r="9" fill="#087e76"/>
+<text x="449" y="187" fill="#172825" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="start">60 / 25 / 15</text>
+<text x="645" y="246" fill="#47615c" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Share within these three</text>
+<text x="645" y="269" fill="#47615c" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">They cover 80% of all passages.</text>
+<text x="30" y="396" fill="#47615c" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">A point near Explorer leans that way. Show how much of the corpus the three represent.</text>
+</svg>

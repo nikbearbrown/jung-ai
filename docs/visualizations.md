@@ -1,5 +1,7 @@
 # Jung AI: showing a blend of archetypes
 
+[Open the visualization gallery](../visualizations/) for the previews and suggested uses.
+
 Suggested 30 November 2026. Nobody's copy is all one archetype. A brand or a person is a
 combination, and the current result screens show only the top two. These are ways to show the whole
 blend. These are visualization prototypes, not shipped screens.

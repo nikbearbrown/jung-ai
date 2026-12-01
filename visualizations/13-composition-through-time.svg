@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 418" role="img" aria-labelledby="title desc">
+<title id="title">Stacked area for a changing mix</title><desc id="desc">Use only for complete comparable bins. Check exact changes in the heatmap or aligned lines. Fictional example, not brand measurements.</desc>
+<rect x="0" y="0" width="900" height="418" rx="18" fill="#f2f5ef"/>
+<text x="30" y="31" fill="#47615c" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="start">JUNG AI  /  SUGGESTED VISUALIZATION  /  FICTIONAL EXAMPLE</text>
+<text x="30" y="65" fill="#172825" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Stacked area for a changing mix</text>
+<line x1="110" y1="316" x2="760" y2="316" stroke="#dce6e1" stroke-width="1.5" stroke-dasharray=""/>
+<text x="96" y="320" fill="#47615c" font-family="Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end">0%</text>
+<line x1="110" y1="266" x2="760" y2="266" stroke="#dce6e1" stroke-width="1.5" stroke-dasharray=""/>
+<text x="96" y="270" fill="#47615c" font-family="Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end">25%</text>
+<line x1="110" y1="216" x2="760" y2="216" stroke="#dce6e1" stroke-width="1.5" stroke-dasharray=""/>
+<text x="96" y="220" fill="#47615c" font-family="Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end">50%</text>
+<line x1="110" y1="166" x2="760" y2="166" stroke="#dce6e1" stroke-width="1.5" stroke-dasharray=""/>
+<text x="96" y="170" fill="#47615c" font-family="Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end">75%</text>
+<line x1="110" y1="116" x2="760" y2="116" stroke="#dce6e1" stroke-width="1.5" stroke-dasharray=""/>
+<text x="96" y="120" fill="#47615c" font-family="Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end">100%</text>
+<polygon points="130,276 280,266 430,246 580,216 730,206 730,316 580,316 430,316 280,316 130,316" fill="#a53b54" stroke="#fff" stroke-width="1"/>
+<text x="745" y="265" fill="#a53b54" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="start">Hero</text>
+<polygon points="130,156 280,156 430,166 580,156 730,156 730,206 580,216 430,246 280,266 130,276" fill="#346193" stroke="#fff" stroke-width="1"/>
+<text x="745" y="185" fill="#346193" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="start">Sage</text>
+<polygon points="130,116 280,116 430,116 580,116 730,116 730,156 580,156 430,166 280,156 130,156" fill="#65716d" stroke="#fff" stroke-width="1"/>
+<text x="745" y="140" fill="#65716d" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="start">Other + unclear</text>
+<text x="130" y="345" fill="#47615c" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle">W1  ·  n=20</text>
+<text x="280" y="345" fill="#47615c" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle">W2  ·  n=20</text>
+<text x="430" y="345" fill="#47615c" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle">W3  ·  n=20</text>
+<text x="580" y="345" fill="#47615c" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle">W4  ·  n=20</text>
+<text x="730" y="345" fill="#47615c" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle">W5  ·  n=20</text>
+<text x="30" y="396" fill="#47615c" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Use only for complete comparable bins. Check exact changes in the heatmap or aligned lines.</text>
+</svg>

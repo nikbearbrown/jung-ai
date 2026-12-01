@@ -138,7 +138,7 @@ build the world that personality lives in.
 | [docs/wireframes.md](docs/wireframes.md) | Every screen in the Figma design file, described |
 | [docs/customer-story.md](docs/customer-story.md) | Maya's story, the illustrative customer journey |
 | [docs/agent-architecture.md](docs/agent-architecture.md) | The three-agent design (Pattern Extractor, Scorer, Voice Coach), the Rebel-first focus, and where it differs from the strategy board |
-| [docs/visualizations.md](docs/visualizations.md) | Suggested ways to show a blend of archetypes |
+| [Suggested visualizations](visualizations/) | Choose a view for archetype mixes, changes over time, brand comparisons or source evidence. [Design notes](docs/visualizations.md) |
 | [Nike and NASA archetype evidence pilot](visualizations/archetype-evidence/) | Dated text, reference mappings, and three views of how narrative mixes vary by genre and period |
 | [docs/existing-material.md](docs/existing-material.md) | What the Branding and AI book, Madison and the films already hold: shadows for all 12, the five-input reading, where brand mappings disagree, and what is missing |
 | [docs/consistency-second-axis.md](docs/consistency-second-axis.md) | Research notes: consistency as a second axis (does this sound like our other copy, or like another brand), with methods, validation and open decisions |
