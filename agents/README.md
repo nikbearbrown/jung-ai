@@ -1,0 +1,10 @@
+# Jung AI agents
+
+Each runnable or proposed workflow has its own lowercase, kebab-case folder. Put the trigger, owner, workflow diagram, input and output contracts, failure behavior, and implementation evidence in that folder. A design, prompt, or reported prototype is not a verified deployment.
+
+| Workflow | What it does | State |
+|---|---|---|
+| [Company social archetype audit](company-social-archetype-audit/) | Collects approved company posts and separately analyzes caption, image text and visual cues | Designed, not implemented |
+| [Pasted-copy scorer](pasted-copy-scorer/) | Scores one submitted draft against all 12 archetypes | Local n8n prototype reported; export not in this repo |
+
+Shared definitions live in [the archetype system](../docs/archetype-system.md). Keep the feed collection implementation upstream in [Social Media Agent](https://github.com/nikbearbrown/social-media-agent) and keep archetype scoring here.

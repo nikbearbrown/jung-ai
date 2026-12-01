@@ -80,6 +80,10 @@ flowchart LR
   end
 ```
 
+## Agentic workflows
+
+Each workflow has a folder in [agents/](agents/). Start with the [company social archetype audit](agents/company-social-archetype-audit/) for the proposed company-wide text and image analysis, or the [pasted-copy scorer](agents/pasted-copy-scorer/) for the reported v1 prototype.
+
 ## What is being built next (v2)
 
 A simple web interface in two parts.
