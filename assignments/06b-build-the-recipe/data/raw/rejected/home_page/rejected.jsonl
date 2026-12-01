@@ -1,0 +1,7 @@
+{"brand": "Walmart", "source": "home_page", "source_url": "https://www.walmart.com/", "word_count": 6, "reason": "too short: under 20 words"}
+{"brand": "Diesel", "source": "home_page", "source_url": "https://diesel.com/", "word_count": 0, "reason": "empty: no copy could be read from the page"}
+{"brand": "Liquid Death", "source": "home_page", "source_url": "https://liquiddeath.com/", "word_count": 18, "reason": "too short: under 20 words"}
+{"brand": "National Geographic", "source": "home_page", "source_url": "https://www.nationalgeographic.com/", "word_count": 11, "reason": "too short: under 20 words"}
+{"brand": "Pixar", "source": "home_page", "source_url": "https://www.pixar.com/", "word_count": 0, "reason": "empty: no copy could be read from the page"}
+{"brand": "Adobe", "source": "home_page", "source_url": "https://www.adobe.com/", "word_count": 114, "reason": "language: does not look like English"}
+{"brand": "American Express", "source": "home_page", "source_url": "https://www.americanexpress.com/", "word_count": 19, "reason": "too short: under 20 words"}

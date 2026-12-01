@@ -1,0 +1,401 @@
+{
+ "fetched": "2026-11-30",
+ "method": "one GET per home page; title, description tag and h1-h3 read from the HTML as served; nothing rendered or tried",
+ "sites": [
+  {
+   "name": "Markup AI",
+   "url": "https://markup.ai/",
+   "status": 200,
+   "final_url": "https://markup.ai/",
+   "title": "AI Content Guardrails & Content Guardian Agents | Markup AI",
+   "description": "AI content guardrails that ensure every piece of content is on-brand, high quality, and citable by AI—so teams can publish with confidence.",
+   "headings": [
+    {
+     "level": "h1",
+     "text": "Publish AI content your brand can stand behind ."
+    },
+    {
+     "level": "h2",
+     "text": "AI writes fast. That’s the problem."
+    },
+    {
+     "level": "h3",
+     "text": "4–6 Tools"
+    },
+    {
+     "level": "h3",
+     "text": "Manual Review"
+    },
+    {
+     "level": "h3",
+     "text": "Vibes Only"
+    },
+    {
+     "level": "h2",
+     "text": "Two different teams. The same unsolved problem."
+    },
+    {
+     "level": "h3",
+     "text": "Publish AI content at scale. Every word, on brand."
+    },
+    {
+     "level": "h3",
+     "text": "Governance for technical content — without the legacy overhead."
+    },
+    {
+     "level": "h2",
+     "text": "Every word checked. Every time. Before it goes live."
+    },
+    {
+     "level": "h3",
+     "text": "No more vibe check before hitting publish."
+    },
+    {
+     "level": "h3",
+     "text": "From AI draft to publish-ready – without second-guessing every word."
+    },
+    {
+     "level": "h3",
+     "text": "Fits into your stack quickly and easily."
+    },
+    {
+     "level": "h2",
+     "text": "Built for enterprise grade security"
+    },
+    {
+     "level": "h2",
+     "text": "Trusted by content teams who can’t afford to get it wrong."
+    },
+    {
+     "level": "h2",
+     "text": "See our latest insights for content control"
+    },
+    {
+     "level": "h2",
+     "text": "How to Review AI Content Before Publishing"
+    },
+    {
+     "level": "h2",
+     "text": "AI Disclosure Labels Don’t Build Trust; Accuracy Does, Markup AI Survey Finds"
+    },
+    {
+     "level": "h2",
+     "text": "73% of Consumers Say Brands Are Starting to Sound the Same"
+    }
+   ],
+   "word_checks_in_served_html": {
+    "archetype": false,
+    "brand voice": true,
+    "guardrail": true,
+    "on-brand": true,
+    "brand alignment": false
+   }
+  },
+  {
+   "name": "Jasper",
+   "url": "https://www.jasper.ai/",
+   "status": 200,
+   "final_url": "https://www.jasper.ai/",
+   "title": "Put AI agents to work for marketing | Jasper",
+   "description": "Orchestrate intelligent agents to run end-to-end marketing workflows delivering speed, control, and measurable impact.",
+   "headings": [
+    {
+     "level": "h1",
+     "text": "Applied AI for Enterprise Marketing"
+    },
+    {
+     "level": "h2",
+     "text": "World-class marketing teams trust Jasper"
+    },
+    {
+     "level": "h2",
+     "text": "Put AI to work across your marketing organization"
+    },
+    {
+     "level": "h3",
+     "text": "Strategy"
+    },
+    {
+     "level": "h3",
+     "text": "Context"
+    },
+    {
+     "level": "h3",
+     "text": "Agents"
+    },
+    {
+     "level": "h3",
+     "text": "Integrations & MCP"
+    },
+    {
+     "level": "h2",
+     "text": "You’re using AI but the needle isn’t moving"
+    },
+    {
+     "level": "h3",
+     "text": "Start with the work, not the software"
+    },
+    {
+     "level": "h3",
+     "text": "Turn AI search visibility into action and results"
+    },
+    {
+     "level": "h3",
+     "text": "Get campaigns to market faster, with greater control"
+    },
+    {
+     "level": "h3",
+     "text": "Extend your reach across markets"
+    },
+    {
+     "level": "h3",
+     "text": "Data, integrations and MCP complete the loop"
+    },
+    {
+     "level": "h2",
+     "text": "Proven strategies, real results"
+    },
+    {
+     "level": "h2",
+     "text": "From AI chaos to coordinated execution"
+    },
+    {
+     "level": "h3",
+     "text": "Product Marketers"
+    },
+    {
+     "level": "h3",
+     "text": "Performance Marketers"
+    },
+    {
+     "level": "h3",
+     "text": "PR & Comms Marketer"
+    },
+    {
+     "level": "h3",
+     "text": "Brand Marketers"
+    },
+    {
+     "level": "h3",
+     "text": "Content Marketers"
+    },
+    {
+     "level": "h3",
+     "text": "Field Marketers"
+    },
+    {
+     "level": "h2",
+     "text": "Enterprise-grade security for AI-powered marketing"
+    },
+    {
+     "level": "h2",
+     "text": "Learn more about AI in enterprise marketing"
+    },
+    {
+     "level": "h3",
+     "text": "The State of AI in Marketing 2026"
+    },
+    {
+     "level": "h3",
+     "text": "From Insight to Action: Why Marketers Need Agents to Win AI Search"
+    },
+    {
+     "level": "h3",
+     "text": "Jasper Named a Tech Innovator by Gartner"
+    },
+    {
+     "level": "h3",
+     "text": "The GEO Operating Playbook"
+    },
+    {
+     "level": "h3",
+     "text": "Forrester: The Total Economic Impact of Jasper"
+    },
+    {
+     "level": "h3",
+     "text": "Scaling AI for the Enterprise"
+    },
+    {
+     "level": "h3",
+     "text": "AI Tools Don’t Scale, Systems Do"
+    },
+    {
+     "level": "h2",
+     "text": "Identify where AI can make the biggest impact"
+    },
+    {
+     "level": "h2",
+     "text": "Frequently asked questions about Jasper"
+    },
+    {
+     "level": "h3",
+     "text": "How is Jasper different from ChatGPT, Claude, or Gemini?"
+    },
+    {
+     "level": "h3",
+     "text": "Can Jasper keep brand voice consistent?"
+    },
+    {
+     "level": "h3",
+     "text": "Does Jasper have agents built for specific marketing tasks?"
+    },
+    {
+     "level": "h3",
+     "text": "Is Jasper a chatbot?"
+    },
+    {
+     "level": "h3",
+     "text": "Is Jasper multimodal?"
+    },
+    {
+     "level": "h3",
+     "text": "Is Jasper an AI content platform?"
+    }
+   ],
+   "word_checks_in_served_html": {
+    "archetype": false,
+    "brand voice": true,
+    "guardrail": true,
+    "on-brand": true,
+    "brand alignment": false
+   }
+  },
+  {
+   "name": "Branding5",
+   "url": "https://www.branding5.com/",
+   "status": 200,
+   "final_url": "https://www.branding5.com/",
+   "title": "AI Brand Positioning Tool | Find Your Brand Strategy & Marketing Plan with Branding5",
+   "description": "Find your positioning, get your marketing strategy and increase your revenue with our AI-powered brand positioning & strategy toolkit. Get insights in minutes.",
+   "headings": [
+    {
+     "level": "h1",
+     "text": "Create Your Brand & Marketing Strategy with AI"
+    },
+    {
+     "level": "h3",
+     "text": "Ready to see your brand report?"
+    },
+    {
+     "level": "h2",
+     "text": "Agency level quality without the agency"
+    },
+    {
+     "level": "h2",
+     "text": "Agency level quality, without the agency"
+    },
+    {
+     "level": "h3",
+     "text": "Complete Brand & Marketing Package"
+    },
+    {
+     "level": "h3",
+     "text": "Multi-Brand Agency Plan"
+    },
+    {
+     "level": "h2",
+     "text": "Break free from the copycat syndrome"
+    },
+    {
+     "level": "h2",
+     "text": "Agency-level brand strategy in minutes, not months"
+    },
+    {
+     "level": "h3",
+     "text": "Share your brand details"
+    },
+    {
+     "level": "h3",
+     "text": "AI runs the strategy process"
+    },
+    {
+     "level": "h3",
+     "text": "Get your complete playbook"
+    },
+    {
+     "level": "h2",
+     "text": "Comprehensive brand analysis"
+    },
+    {
+     "level": "h3",
+     "text": "Brand Positioning"
+    },
+    {
+     "level": "h3",
+     "text": "Your Brand Now"
+    },
+    {
+     "level": "h3",
+     "text": "Marketing Strategy"
+    },
+    {
+     "level": "h2",
+     "text": "Know if your marketing is actually on‑brand"
+    },
+    {
+     "level": "h3",
+     "text": "Brand Alignment Analysis"
+    },
+    {
+     "level": "h2",
+     "text": "Are you struggling with marketing? - This is how Branding 5 will help"
+    },
+    {
+     "level": "h3",
+     "text": "You don't know where to start"
+    },
+    {
+     "level": "h3",
+     "text": "You have too many similar competitors"
+    },
+    {
+     "level": "h3",
+     "text": "You're struggling to attract the right customers"
+    },
+    {
+     "level": "h3",
+     "text": "Your messaging is inconsistent"
+    },
+    {
+     "level": "h3",
+     "text": "Your marketing is not very effective"
+    },
+    {
+     "level": "h3",
+     "text": "Low customer loyalty and retention"
+    },
+    {
+     "level": "h2",
+     "text": "Personal branding for creatives, entrepreneurs, coaches & professionals"
+    },
+    {
+     "level": "h3",
+     "text": "Universe Bible"
+    },
+    {
+     "level": "h2",
+     "text": "Customer Testimonials - Customer Testimonials"
+    },
+    {
+     "level": "h2",
+     "text": "What we offer - Features"
+    },
+    {
+     "level": "h2",
+     "text": "See how our marketing strategy tool works"
+    },
+    {
+     "level": "h2",
+     "text": "FAQ - Frequently Asked Questions"
+    }
+   ],
+   "word_checks_in_served_html": {
+    "archetype": true,
+    "brand voice": true,
+    "guardrail": false,
+    "on-brand": true,
+    "brand alignment": true
+   }
+  }
+ ]
+}

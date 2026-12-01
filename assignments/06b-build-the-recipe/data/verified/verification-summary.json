@@ -1,0 +1,42 @@
+{
+ "generated": "2026-11-30T23:03:08",
+ "run_date": "2026-11-30",
+ "data_collected_on": "2026-11-30",
+ "per_source": {
+  "home_page": {
+   "raw": 84,
+   "verified": 77,
+   "rejected": 7,
+   "rejected_by_reason": {
+    "empty: no copy could be read from the page": 2,
+    "language: does not look like English": 1,
+    "too short: under 20 words": 4
+   }
+  },
+  "app_store": {
+   "raw": 75,
+   "verified": 71,
+   "rejected": 4,
+   "rejected_by_reason": {
+    "language: does not look like English": 1,
+    "reviewed by hand: not the brand's own text": 3
+   }
+  },
+  "rss_feed": {
+   "raw": 42,
+   "verified": 31,
+   "rejected": 11,
+   "rejected_by_reason": {
+    "language: does not look like English": 3,
+    "reviewed by hand: not the brand's own text": 6,
+    "too short: under 20 words": 2
+   }
+  }
+ },
+ "total": {
+  "raw": 201,
+  "verified": 179,
+  "rejected": 22
+ },
+ "matches_assignment_3_clean_set": true
+}

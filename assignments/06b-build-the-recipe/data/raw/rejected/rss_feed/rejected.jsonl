@@ -1,0 +1,11 @@
+{"brand": "IKEA", "source": "rss_feed", "source_url": "https://feeds.hubhopper.com/8918f95b7b0a2fdba584daacadf2253d.rss", "word_count": 17, "reason": "reviewed by hand: not the brand's own text"}
+{"brand": "Lonely Planet", "source": "rss_feed", "source_url": "https://feeds.acast.com/public/shows/60b4d2ae09eea00019c9f8c0", "word_count": 40, "reason": "language: does not look like English"}
+{"brand": "Google", "source": "rss_feed", "source_url": "https://feeds.audiomeans.fr/feed/c299cd63-a5a2-404d-9f69-32666b52dffb.xml", "word_count": 120, "reason": "language: does not look like English"}
+{"brand": "Dior", "source": "rss_feed", "source_url": "https://feed.ausha.co/yv2kgI6vZvZJ", "word_count": 103, "reason": "language: does not look like English"}
+{"brand": "Tiffany & Co.", "source": "rss_feed", "source_url": "https://tiffanyandco.podomatic.com/rss2.xml", "word_count": 4, "reason": "too short: under 20 words"}
+{"brand": "Victoria's Secret", "source": "rss_feed", "source_url": "https://feeds.hubhopper.com/d14101bcec631b4a63022f45a75691ed.rss", "word_count": 102, "reason": "reviewed by hand: not the brand's own text"}
+{"brand": "Old Spice", "source": "rss_feed", "source_url": "https://arytmia.podomatic.com/rss2.xml", "word_count": 43, "reason": "reviewed by hand: not the brand's own text"}
+{"brand": "M&M's", "source": "rss_feed", "source_url": "https://anchor.fm/s/3ac86a24/podcast/rss", "word_count": 36, "reason": "reviewed by hand: not the brand's own text"}
+{"brand": "Salvation Army", "source": "rss_feed", "source_url": "https://feeds.captivate.fm/the-salvos-podcast/", "word_count": 17, "reason": "too short: under 20 words"}
+{"brand": "Rolls-Royce", "source": "rss_feed", "source_url": "https://anchor.fm/s/2736df2c/podcast/rss", "word_count": 32, "reason": "reviewed by hand: not the brand's own text"}
+{"brand": "Four Seasons", "source": "rss_feed", "source_url": "https://media.rss.com/fourseasons/feed.xml", "word_count": 42, "reason": "reviewed by hand: not the brand's own text"}

@@ -1,0 +1,1 @@
+{"status": "too_short", "kind": "too_short", "message": "This is too short to read with confidence. You pasted 4 words and Jung AI needs at least 20. Paste a longer piece and try again.", "run_id": "http-01-too-short", "model_calls": 0, "word_count": 4, "seconds": 0.0}

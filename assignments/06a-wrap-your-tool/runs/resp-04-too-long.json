@@ -1,0 +1,1 @@
+{"status": "error", "kind": "too_long", "message": "This is 5,279 characters and the limit is 5,000. Paste a shorter piece, for example one page or one section, and try again.", "run_id": "http-04-too-long", "model_calls": 0, "word_count": 990, "seconds": 0.0}

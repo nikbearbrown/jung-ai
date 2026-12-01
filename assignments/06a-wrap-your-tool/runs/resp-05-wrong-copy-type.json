@@ -1,0 +1,1 @@
+{"status": "error", "kind": "bad_field", "message": "Please choose what kind of copy this is from the list. The list changes with whose brand it is.", "run_id": "http-05-wrong-copy-type", "model_calls": 0, "word_count": 86, "seconds": 0.0}

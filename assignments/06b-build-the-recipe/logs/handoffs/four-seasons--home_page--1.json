@@ -1,0 +1,339 @@
+{
+ "record": {
+  "record_id": "four-seasons--home_page--1",
+  "brand": "Four Seasons",
+  "archetype_reference": "Ruler",
+  "source": "home_page",
+  "source_url": "https://www.fourseasons.com/",
+  "title": "Four Seasons Hotels and Resorts | Luxury Hotels | Four Seasons",
+  "published_date": null,
+  "fetch_date": "2026-11-30",
+  "language": "en",
+  "word_count": 108
+ },
+ "reply": {
+  "status": "ok",
+  "kind": "result",
+  "message": null,
+  "run_id": "recipe-four-seasons--home_page--1",
+  "readings_requested": 3,
+  "readings_ok": 3,
+  "model": "claude-haiku-5-5",
+  "model_calls_planned": 7,
+  "seconds": 22.93,
+  "name_masked": true,
+  "result": {
+   "schema_version": "1.0",
+   "run_id": "recipe-four-seasons--home_page--1",
+   "status": "ok",
+   "error": null,
+   "input": {
+    "copy": "Discover luxury hotels and resorts worldwide with [brand] Hotels and Resorts. Plan your dream vacation, wedding, or business trip in style. Whether staying for business or leisure, discover our most inspiring properties all around the world. Our luxury villas and residences are available to purchase in the world’s most sought-after destinations. Experience the best of both worlds and explore our remarkable collection of luxury vacation homes. Discover a world that doesn’t just welcome you – but that truly knows you. Across our global collection of destinations, we invite you to experience a more personal, intuitive level of service and care where every moment is tailored to you.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": "Ruler"
+   },
+   "extractor": {
+    "word_count": 107,
+    "enough_signal": true,
+    "evidence": [
+     {
+      "id": "e1",
+      "phrase": "Plan your dream vacation, wedding, or business trip in style",
+      "archetype": "Magician",
+      "marker": "dream fulfilment promise",
+      "strength": 2
+     },
+     {
+      "id": "e2",
+      "phrase": "Our luxury villas and residences are available to purchase in the world’s most sought-after destinations",
+      "archetype": "Ruler",
+      "marker": "exclusive ownership prestige",
+      "strength": 2
+     },
+     {
+      "id": "e3",
+      "phrase": "Discover a world that doesn’t just welcome you – but that truly knows you",
+      "archetype": "Lover",
+      "marker": "intimate personal recognition",
+      "strength": 3
+     },
+     {
+      "id": "e4",
+      "phrase": "a more personal, intuitive level of service and care",
+      "archetype": "Caregiver",
+      "marker": "promise of personal care",
+      "strength": 3
+     }
+    ]
+   },
+   "scorer": {
+    "scores": {
+     "Innocent": 8,
+     "Everyman": 14,
+     "Hero": 5,
+     "Rebel": 2,
+     "Explorer": 35,
+     "Sage": 8,
+     "Magician": 36,
+     "Lover": 38,
+     "Jester": 5,
+     "Caregiver": 52,
+     "Creator": 6,
+     "Ruler": 64
+    },
+    "top_two": [
+     {
+      "archetype": "Ruler",
+      "score": 64,
+      "confidence": "medium"
+     },
+     {
+      "archetype": "Caregiver",
+      "score": 52,
+      "confidence": "medium"
+     }
+    ],
+    "label": "Confused",
+    "label_reason": "Ruler (64) leads Caregiver (52) by 12 and Caregiver leads Lover (38) by 14, so neither one nor two archetypes clearly lead."
+   },
+   "coach": {
+    "intended_archetype": "Ruler",
+    "match": "partial",
+    "flagged_phrases": [
+     {
+      "evidence_id": "e1",
+      "phrase": "Plan your dream vacation, wedding, or business trip in style",
+      "pulls_toward": "Magician",
+      "reason": "\"Dream vacation\" and \"make it in style\" promise that dreams will come true, which is the Magician's goal. A Ruler would emphasize prestige and command rather than fulfilling a wish."
+     },
+     {
+      "evidence_id": "e3",
+      "phrase": "Discover a world that doesn’t just welcome you – but that truly knows you",
+      "pulls_toward": "Lover",
+      "reason": "\"Truly knows you\" stresses intimate personal recognition, which belongs to the Lover. A Ruler's voice would convey exclusivity and standards, not closeness."
+     },
+     {
+      "evidence_id": "e4",
+      "phrase": "a more personal, intuitive level of service and care",
+      "pulls_toward": "Caregiver",
+      "reason": "\"Personal, intuitive level of service and care\" frames the brand as a nurturing presence, which is the Caregiver's role. A Ruler would describe service as the mark of an elite standard."
+     }
+    ],
+    "summary": "The copy is strongest where it describes exclusive properties for purchase in sought-after destinations, which fits the intended Ruler archetype. Much of the rest promises personal, intimate care and dream fulfilment, so the voice reads more warm and nurturing than authoritative."
+   }
+  },
+  "label_meaning": "No archetype leads.",
+  "match_text": "The intended archetype is in the top two, but it does not clearly lead alone.",
+  "spread": {
+   "Innocent": {
+    "min": 4,
+    "max": 10,
+    "range": 6
+   },
+   "Everyman": {
+    "min": 10,
+    "max": 26,
+    "range": 16
+   },
+   "Hero": {
+    "min": 4,
+    "max": 8,
+    "range": 4
+   },
+   "Rebel": {
+    "min": 0,
+    "max": 3,
+    "range": 3
+   },
+   "Explorer": {
+    "min": 30,
+    "max": 45,
+    "range": 15
+   },
+   "Sage": {
+    "min": 8,
+    "max": 10,
+    "range": 2
+   },
+   "Magician": {
+    "min": 34,
+    "max": 40,
+    "range": 6
+   },
+   "Lover": {
+    "min": 30,
+    "max": 62,
+    "range": 32
+   },
+   "Jester": {
+    "min": 3,
+    "max": 5,
+    "range": 2
+   },
+   "Caregiver": {
+    "min": 52,
+    "max": 72,
+    "range": 20
+   },
+   "Creator": {
+    "min": 6,
+    "max": 12,
+    "range": 6
+   },
+   "Ruler": {
+    "min": 60,
+    "max": 66,
+    "range": 6
+   }
+  },
+  "evidence_support": {
+   "e1": {
+    "readings": [
+     1,
+     2,
+     3
+    ],
+    "tags_seen": [
+     "Magician"
+    ]
+   },
+   "e2": {
+    "readings": [
+     1,
+     2,
+     3
+    ],
+    "tags_seen": [
+     "Ruler"
+    ]
+   },
+   "e3": {
+    "readings": [
+     1,
+     2,
+     3
+    ],
+    "tags_seen": [
+     "Caregiver",
+     "Everyman",
+     "Lover"
+    ]
+   },
+   "e4": {
+    "readings": [
+     1,
+     2,
+     3
+    ],
+    "tags_seen": [
+     "Caregiver"
+    ]
+   }
+  },
+  "single_reading_phrases": [
+   {
+    "phrase": "discover our most inspiring properties all around the world",
+    "archetype": "Explorer",
+    "marker": "worldwide wanderlust invitation",
+    "strength": 1,
+    "reading": 3
+   },
+   {
+    "phrase": "Experience the best of both worlds",
+    "archetype": "Ruler",
+    "marker": "aspirational superlative claim",
+    "strength": 1,
+    "reading": 2
+   }
+  ],
+  "readings": [
+   {
+    "reading": 1,
+    "top": "Lover",
+    "top_score": 62,
+    "second": "Ruler",
+    "second_score": 60,
+    "lead": 2,
+    "label": "Confused",
+    "phrases_quoted": 4,
+    "scores": {
+     "Innocent": 10,
+     "Everyman": 10,
+     "Hero": 8,
+     "Rebel": 3,
+     "Explorer": 35,
+     "Sage": 10,
+     "Magician": 40,
+     "Lover": 62,
+     "Jester": 5,
+     "Caregiver": 52,
+     "Creator": 12,
+     "Ruler": 60
+    }
+   },
+   {
+    "reading": 2,
+    "top": "Caregiver",
+    "top_score": 72,
+    "second": "Ruler",
+    "second_score": 66,
+    "lead": 6,
+    "label": "Mixed",
+    "phrases_quoted": 5,
+    "scores": {
+     "Innocent": 8,
+     "Everyman": 14,
+     "Hero": 4,
+     "Rebel": 2,
+     "Explorer": 30,
+     "Sage": 8,
+     "Magician": 34,
+     "Lover": 30,
+     "Jester": 5,
+     "Caregiver": 72,
+     "Creator": 6,
+     "Ruler": 66
+    }
+   },
+   {
+    "reading": 3,
+    "top": "Ruler",
+    "top_score": 64,
+    "second": "Caregiver",
+    "second_score": 52,
+    "lead": 12,
+    "label": "Confused",
+    "phrases_quoted": 5,
+    "scores": {
+     "Innocent": 4,
+     "Everyman": 26,
+     "Hero": 5,
+     "Rebel": 0,
+     "Explorer": 45,
+     "Sage": 8,
+     "Magician": 36,
+     "Lover": 38,
+     "Jester": 3,
+     "Caregiver": 52,
+     "Creator": 6,
+     "Ruler": 64
+    }
+   }
+  ],
+  "stability": {
+   "verdict": "unsteady",
+   "note": "This reading is not steady: the top archetype changed between readings and the label changed between readings. The largest movement was 32 points (Lover). The label shown comes from the middle score of each archetype. Read it as a leaning, not a result.",
+   "same_top": false,
+   "same_label": false,
+   "largest_swing": 32,
+   "largest_swing_archetype": "Lover"
+  },
+  "contract_check": {
+   "checker": "assignments/04-scale-and-intelligence/pipeline/check_handoff.py",
+   "passed": true,
+   "problems": []
+  },
+  "warnings": []
+ }
+}

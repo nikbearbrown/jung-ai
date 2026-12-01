@@ -1,0 +1,342 @@
+{
+ "status": "ok",
+ "kind": "result",
+ "message": null,
+ "run_id": "ui-1796097028957",
+ "readings_requested": 3,
+ "readings_ok": 3,
+ "model": "claude-haiku-5-5",
+ "model_calls_planned": 7,
+ "seconds": 24.41,
+ "name_masked": true,
+ "result": {
+  "schema_version": "1.0",
+  "run_id": "ui-1796097028957",
+  "status": "ok",
+  "error": null,
+  "input": {
+   "copy": "Know who your brand sounds like. Brands spend heavily defining a personality, then lose it one post at a time, and nothing measures the loss. Unlike tools that check style rules or help a brand pick an archetype once, [brand] scores every piece of copy against all 12 archetypes, shows the top two with confidence, and flags when a brand's personality is mixed or confused. [brand] tells the truth about a brand, kindly but without flattery.",
+   "whose_brand": "organization",
+   "copy_type": "website",
+   "intended_archetype": "Sage"
+  },
+  "extractor": {
+   "word_count": 76,
+   "enough_signal": true,
+   "evidence": [
+    {
+     "id": "e1",
+     "phrase": "Know who your brand sounds like.",
+     "archetype": "Ruler",
+     "marker": "confident directive address",
+     "strength": 2
+    },
+    {
+     "id": "e2",
+     "phrase": "Brands spend heavily defining a personality, then lose it one post at a time",
+     "archetype": "Rebel",
+     "marker": "exposes brand failure",
+     "strength": 2
+    },
+    {
+     "id": "e3",
+     "phrase": "then lose it one post at a time, and nothing measures the loss.",
+     "archetype": "Rebel",
+     "marker": "exposes broken status quo",
+     "strength": 2
+    },
+    {
+     "id": "e4",
+     "phrase": "Unlike tools that check style rules or help a brand pick an archetype once",
+     "archetype": "Rebel",
+     "marker": "positioned against existing tools",
+     "strength": 2
+    },
+    {
+     "id": "e5",
+     "phrase": "flags when a brand's personality is mixed or confused.",
+     "archetype": "Sage",
+     "marker": "diagnosis of confusion",
+     "strength": 2
+    },
+    {
+     "id": "e6",
+     "phrase": "[brand] tells the truth about a brand, kindly but without flattery.",
+     "archetype": "Sage",
+     "marker": "candid truth-telling",
+     "strength": 3
+    }
+   ]
+  },
+  "scorer": {
+   "scores": {
+    "Innocent": 3,
+    "Everyman": 5,
+    "Hero": 10,
+    "Rebel": 58,
+    "Explorer": 5,
+    "Sage": 78,
+    "Magician": 9,
+    "Lover": 2,
+    "Jester": 4,
+    "Caregiver": 18,
+    "Creator": 15,
+    "Ruler": 30
+   },
+   "top_two": [
+    {
+     "archetype": "Sage",
+     "score": 78,
+     "confidence": "medium"
+    },
+    {
+     "archetype": "Rebel",
+     "score": 58,
+     "confidence": "medium"
+    }
+   ],
+   "label": "Single",
+   "label_reason": "Sage leads at 78, 20 points ahead of Rebel."
+  },
+  "coach": {
+   "intended_archetype": "Sage",
+   "match": "match",
+   "flagged_phrases": [
+    {
+     "evidence_id": "e2",
+     "phrase": "Brands spend heavily defining a personality, then lose it one post at a time",
+     "pulls_toward": "Rebel",
+     "reason": "It blames brands for failing at their personality, which is a challenge to the status quo. A Sage would describe the pattern neutrally and explain it, not indict the brands doing it."
+    },
+    {
+     "evidence_id": "e3",
+     "phrase": "then lose it one post at a time, and nothing measures the loss.",
+     "pulls_toward": "Rebel",
+     "reason": "\"Nothing measures the loss\" presents the industry as broken and needing to be overturned. A Sage would state what is missing and leave the verdict to the reader."
+    },
+    {
+     "evidence_id": "e4",
+     "phrase": "Unlike tools that check style rules or help a brand pick an archetype once",
+     "pulls_toward": "Rebel",
+     "reason": "Setting the product against \"tools that check style rules\" frames it as breaking with existing options. A Sage would compare approaches on their merits rather than position against rivals."
+    }
+   ],
+   "summary": "The copy reads as a measured, candid voice that fits Sage, with its diagnostic tone and commitment to telling the truth. Its critique of brands and existing tools leans toward Rebel, which is the second-ranked archetype."
+  }
+ },
+ "label_meaning": "One archetype clearly leads.",
+ "match_text": "The copy reads as the intended archetype, and that archetype clearly leads.",
+ "spread": {
+  "Innocent": {
+   "min": 0,
+   "max": 3,
+   "range": 3
+  },
+  "Everyman": {
+   "min": 5,
+   "max": 8,
+   "range": 3
+  },
+  "Hero": {
+   "min": 10,
+   "max": 15,
+   "range": 5
+  },
+  "Rebel": {
+   "min": 45,
+   "max": 62,
+   "range": 17
+  },
+  "Explorer": {
+   "min": 5,
+   "max": 8,
+   "range": 3
+  },
+  "Sage": {
+   "min": 74,
+   "max": 78,
+   "range": 4
+  },
+  "Magician": {
+   "min": 8,
+   "max": 10,
+   "range": 2
+  },
+  "Lover": {
+   "min": 0,
+   "max": 4,
+   "range": 4
+  },
+  "Jester": {
+   "min": 0,
+   "max": 4,
+   "range": 4
+  },
+  "Caregiver": {
+   "min": 16,
+   "max": 18,
+   "range": 2
+  },
+  "Creator": {
+   "min": 10,
+   "max": 20,
+   "range": 10
+  },
+  "Ruler": {
+   "min": 11,
+   "max": 42,
+   "range": 31
+  }
+ },
+ "evidence_support": {
+  "e1": {
+   "readings": [
+    1,
+    2,
+    3
+   ],
+   "tags_seen": [
+    "Ruler",
+    "Sage"
+   ]
+  },
+  "e2": {
+   "readings": [
+    2,
+    3
+   ],
+   "tags_seen": [
+    "Rebel"
+   ]
+  },
+  "e3": {
+   "readings": [
+    1,
+    2,
+    3
+   ],
+   "tags_seen": [
+    "Rebel",
+    "Sage"
+   ]
+  },
+  "e4": {
+   "readings": [
+    1,
+    2,
+    3
+   ],
+   "tags_seen": [
+    "Rebel"
+   ]
+  },
+  "e5": {
+   "readings": [
+    1,
+    2
+   ],
+   "tags_seen": [
+    "Sage"
+   ]
+  },
+  "e6": {
+   "readings": [
+    1,
+    2,
+    3
+   ],
+   "tags_seen": [
+    "Sage"
+   ]
+  }
+ },
+ "single_reading_phrases": [],
+ "readings": [
+  {
+   "reading": 1,
+   "top": "Sage",
+   "top_score": 78,
+   "second": "Rebel",
+   "second_score": 62,
+   "lead": 16,
+   "label": "Single",
+   "phrases_quoted": 5,
+   "scores": {
+    "Innocent": 3,
+    "Everyman": 5,
+    "Hero": 15,
+    "Rebel": 62,
+    "Explorer": 8,
+    "Sage": 78,
+    "Magician": 10,
+    "Lover": 4,
+    "Jester": 4,
+    "Caregiver": 18,
+    "Creator": 20,
+    "Ruler": 42
+   }
+  },
+  {
+   "reading": 2,
+   "top": "Sage",
+   "top_score": 78,
+   "second": "Rebel",
+   "second_score": 45,
+   "lead": 33,
+   "label": "Single",
+   "phrases_quoted": 6,
+   "scores": {
+    "Innocent": 0,
+    "Everyman": 5,
+    "Hero": 10,
+    "Rebel": 45,
+    "Explorer": 5,
+    "Sage": 78,
+    "Magician": 8,
+    "Lover": 0,
+    "Jester": 0,
+    "Caregiver": 18,
+    "Creator": 15,
+    "Ruler": 30
+   }
+  },
+  {
+   "reading": 3,
+   "top": "Sage",
+   "top_score": 74,
+   "second": "Rebel",
+   "second_score": 58,
+   "lead": 16,
+   "label": "Single",
+   "phrases_quoted": 5,
+   "scores": {
+    "Innocent": 3,
+    "Everyman": 8,
+    "Hero": 10,
+    "Rebel": 58,
+    "Explorer": 5,
+    "Sage": 74,
+    "Magician": 9,
+    "Lover": 2,
+    "Jester": 4,
+    "Caregiver": 16,
+    "Creator": 10,
+    "Ruler": 11
+   }
+  }
+ ],
+ "stability": {
+  "verdict": "steady",
+  "note": "All 3 readings gave the same top archetype and the same label. Scores still moved by up to 31 points (Ruler).",
+  "same_top": true,
+  "same_label": true,
+  "largest_swing": 31,
+  "largest_swing_archetype": "Ruler"
+ },
+ "contract_check": {
+  "checker": "assignments/04-scale-and-intelligence/pipeline/check_handoff.py",
+  "passed": true,
+  "problems": []
+ },
+ "warnings": []
+}

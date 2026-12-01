@@ -1,0 +1,136 @@
+{
+  "tool_summary": "Jung AI helps brand managers see which of 12 brand archetypes a piece of their copy sounds like, with the quoted phrases behind the answer, so they can catch copy that has drifted from the voice they chose before it goes out.",
+  "primary_user": {
+    "role": "Brand manager at an organization that has already chosen its brand archetype",
+    "situation": "A draft (a web page section, an ad, a post or an email, often first written by an AI tool) is about to go out, and they need to know whether it still sounds like the archetype the brand chose.",
+    "workaround": "They read it themselves or ask a senior colleague, who can say 'this does not sound like us' but not why; or they ask a general chatbot which archetype it is and get one label, no evidence, and a different answer on the next try."
+  },
+  "data_sources": [
+    {
+      "name": "Brand home pages",
+      "local_path": "data/verified/home_page",
+      "record_type": "One excerpt (120 words at most) of what a reference brand says on its own public page, with the brand's reference archetype from Nina's board",
+      "update_freq": "TO BE DECIDED. Collected once, on 2026-11-30. No refresh schedule has been set. Re-collecting sends requests to other people's sites, so it needs the owner's approval each time.",
+      "quality_gate": "Every record names its brand, one of the 12 reference archetypes, an https source URL and a YYYY-MM-DD fetch date, holds 20 to 120 words of English text with no cookie or block-page wording, repeats no other record's text, and is not on the hand-review exclusion list; the page was read only where robots.txt allowed it.",
+      "verified_records": 77
+    },
+    {
+      "name": "App Store listings (Apple iTunes Search API)",
+      "local_path": "data/verified/app_store",
+      "record_type": "One excerpt of the description a reference brand wrote for its own app, with the brand's reference archetype",
+      "update_freq": "TO BE DECIDED. Collected once, on 2026-11-30. No refresh schedule has been set. Re-collecting sends requests to other people's sites, so it needs the owner's approval each time.",
+      "quality_gate": "Every record names its brand, one of the 12 reference archetypes, an https source URL and a YYYY-MM-DD fetch date, holds 20 to 120 words of English text with no cookie or block-page wording, repeats no other record's text, and is not on the hand-review exclusion list; the app's seller name was read by a person and belongs to the brand.",
+      "verified_records": 71
+    },
+    {
+      "name": "RSS feeds (brand podcast feeds)",
+      "local_path": "data/verified/rss_feed",
+      "record_type": "One show description from a reference brand's own podcast feed, with the brand's reference archetype",
+      "update_freq": "TO BE DECIDED. Collected once, on 2026-11-30. No refresh schedule has been set. Re-collecting sends requests to other people's sites, so it needs the owner's approval each time.",
+      "quality_gate": "Every record names its brand, one of the 12 reference archetypes, an https source URL and a YYYY-MM-DD fetch date, holds 20 to 120 words of English text with no cookie or block-page wording, repeats no other record's text, and is not on the hand-review exclusion list; the show's publisher and description were read by a person and belong to the brand.",
+      "verified_records": 31
+    }
+  ],
+  "phase_gates": [
+    {
+      "step": "Gate 0: approval before the run",
+      "good_looks_like": "The owner has approved this run: which data, how many records, how many model calls, and that nothing is fetched, published or sent.",
+      "bad_looks_like": "The run would fetch from outside sites, spend more model calls than the budget, or send results anywhere, without a recorded approval.",
+      "response": "Hard stop",
+      "judgment_type": "PA"
+    },
+    {
+      "step": "Gate 1: data ingestion (external sources to data/raw/)",
+      "good_looks_like": "All three source files are present and parse, each holds at least 25 records as received, and every record names its brand, its source URL and its fetch date.",
+      "bad_looks_like": "A source file is missing, empty or far smaller than last time (a blocked site, a changed API), or records arrive without a URL or a date, so nobody can check where the text came from.",
+      "response": "Hard stop",
+      "judgment_type": "IJ"
+    },
+    {
+      "step": "Gate 2: data validation, the GIGO gate (data/raw/ to data/verified/)",
+      "good_looks_like": "Every verified record passes the quality gate, each source keeps at least 25 verified records, no two records share a text, and every rejected record is listed with its reason.",
+      "bad_looks_like": "Text that is not the brand's own voice gets through: a cookie notice, a block page, another language, or an app or podcast that only shares the brand's name (9 such records were found by hand on 2026-11-30). Or one source loses more than 30% of its records.",
+      "response": "Hard stop if a source falls under 25 verified records or a check fails. Flag for review if a source loses more than 30%, and every time new data arrives, because publisher names must be read by a person.",
+      "judgment_type": "IJ"
+    },
+    {
+      "step": "Gate 3: AI processing (Pattern Extractor, Archetype Scorer, Voice Coach, three readings)",
+      "good_looks_like": "All three readings finish, every quoted phrase is in the copy word for word, the twelve scores are whole numbers from 0 to 100, the result passes the contract check, and the three readings agree on the top archetype and the label.",
+      "bad_looks_like": "The readings disagree on the top archetype or the label (in the Assignment 4 test the label held on three runs for only 5 of 12 texts); a phrase is quoted that is not in the copy; or one archetype tops most of a batch (Creator topped 9 of 37 and Rebel and Innocent topped none).",
+      "response": "Flag for review when readings disagree: report the result as a leaning, with the range of every score. Hard stop for that record if it fails the contract check or does not finish. Log and continue for a single dropped phrase.",
+      "judgment_type": "TO"
+    },
+    {
+      "step": "Gate 4: final report (logs/reports/ to the user)",
+      "good_looks_like": "A brand manager can read the label, the top two, the whole blend and the quoted phrases without help, can see how steady the reading was, and can tell which lines to look at again. Every number equals the saved result.",
+      "bad_looks_like": "A label shown without its spread, a Confused result softened, wording that judges a person or a company instead of the writing, or a reference label presented as the truth about a brand.",
+      "response": "Flag for review: a person reads the report before it goes to anyone. Hard stop on sending until they have.",
+      "judgment_type": "TO"
+    },
+    {
+      "step": "Any step: the pipeline fails",
+      "good_looks_like": "A failed model call is retried once, the run log names the step and the reason, and nothing half-finished is written to data/verified/ or logs/reports/.",
+      "bad_looks_like": "The model cannot be reached, the call budget is used up, or a step crashes, and the run would carry on with missing results.",
+      "response": "Hard stop",
+      "judgment_type": "PF"
+    },
+    {
+      "step": "Any step: a case the recipe cannot settle",
+      "good_looks_like": "Edge cases are named in the log and left for a person: copy that is not brand copy, copy in another language, a personal text, a brand whose reference label is disputed.",
+      "bad_looks_like": "The recipe guesses: it scores a legal notice as if it were brand voice, or treats one strategist's label for a brand as a fact about a 100-word excerpt.",
+      "response": "Flag for review",
+      "judgment_type": "EI"
+    }
+  ],
+  "one_thing": "Jung AI is the only archetype check that shows a brand manager the quoted phrases behind all 12 scores, and how far those scores moved across three readings, without asking them to trust a single unexplained label.",
+  "conductor_note": "The data was collected on one sale weekend (30 November 2026), so several home pages lead with offers, not with the brand's usual voice; expect low scores and Confused labels on those records and do not read them as the brand losing its archetype.",
+  "brand": {
+    "_note": "Extra block, not one of the brief's required fields. Facts from Assignments 7 and 8.",
+    "name": "Jung AI",
+    "name_status": "TO BE DECIDED. Working name only, until a trademark attorney has reviewed it. Reserve name: Twelvespoke.",
+    "archetype_primary": "Sage",
+    "archetype_secondary": "Caregiver",
+    "shadows_to_watch": [
+      "Dogmatism (the Sage's shadow)",
+      "Enabling (the Caregiver's shadow)"
+    ],
+    "key_thought": "Know who your brand sounds like.",
+    "tone": "The Sage, with a Caregiver's manner: clear, calm and exact; truthful and kind, with no flattery.",
+    "palette": {
+      "Ink": "#1C1C1C",
+      "Paper": "#FAF7F2",
+      "Deep Red": "#8C1D18",
+      "Ink Blue": "#1F4E79",
+      "Stone": "#5F5A54",
+      "Graphite": "#8A877F",
+      "Rule": "#D9D6CF",
+      "White": "#FFFFFF"
+    },
+    "typefaces": {
+      "heading": "Source Serif 4",
+      "body_and_interface": "Inter"
+    },
+    "public_url": "TO BE DECIDED. Nothing is deployed. Deployment is the owner's decision."
+  },
+  "run_settings": {
+    "_note": "Extra block, not one of the brief's required fields. Read by pipeline/run_recipe.py. The numbers are starting values chosen for this run, not calibrated.",
+    "fetch_fresh_data": false,
+    "min_raw_records_per_source": 25,
+    "min_verified_records_per_source": 25,
+    "flag_if_source_reject_share_above": 0.3,
+    "selection_seed": 7375,
+    "records_per_source": {
+      "home_page": 2,
+      "app_store": 1,
+      "rss_feed": 1
+    },
+    "records_to_score": 4,
+    "min_words_to_score": 40,
+    "readings_per_record": 3,
+    "model": "claude-haiku-5-5 through Claude Code headless (claude -p), no API key",
+    "label_rule": "50 or more to lead, a 15-point lead to be Single; starting rule from Assignment 2, not calibrated",
+    "lean_toward_one_archetype_line": "TO BE DECIDED. No line is set for how often one archetype may top a batch before a person is asked to look.",
+    "label_for_weak_results": "TO BE DECIDED. Today a result where nothing reaches 50 is labeled Confused. The agents/ folder proposes 'insufficient evidence' for weak or empty results. Not adopted here.",
+    "steadiness_target": "TO BE DECIDED. Assignment 2 proposed the same top archetype and label in 9 of 10 pieces over five runs. Not met and not re-set."
+  }
+}

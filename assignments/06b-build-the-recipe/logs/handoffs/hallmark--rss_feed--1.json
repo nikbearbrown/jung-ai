@@ -1,0 +1,360 @@
+{
+ "record": {
+  "record_id": "hallmark--rss_feed--1",
+  "brand": "Hallmark",
+  "archetype_reference": "Caregiver",
+  "source": "rss_feed",
+  "source_url": "https://rss.art19.com/hallmark-moments-with-melissa-peterman",
+  "title": "Hallmark Moments with Melissa Peterman",
+  "published_date": "2026-11-30",
+  "fetch_date": "2026-11-30",
+  "language": "en",
+  "word_count": 83
+ },
+ "reply": {
+  "status": "ok",
+  "kind": "result",
+  "message": null,
+  "run_id": "recipe-hallmark--rss_feed--1",
+  "readings_requested": 3,
+  "readings_ok": 3,
+  "model": "claude-haiku-5-5",
+  "model_calls_planned": 7,
+  "seconds": 20.45,
+  "name_masked": true,
+  "result": {
+   "schema_version": "1.0",
+   "run_id": "recipe-hallmark--rss_feed--1",
+   "status": "ok",
+   "error": null,
+   "input": {
+    "copy": "[brand] Moments with Melissa Peterman is a video podcast that celebrates the warmth, nostalgia, and very human need for comfort and connection that [brand] movies have answered for years. Melissa invites celebrity guests to sit down and share heartfelt personal stories, favorite moments on set, and talk about people and experiences that have made a difference in their lives. Plus, fun festive games, and a favorite family recipe - for Melissa and her guest to enjoy. You won’t want to miss a moment.",
+    "whose_brand": "organization",
+    "copy_type": "social_post",
+    "intended_archetype": "Caregiver"
+   },
+   "extractor": {
+    "word_count": 83,
+    "enough_signal": true,
+    "evidence": [
+     {
+      "id": "e1",
+      "phrase": "celebrates the warmth, nostalgia, and very human need for comfort and connection",
+      "archetype": "Everyman",
+      "marker": "shared human need",
+      "strength": 2
+     },
+     {
+      "id": "e2",
+      "phrase": "invites celebrity guests to sit down and share heartfelt personal stories",
+      "archetype": "Everyman",
+      "marker": "open sharing invitation",
+      "strength": 2
+     },
+     {
+      "id": "e3",
+      "phrase": "talk about people and experiences that have made a difference in their lives",
+      "archetype": "Caregiver",
+      "marker": "impact on others' lives",
+      "strength": 1
+     },
+     {
+      "id": "e4",
+      "phrase": "fun festive games",
+      "archetype": "Jester",
+      "marker": "playful festive fun",
+      "strength": 2
+     },
+     {
+      "id": "e5",
+      "phrase": "a favorite family recipe - for Melissa and her guest to enjoy",
+      "archetype": "Caregiver",
+      "marker": "nurturing shared family ritual",
+      "strength": 2
+     },
+     {
+      "id": "e6",
+      "phrase": "You won’t want to miss a moment.",
+      "archetype": "Jester",
+      "marker": "live-in-the-moment urgency",
+      "strength": 2
+     }
+    ]
+   },
+   "scorer": {
+    "scores": {
+     "Innocent": 30,
+     "Everyman": 72,
+     "Hero": 4,
+     "Rebel": 0,
+     "Explorer": 4,
+     "Sage": 14,
+     "Magician": 8,
+     "Lover": 22,
+     "Jester": 40,
+     "Caregiver": 42,
+     "Creator": 6,
+     "Ruler": 3
+    },
+    "top_two": [
+     {
+      "archetype": "Everyman",
+      "score": 72,
+      "confidence": "medium"
+     },
+     {
+      "archetype": "Caregiver",
+      "score": 42,
+      "confidence": "low"
+     }
+    ],
+    "label": "Single",
+    "label_reason": "Everyman leads at 72, 30 points ahead of Caregiver."
+   },
+   "coach": {
+    "intended_archetype": "Caregiver",
+    "match": "partial",
+    "flagged_phrases": [
+     {
+      "evidence_id": "e1",
+      "phrase": "celebrates the warmth, nostalgia, and very human need for comfort and connection",
+      "pulls_toward": "Everyman",
+      "reason": "Framing comfort as a \"very human need\" that everyone shares places the copy among peers who belong together. Caregiver is about one party looking after another, not about shared need."
+     },
+     {
+      "evidence_id": "e2",
+      "phrase": "invites celebrity guests to sit down and share heartfelt personal stories",
+      "pulls_toward": "Everyman",
+      "reason": "The open invitation to sit down and trade personal stories reads as equals connecting over common ground. Caregiver would more often show someone protecting or nurturing another person."
+     },
+     {
+      "evidence_id": "e4",
+      "phrase": "fun festive games",
+      "pulls_toward": "Jester",
+      "reason": "\"Fun festive games\" puts playful, light-hearted entertainment at the center. That is Jester energy, where the Caregiver focus is on protecting and nurturing others."
+     },
+     {
+      "evidence_id": "e6",
+      "phrase": "You won’t want to miss a moment.",
+      "pulls_toward": "Jester",
+      "reason": "\"You won't want to miss a moment\" creates urgency about living in the present. Caregiver's concern is looking after others, not the pull of the moment."
+     }
+    ],
+    "summary": "The copy reads mostly as Everyman, centered on shared human connection, with Jester playfulness in the festive tone. Its Caregiver elements, such as lives being made a difference and the shared family recipe, are present but do not lead."
+   }
+  },
+  "label_meaning": "One archetype clearly leads.",
+  "match_text": "The intended archetype is in the top two, but it does not clearly lead alone.",
+  "spread": {
+   "Innocent": {
+    "min": 30,
+    "max": 35,
+    "range": 5
+   },
+   "Everyman": {
+    "min": 70,
+    "max": 75,
+    "range": 5
+   },
+   "Hero": {
+    "min": 4,
+    "max": 5,
+    "range": 1
+   },
+   "Rebel": {
+    "min": 0,
+    "max": 3,
+    "range": 3
+   },
+   "Explorer": {
+    "min": 4,
+    "max": 5,
+    "range": 1
+   },
+   "Sage": {
+    "min": 14,
+    "max": 15,
+    "range": 1
+   },
+   "Magician": {
+    "min": 6,
+    "max": 8,
+    "range": 2
+   },
+   "Lover": {
+    "min": 20,
+    "max": 22,
+    "range": 2
+   },
+   "Jester": {
+    "min": 35,
+    "max": 45,
+    "range": 10
+   },
+   "Caregiver": {
+    "min": 30,
+    "max": 50,
+    "range": 20
+   },
+   "Creator": {
+    "min": 4,
+    "max": 6,
+    "range": 2
+   },
+   "Ruler": {
+    "min": 0,
+    "max": 3,
+    "range": 3
+   }
+  },
+  "evidence_support": {
+   "e1": {
+    "readings": [
+     1,
+     2,
+     3
+    ],
+    "tags_seen": [
+     "Everyman",
+     "Innocent"
+    ]
+   },
+   "e2": {
+    "readings": [
+     1,
+     2,
+     3
+    ],
+    "tags_seen": [
+     "Everyman"
+    ]
+   },
+   "e3": {
+    "readings": [
+     1,
+     3
+    ],
+    "tags_seen": [
+     "Caregiver"
+    ]
+   },
+   "e4": {
+    "readings": [
+     1,
+     2,
+     3
+    ],
+    "tags_seen": [
+     "Jester"
+    ]
+   },
+   "e5": {
+    "readings": [
+     1,
+     2
+    ],
+    "tags_seen": [
+     "Caregiver"
+    ]
+   },
+   "e6": {
+    "readings": [
+     2,
+     3
+    ],
+    "tags_seen": [
+     "Jester"
+    ]
+   }
+  },
+  "single_reading_phrases": [],
+  "readings": [
+   {
+    "reading": 1,
+    "top": "Everyman",
+    "top_score": 75,
+    "second": "Caregiver",
+    "second_score": 50,
+    "lead": 25,
+    "label": "Single",
+    "phrases_quoted": 5,
+    "scores": {
+     "Innocent": 30,
+     "Everyman": 75,
+     "Hero": 4,
+     "Rebel": 0,
+     "Explorer": 4,
+     "Sage": 15,
+     "Magician": 8,
+     "Lover": 22,
+     "Jester": 40,
+     "Caregiver": 50,
+     "Creator": 6,
+     "Ruler": 3
+    }
+   },
+   {
+    "reading": 2,
+    "top": "Everyman",
+    "top_score": 72,
+    "second": "Jester",
+    "second_score": 45,
+    "lead": 27,
+    "label": "Single",
+    "phrases_quoted": 6,
+    "scores": {
+     "Innocent": 35,
+     "Everyman": 72,
+     "Hero": 5,
+     "Rebel": 3,
+     "Explorer": 4,
+     "Sage": 14,
+     "Magician": 6,
+     "Lover": 20,
+     "Jester": 45,
+     "Caregiver": 30,
+     "Creator": 4,
+     "Ruler": 3
+    }
+   },
+   {
+    "reading": 3,
+    "top": "Everyman",
+    "top_score": 70,
+    "second": "Caregiver",
+    "second_score": 42,
+    "lead": 28,
+    "label": "Single",
+    "phrases_quoted": 5,
+    "scores": {
+     "Innocent": 30,
+     "Everyman": 70,
+     "Hero": 4,
+     "Rebel": 0,
+     "Explorer": 5,
+     "Sage": 14,
+     "Magician": 8,
+     "Lover": 22,
+     "Jester": 35,
+     "Caregiver": 42,
+     "Creator": 6,
+     "Ruler": 0
+    }
+   }
+  ],
+  "stability": {
+   "verdict": "steady",
+   "note": "All 3 readings gave the same top archetype and the same label. Scores still moved by up to 20 points (Caregiver).",
+   "same_top": true,
+   "same_label": true,
+   "largest_swing": 20,
+   "largest_swing_archetype": "Caregiver"
+  },
+  "contract_check": {
+   "checker": "assignments/04-scale-and-intelligence/pipeline/check_handoff.py",
+   "passed": true,
+   "problems": []
+  },
+  "warnings": []
+ }
+}

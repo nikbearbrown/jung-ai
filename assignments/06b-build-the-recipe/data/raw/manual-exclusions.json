@@ -1,0 +1,47 @@
+[
+ {
+  "brand": "MTV",
+  "source": "app_store",
+  "reason": "Seller is MURR TELEVISION SAL-MTV, a Lebanese station. Not the MTV on the reference list."
+ },
+ {
+  "brand": "TOMS",
+  "source": "app_store",
+  "reason": "App is Tom's Drive In by Tomsons of Appleton. The seller check matched 'toms' inside another name."
+ },
+ {
+  "brand": "Dr. Martens",
+  "source": "app_store",
+  "reason": "App is Martens Events by Angelo Martens. The seller check matched the surname."
+ },
+ {
+  "brand": "Old Spice",
+  "source": "rss_feed",
+  "reason": "Podcast published under the name Old Spice is a dance-music mix show, not the brand."
+ },
+ {
+  "brand": "Rolls-Royce",
+  "source": "rss_feed",
+  "reason": "Podcast published under the name Rolls Royce is a personal show, not the car maker."
+ },
+ {
+  "brand": "Four Seasons",
+  "source": "rss_feed",
+  "reason": "Podcast named Four Seasons is a personal chat show, not the hotel company."
+ },
+ {
+  "brand": "Victoria's Secret",
+  "source": "rss_feed",
+  "reason": "Podcast is a third-party fragrance review, not the brand's own text."
+ },
+ {
+  "brand": "IKEA",
+  "source": "rss_feed",
+  "reason": "Podcast published under the name Ikea is a personal show, not the company."
+ },
+ {
+  "brand": "M&M's",
+  "source": "rss_feed",
+  "reason": "Podcast named M&M is a personal show in German, not the brand."
+ }
+]

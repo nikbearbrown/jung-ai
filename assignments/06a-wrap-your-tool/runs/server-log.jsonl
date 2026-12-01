@@ -1,0 +1,8 @@
+{"ts": "2026-11-30T22:48:56", "path": "/api/analyze", "status": "too_short", "kind": "too_short", "http": 422, "run_id": "http-01-too-short", "seconds": 0.0, "readings_ok": null}
+{"ts": "2026-11-30T22:49:17", "path": "/api/analyze", "status": "ok", "kind": "result", "http": 200, "run_id": "http-02-brewdog-home-page", "seconds": 13.49, "readings_ok": 3}
+{"ts": "2026-11-30T22:49:47", "path": "/api/analyze", "status": "ok", "kind": "result", "http": 200, "run_id": "http-03-personal-illustrative", "seconds": 16.73, "readings_ok": 3}
+{"ts": "2026-11-30T22:49:47", "path": "/api/analyze", "status": "error", "kind": "too_long", "http": 422, "run_id": "http-04-too-long", "seconds": 0.0, "readings_ok": null}
+{"ts": "2026-11-30T22:49:47", "path": "/api/analyze", "status": "error", "kind": "bad_field", "http": 422, "run_id": "http-05-wrong-copy-type", "seconds": 0.0, "readings_ok": null}
+{"ts": "2026-11-30T22:49:47", "path": "/api/analyze", "status": "bad_request", "http": 400}
+{"ts": "2026-11-30T22:50:28", "path": "/api/analyze", "status": "too_short", "kind": "too_short", "http": 422, "run_id": "ui-1796097028364", "seconds": 0.0, "readings_ok": null}
+{"ts": "2026-11-30T22:50:53", "path": "/api/analyze", "status": "ok", "kind": "result", "http": 200, "run_id": "ui-1796097028957", "seconds": 24.41, "readings_ok": 3}
