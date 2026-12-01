@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500">
+<rect width="1280" height="500" fill="#ffffff"/>
+<text x="32" y="44" font-size="22" font-weight="700" fill="#1c1c1c" font-family="Inter, Helvetica, Arial, sans-serif">The archetype wheel: three labels, three shapes</text>
+<text x="220" y="92" text-anchor="middle" font-size="18" font-weight="700" fill="#1c1c1c" font-family="Inter, Helvetica, Arial, sans-serif">Single</text>
+<text x="220" y="114" text-anchor="middle" font-size="13" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">One archetype clearly leads: one spike</text>
+<polygon points="220.0,250.4 239.8,255.7 254.3,270.2 259.6,290.0 254.3,309.8 239.8,324.3 220.0,329.6 200.2,324.3 185.7,309.8 180.4,290.0 185.7,270.2 200.2,255.7" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<polygon points="220.0,210.8 259.6,221.4 288.6,250.4 299.2,290.0 288.6,329.6 259.6,358.6 220.0,369.2 180.4,358.6 151.4,329.6 140.8,290.0 151.4,250.4 180.4,221.4" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<polygon points="220.0,170.0 280.0,186.1 323.9,230.0 340.0,290.0 323.9,350.0 280.0,393.9 220.0,410.0 160.0,393.9 116.1,350.0 100.0,290.0 116.1,230.0 160.0,186.1" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<line x1="220" y1="290" x2="220.0" y2="170.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="220.0" y="158.0" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Innocent</text>
+<line x1="220" y1="290" x2="280.0" y2="186.1" stroke="#d9d6cf" stroke-width="1"/>
+<text x="288.0" y="176.2" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Everyman</text>
+<line x1="220" y1="290" x2="323.9" y2="230.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="337.8" y="226.0" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Hero</text>
+<line x1="220" y1="290" x2="340.0" y2="290.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="356.0" y="294.0" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Rebel</text>
+<line x1="220" y1="290" x2="323.9" y2="350.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="337.8" y="362.0" text-anchor="start" font-size="12" font-weight="700" fill="#1c1c1c" font-family="Inter, Helvetica, Arial, sans-serif">Explorer</text>
+<line x1="220" y1="290" x2="280.0" y2="393.9" stroke="#d9d6cf" stroke-width="1"/>
+<text x="288.0" y="411.8" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Sage</text>
+<line x1="220" y1="290" x2="220.0" y2="410.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="220.0" y="430.0" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Magician</text>
+<line x1="220" y1="290" x2="160.0" y2="393.9" stroke="#d9d6cf" stroke-width="1"/>
+<text x="152.0" y="411.8" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Lover</text>
+<line x1="220" y1="290" x2="116.1" y2="350.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="102.2" y="362.0" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Jester</text>
+<line x1="220" y1="290" x2="100.0" y2="290.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="84.0" y="294.0" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Caregiver</text>
+<line x1="220" y1="290" x2="116.1" y2="230.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="102.2" y="226.0" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Creator</text>
+<line x1="220" y1="290" x2="160.0" y2="186.1" stroke="#d9d6cf" stroke-width="1"/>
+<text x="152.0" y="176.2" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Ruler</text>
+<polygon points="220.0,268.4 228.4,275.5 251.2,272.0 251.2,290.0 315.6,345.2 246.4,335.7 220.0,316.4 214.0,300.4 207.5,297.2 203.2,290.0 190.9,273.2 210.4,273.4" fill="#2a78d6" fill-opacity="0.15" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="640" y="92" text-anchor="middle" font-size="18" font-weight="700" fill="#1c1c1c" font-family="Inter, Helvetica, Arial, sans-serif">Mixed</text>
+<text x="640" y="114" text-anchor="middle" font-size="13" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Two archetypes share the lead: two points</text>
+<polygon points="640.0,250.4 659.8,255.7 674.3,270.2 679.6,290.0 674.3,309.8 659.8,324.3 640.0,329.6 620.2,324.3 605.7,309.8 600.4,290.0 605.7,270.2 620.2,255.7" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<polygon points="640.0,210.8 679.6,221.4 708.6,250.4 719.2,290.0 708.6,329.6 679.6,358.6 640.0,369.2 600.4,358.6 571.4,329.6 560.8,290.0 571.4,250.4 600.4,221.4" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<polygon points="640.0,170.0 700.0,186.1 743.9,230.0 760.0,290.0 743.9,350.0 700.0,393.9 640.0,410.0 580.0,393.9 536.1,350.0 520.0,290.0 536.1,230.0 580.0,186.1" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<line x1="640" y1="290" x2="640.0" y2="170.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="640.0" y="158.0" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Innocent</text>
+<line x1="640" y1="290" x2="700.0" y2="186.1" stroke="#d9d6cf" stroke-width="1"/>
+<text x="708.0" y="176.2" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Everyman</text>
+<line x1="640" y1="290" x2="743.9" y2="230.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="757.8" y="226.0" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Hero</text>
+<line x1="640" y1="290" x2="760.0" y2="290.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="776.0" y="294.0" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Rebel</text>
+<line x1="640" y1="290" x2="743.9" y2="350.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="757.8" y="362.0" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Explorer</text>
+<line x1="640" y1="290" x2="700.0" y2="393.9" stroke="#d9d6cf" stroke-width="1"/>
+<text x="708.0" y="411.8" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Sage</text>
+<line x1="640" y1="290" x2="640.0" y2="410.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="640.0" y="430.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1c1c1c" font-family="Inter, Helvetica, Arial, sans-serif">Magician</text>
+<line x1="640" y1="290" x2="580.0" y2="393.9" stroke="#d9d6cf" stroke-width="1"/>
+<text x="572.0" y="411.8" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Lover</text>
+<line x1="640" y1="290" x2="536.1" y2="350.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="522.2" y="362.0" text-anchor="end" font-size="12" font-weight="700" fill="#1c1c1c" font-family="Inter, Helvetica, Arial, sans-serif">Jester</text>
+<line x1="640" y1="290" x2="520.0" y2="290.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="504.0" y="294.0" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Caregiver</text>
+<line x1="640" y1="290" x2="536.1" y2="230.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="522.2" y="226.0" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Creator</text>
+<line x1="640" y1="290" x2="580.0" y2="186.1" stroke="#d9d6cf" stroke-width="1"/>
+<text x="572.0" y="176.2" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Ruler</text>
+<polygon points="640.0,275.6 649.6,273.4 660.8,278.0 661.6,290.0 664.9,304.4 653.2,312.9 640.0,390.8 624.4,317.0 558.9,336.8 623.2,290.0 608.8,272.0 632.8,277.5" fill="#2a78d6" fill-opacity="0.15" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1060" y="92" text-anchor="middle" font-size="18" font-weight="700" fill="#1c1c1c" font-family="Inter, Helvetica, Arial, sans-serif">Confused</text>
+<text x="1060" y="114" text-anchor="middle" font-size="13" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">No archetype leads: a small round blob</text>
+<polygon points="1060.0,250.4 1079.8,255.7 1094.3,270.2 1099.6,290.0 1094.3,309.8 1079.8,324.3 1060.0,329.6 1040.2,324.3 1025.7,309.8 1020.4,290.0 1025.7,270.2 1040.2,255.7" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<polygon points="1060.0,210.8 1099.6,221.4 1128.6,250.4 1139.2,290.0 1128.6,329.6 1099.6,358.6 1060.0,369.2 1020.4,358.6 991.4,329.6 980.8,290.0 991.4,250.4 1020.4,221.4" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<polygon points="1060.0,170.0 1120.0,186.1 1163.9,230.0 1180.0,290.0 1163.9,350.0 1120.0,393.9 1060.0,410.0 1000.0,393.9 956.1,350.0 940.0,290.0 956.1,230.0 1000.0,186.1" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<line x1="1060" y1="290" x2="1060.0" y2="170.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="1060.0" y="158.0" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Innocent</text>
+<line x1="1060" y1="290" x2="1120.0" y2="186.1" stroke="#d9d6cf" stroke-width="1"/>
+<text x="1128.0" y="176.2" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Everyman</text>
+<line x1="1060" y1="290" x2="1163.9" y2="230.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="1177.8" y="226.0" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Hero</text>
+<line x1="1060" y1="290" x2="1180.0" y2="290.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="1196.0" y="294.0" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Rebel</text>
+<line x1="1060" y1="290" x2="1163.9" y2="350.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="1177.8" y="362.0" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Explorer</text>
+<line x1="1060" y1="290" x2="1120.0" y2="393.9" stroke="#d9d6cf" stroke-width="1"/>
+<text x="1128.0" y="411.8" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Sage</text>
+<line x1="1060" y1="290" x2="1060.0" y2="410.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="1060.0" y="430.0" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Magician</text>
+<line x1="1060" y1="290" x2="1000.0" y2="393.9" stroke="#d9d6cf" stroke-width="1"/>
+<text x="992.0" y="411.8" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Lover</text>
+<line x1="1060" y1="290" x2="956.1" y2="350.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="942.2" y="362.0" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Jester</text>
+<line x1="1060" y1="290" x2="940.0" y2="290.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="924.0" y="294.0" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Caregiver</text>
+<line x1="1060" y1="290" x2="956.1" y2="230.0" stroke="#d9d6cf" stroke-width="1"/>
+<text x="942.2" y="226.0" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Creator</text>
+<line x1="1060" y1="290" x2="1000.0" y2="186.1" stroke="#d9d6cf" stroke-width="1"/>
+<text x="992.0" y="176.2" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Ruler</text>
+<polygon points="1060.0,249.2 1078.0,258.8 1089.1,273.2 1103.2,290.0 1092.2,308.6 1076.2,318.1 1060.0,332.0 1042.6,320.1 1020.5,312.8 1024.0,290.0 1025.7,270.2 1043.2,260.9" fill="#2a78d6" fill-opacity="0.15" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round"/>
+
+<text x="32" y="480" font-size="12" fill="#6b6b6b" font-family="Inter, Helvetica, Arial, sans-serif">Illustrative scores, not output from real copy.</text>
+</svg>

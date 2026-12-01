@@ -48,3 +48,21 @@ already half-present in the wireframes as "The phrases behind each archetype."
   neighbors looks like a lean and a blend of opposites looks like a split.
 - Show confidence as well as score. A shape drawn from 40 words of copy should look less certain
   than one drawn from 4,000.
+
+## Drawn so far
+
+Five of these are drawn as SVG files in [`../visualizations/`](../visualizations/), with made-up
+scores. Drag any of them onto a Figma or FigJam canvas and it arrives as editable shapes and text.
+`python3 visualizations/make_svgs.py` redraws them.
+
+| File | Shows |
+|---|---|
+| [01-archetype-wheel-three-labels.svg](../visualizations/01-archetype-wheel-three-labels.svg) | The wheel, as Single, Mixed and Confused |
+| [02-blend-bar.svg](../visualizations/02-blend-bar.svg) | The blend bar |
+| [03-intended-vs-actual.svg](../visualizations/03-intended-vs-actual.svg) | Intended against actual |
+| [04-drift-over-time.svg](../visualizations/04-drift-over-time.svg) | Drift over time, as four small wheels |
+| [05-channel-grid.svg](../visualizations/05-channel-grid.svg) | The channel grid |
+
+![The archetype wheel as Single, Mixed and Confused](../visualizations/01-archetype-wheel-three-labels.svg)
+
+![Intended against actual](../visualizations/03-intended-vs-actual.svg)
