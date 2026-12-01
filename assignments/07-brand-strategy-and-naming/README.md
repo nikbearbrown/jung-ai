@@ -495,6 +495,12 @@ confused.
 
 ---
 
+## Latest project evidence (December 2026)
+
+**Positioning to test:** Jung AI interprets the archetypes expressed in a piece and, on a separate proposed axis, compares the piece with a brand’s actual published work. A style-guide check asks if work follows stated rules; a canon-based comparison asks whether it resembles prior work. Treat that as a proposed distinction, not an exclusivity claim or a shipped feature. Optional peer comparisons should remain diagnostic and be able to return no clear match. See the [research notes](../../docs/consistency-second-axis.md) and the [two-axis diagram](../../docs/architecture/04-brand-consistency.svg).
+
+For evidence-led positioning use the [scored text examples](../04-scale-and-intelligence/outputs/) and retain the limits on agreement and repeatability. These findings do not change the working-name recommendation or confer clearance. **Existing reference:** [Nina’s strategy board (FigJam)](https://www.figma.com/board/RY89tM2pliYBTmZgUCv8rc/JungAI-%E2%80%93-Brand-Archetype-System); the assignment-specific board update remains unverified.
+
 ## Rubric self-check
 
 | Rubric line | Status | Note |

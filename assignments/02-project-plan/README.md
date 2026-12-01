@@ -482,6 +482,14 @@ flowchart LR
 
 ---
 
+## Latest project evidence (December 2026)
+
+![Worked Assignments 3 and 4: source collection, data cleaning, copy scoring, contract checks and saved reports.](../../docs/architecture/05-tested-assignment-workflow.svg)
+
+**The v1.0 contract progressed from a fixture to recorded evidence.** [Assignment 3](../03-data-pipeline/) supplies collected copy; [Assignment 4](../04-scale-and-intelligence/) supplies a separate n8n copy workflow, checked handoffs, and samples. All 61 saved scale-test responses passed the contract check. Only 4 of 12 repeated texts kept both the top archetype and the label across three runs; that is below the original consistency target, which called for five runs. The design-basis PRD and handoff example below remain historical.
+
+**Roadmap, not the tested MVP:** [post-level collector handoff](../../docs/architecture/02-agent-handoffs.svg), [caption and image analysis](../../docs/architecture/03-multimodal-analysis.svg), and [corpus-grounded consistency](../../agents/brand-consistency-audit/). Keep the current text-contract path separate from proposed source receipts, media availability, and reference-corpus versions. **Board references:** [Nina’s strategy board (FigJam)](https://www.figma.com/board/RY89tM2pliYBTmZgUCv8rc/JungAI-%E2%80%93-Brand-Archetype-System) · [Nina’s wireframes (Figma)](https://www.figma.com/design/gmytMhNBbjvZeTWoklmK33/JungAI-%E2%80%93-Design); an assignment-specific submission board is not verified.
+
 ## Rubric self-check
 
 | Rubric line | Status | Note |

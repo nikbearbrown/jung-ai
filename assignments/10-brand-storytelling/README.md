@@ -399,6 +399,12 @@ the numbers do not show.
 
 ---
 
+## Latest project evidence (December 2026)
+
+The article is grounded in the [50-request stage](measured-results.txt), not the 61-request rollout total or a validation study. The stage’s 20/50 top matches are agreement with Nina’s brand-level reference labels, and 50 readings include repeated pieces. Use [Assignment 4’s combined-stage analysis](../04-scale-and-intelligence/runs/analysis.json) if discussing repeatability across three readings. The [brand consistency diagram](../../docs/architecture/04-brand-consistency.svg) offers a follow-up story: a piece can sound like a brand’s published work while expressing an unexpected archetype. That is a research direction, not a result from the article’s data.
+
+**Creative reference:** [Nina’s strategy board (FigJam)](https://www.figma.com/board/RY89tM2pliYBTmZgUCv8rc/JungAI-%E2%80%93-Brand-Archetype-System). The [customer journey](../../docs/customer-story.md) is an illustration. The ready-to-paste drafts below were not published or changed by this update.
+
 ## Rubric self-check
 
 | Rubric line | Status | Note |

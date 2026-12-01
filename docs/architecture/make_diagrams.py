@@ -133,3 +133,21 @@ a.arrow("M307 533 V557 H543 V578","teal")
 a.arrow("M902 533 V557 H658 V578","teal")
 a.card(32,582,1136,109,"Human review: two results, no blended score",["Example: “This launch post resembles our canon, yet its humor reads more Jester than our intended Sage.”","The language model can explain observed differences; it does not set the similarity score or rewrite a peer’s voice."],"teal_bg")
 a.save("04-brand-consistency.svg")
+
+a=Plate("05","What ran in the worked assignments",
+    "This is the saved local text workflow, not the proposed company audit.",
+    "Assignment 3 collected and cleaned brand text. Assignment 4 ran a separate text scorer with a checked JSON handoff and saved reports. Results show output validity and limits on repeatability.",565)
+a.group(32,154,1087,135,"ASSIGNMENT 3  /  RECORDED LOCAL COLLECTION")
+a.card(48,188,297,85,"Public brand copy",["Home pages · App Store · RSS"])
+a.card(384,188,305,85,"n8n + Python",["Collect, filter and deduplicate"])
+a.card(729,188,374,85,"Saved corpus",["179 clean excerpts across 93 brands"])
+a.arrow("M345 232 H380","teal"); a.arrow("M689 232 H725","teal")
+a.group(32,313,1087,135,"ASSIGNMENT 4  /  RECORDED LOCAL TEXT SCORING")
+a.card(48,347,297,85,"Selected saved excerpts",["Local copy-test webhook"])
+a.card(384,347,305,85,"Three scoring steps",["Extract → score → coach if needed"])
+a.card(729,347,374,85,"Saved results",["JSON handoffs, checks and report gallery"])
+a.arrow("M1103 232 H1144 V301 H22 V391 H44","teal")
+a.arrow("M345 391 H380","teal"); a.arrow("M689 391 H725","teal")
+a.foot(469,"61/61 requests passed the contract; judgment was less stable.",
+    "Across three readings, just 4 of 12 repeated texts kept both the top archetype and the label.")
+a.save("05-tested-assignment-workflow.svg")

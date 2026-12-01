@@ -251,6 +251,12 @@ the brand image.
 
 ---
 
+## Latest project evidence (December 2026)
+
+The [locally checked static draft](site/) is separate from the existing [Humanitarians AI project page](https://www.humanitarians.ai/jung-ai). It does not establish a hosted deployment or a working scoring UI. For a future site update, the [system map](../../docs/architecture/01-system-map.svg) can explain what exists and what is proposed; the [tested text workflow](../../docs/architecture/05-tested-assignment-workflow.svg) can support the fact sheet without implying live social or image analysis. The [consistency diagram](../../docs/architecture/04-brand-consistency.svg) belongs under roadmap until a benchmark exists.
+
+**Design references:** [Nina’s strategy board (FigJam)](https://www.figma.com/board/RY89tM2pliYBTmZgUCv8rc/JungAI-%E2%80%93-Brand-Archetype-System) · [Nina’s wireframes (Figma)](https://www.figma.com/design/gmytMhNBbjvZeTWoklmK33/JungAI-%E2%80%93-Design). No site deploy, account upload or Figma edit was made for this evidence update.
+
 ## Rubric self-check
 
 | Rubric line | Status | Note |

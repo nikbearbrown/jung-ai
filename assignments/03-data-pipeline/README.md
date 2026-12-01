@@ -348,6 +348,14 @@ These points are comparative, so they cannot be claimed here. What exists for ea
 
 ---
 
+## Latest project evidence (December 2026)
+
+![Data collection and copy-scoring stages recorded in Assignments 3 and 4.](../../docs/architecture/05-tested-assignment-workflow.svg)
+
+The saved [quality report](data/quality-report.json) records 179 clean excerpts across 93 brands: 77 home-page, 71 App Store and 31 RSS records. [Assignment 4](../04-scale-and-intelligence/) used this material in its local scoring runs. The excerpts and brand-level reference labels are exploratory; they are not an independently labeled ground truth set.
+
+The proposed [company social intake](../../agents/company-social-archetype-audit/) is **a different path**, with approved organizational publishers, explicit post-level receipts and optional supplied media. Its [handoff diagram](../../docs/architecture/02-agent-handoffs.svg) is not evidence that this collection run downloaded social posts or images. Likewise the sample was not built as the [matched canon and category baseline](../../agents/brand-consistency-audit/) needed for style benchmarking. **Source reference:** [Nina’s strategy board (FigJam)](https://www.figma.com/board/RY89tM2pliYBTmZgUCv8rc/JungAI-%E2%80%93-Brand-Archetype-System).
+
 ## Rubric self-check
 
 | Rubric line | Status | Note |

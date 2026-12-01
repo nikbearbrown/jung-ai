@@ -26,6 +26,12 @@ The paired reading looks at what the two media communicate together. For example
 
 Compare a piece with the brand’s own published canon, or optionally with peer brands and a category baseline. Keep these measurements separate from archetype interpretation. [Brand consistency audit specification](../../agents/brand-consistency-audit/).
 
+## 5. Tested assignment workflow
+
+![The saved local text pipeline: three collection sources, cleaned excerpts, text scoring, checked handoffs and reports.](05-tested-assignment-workflow.svg)
+
+This is the implementation documented in [Assignment 3](../../assignments/03-data-pipeline/) and [Assignment 4](../../assignments/04-scale-and-intelligence/), not the reported original prototype or the proposed company audit. Passing the JSON contract measures output structure, not correctness of the archetype reading.
+
 ## Details and diagram sources
 
 - [Company social archetype audit](../../agents/company-social-archetype-audit/)

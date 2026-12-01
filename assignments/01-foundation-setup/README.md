@@ -331,6 +331,12 @@ This table lists what the project documents say is in use. It is not a setup con
 
 ---
 
+## Latest project evidence (December 2026)
+
+The original course proposal is now backed by a [collected text dataset](../03-data-pipeline/data/quality-report.json), a [local copy scorer with recorded runs](../04-scale-and-intelligence/runs/analysis.json), and a [local static website draft](../09-digital-presence/site/). These are project artifacts, not substitutes for personal onboarding evidence. The most important new skill gap is **evaluation**: valid output is not the same as a stable archetype judgment. Use the [system map](../../docs/architecture/01-system-map.svg) to show the two product paths and the [assignment runtime diagram](../../docs/architecture/05-tested-assignment-workflow.svg) to show what actually ran.
+
+**Board references:** [Nina’s strategy board (FigJam)](https://www.figma.com/board/RY89tM2pliYBTmZgUCv8rc/JungAI-%E2%80%93-Brand-Archetype-System) · [Nina’s wireframes (Figma)](https://www.figma.com/design/gmytMhNBbjvZeTWoklmK33/JungAI-%E2%80%93-Design). These source files do not replace the required student submission board or personal screenshots.
+
 ## Rubric self-check
 
 | Rubric line | Status | Note |

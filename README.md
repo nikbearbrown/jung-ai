@@ -59,15 +59,15 @@ the same.
 Results describe how the writing presents a person, not who they are. Jung AI is not a personality
 test. Personal copy is not saved by default.
 
-## Where it stands (30 November 2026)
+## Where it stands (December 2026)
 
 | Piece | State |
 |---|---|
 | Strategy: creative brief, requirements, archetype system, competitive analysis | Written (FigJam board) |
 | v1 prototype | Works. An n8n workflow takes copy through a webhook, a language model scores it, results post to Slack and return as data. Runs locally, tested through PowerShell and Slack, no user interface. |
 | v2 web interface | Designed as wireframes (5 site pages, 3 quiz screens, 6 tool screens). Not built. |
-| Scoring prompt and reference data | Not in this repo yet. |
-| Code | None in this repo yet. |
+| Scoring prompts and reference copy | In the worked [collection](assignments/03-data-pipeline/) and [local scoring](assignments/04-scale-and-intelligence/) assignments. Reference labels are interpretations. |
+| Worked implementations | n8n/Python for the local copy experiments and a locally checked [static site draft](assignments/09-digital-presence/). The company audit and corpus consistency remain proposed. |
 
 ```mermaid
 flowchart LR
@@ -84,7 +84,7 @@ flowchart LR
 
 ![Jung AI system map: reported copy prototype and proposed company audit.](docs/architecture/01-system-map.svg)
 
-[See all four architecture diagrams](docs/architecture/), including agent handoffs, how captions and images are read together, and corpus-grounded brand consistency.
+[See all five architecture diagrams](docs/architecture/), including agent handoffs, how captions and images are read together, and corpus-grounded brand consistency.
 
 ## Agentic workflows
 

@@ -533,6 +533,12 @@ wrong.
 
 ---
 
+## Latest project evidence (December 2026)
+
+**Existing design sources:** [Nina’s strategy board (FigJam)](https://www.figma.com/board/RY89tM2pliYBTmZgUCv8rc/JungAI-%E2%80%93-Brand-Archetype-System) · [Nina’s wireframes (Figma)](https://www.figma.com/design/gmytMhNBbjvZeTWoklmK33/JungAI-%E2%80%93-Design). Nina’s files are the design references; the SVG redraws and [new architecture diagrams](../../docs/architecture/) are separate repo artifacts, not new frames in those files.
+
+Use the [multimodal diagram](../../docs/architecture/03-multimodal-analysis.svg) to sketch caption-only, image-only and paired evidence states. A missing image is unassessed. Use the [two-axis diagram](../../docs/architecture/04-brand-consistency.svg) to sketch separate panels for archetype interpretation and measured brand fit. Show the comparison period, channel and reference coverage alongside any result; make insufficient evidence a visible state. Those screens and user testing are still proposed. The original palette, logo and SVG wireframes below are unchanged.
+
 ## Rubric self-check
 
 | Rubric line | Status | Note |

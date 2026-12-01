@@ -487,6 +487,14 @@ The brief's list of past work includes a "JungAI that identifies brand archetype
 
 ---
 
+## Latest project evidence (December 2026)
+
+![Actual locally tested text workflow and kept artifacts.](../../docs/architecture/05-tested-assignment-workflow.svg)
+
+Keep two findings separate: **61/61** saved requests completed and passed the output contract, while repeated judgments were unstable. The [combined-stage analysis](runs/analysis.json) finds 8/12 unchanged top archetypes and 5/12 unchanged labels across three readings, with both stable in 4/12. [Assignment 10](../10-brand-storytelling/measured-results.txt) deliberately uses just the 50-request stage, which includes 12 pieces with multiple readings *within that stage* and uses a two-read or three-read check. Its 9/12 top and 7/12 label counts are therefore not directly comparable with the three-reading audit here. Neither is accuracy against independent human labels.
+
+For the board, use the **tested text** diagram above for this assignment. The [multimodal design](../../docs/architecture/03-multimodal-analysis.svg) and [brand-consistency design](../../docs/architecture/04-brand-consistency.svg) are follow-on proposals, not results of the 61 runs. **Board references:** [Nina’s strategy board (FigJam)](https://www.figma.com/board/RY89tM2pliYBTmZgUCv8rc/JungAI-%E2%80%93-Brand-Archetype-System) · [Nina’s wireframes (Figma)](https://www.figma.com/design/gmytMhNBbjvZeTWoklmK33/JungAI-%E2%80%93-Design). No assignment-specific presentation board, screenshots or demo recording were added.
+
 ## Rubric self-check
 
 | Rubric line | Status | Note |

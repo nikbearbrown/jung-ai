@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 565" width="1200" height="565" role="img" aria-labelledby="title desc">
+<title id="title">What ran in the worked assignments</title><desc id="desc">Assignment 3 collected and cleaned brand text. Assignment 4 ran a separate text scorer with a checked JSON handoff and saved reports. Results show output validity and limits on repeatability.</desc>
+<defs><marker id="arrow-steel" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#516667"/></marker><marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#136255"/></marker><marker id="arrow-rust" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#8A411E"/></marker><marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#962940"/></marker></defs>
+<rect x="0" y="0" width="1200" height="565" rx="0" fill="#F7F8F3" stroke="none" stroke-width="1.5"/>
+<text x="32" y="34" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">JUNG AI  /  ARCHITECTURE  /  05</text>
+<text x="32" y="77" fill="#182729" font-family="Arial, sans-serif" font-size="37" font-weight="700">What ran in the worked assignments</text>
+<text x="32" y="108" fill="#40575A" font-family="Arial, sans-serif" font-size="19" font-weight="400">This is the saved local text workflow, not the proposed company audit.</text>
+<path d="M32 128 H1168" stroke="#A4B4B1"/>
+<rect x="32" y="154" width="1087" height="135" rx="12" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="179" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">ASSIGNMENT 3  /  RECORDED LOCAL COLLECTION</text>
+<rect x="48" y="188" width="297" height="85" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="62" y="217" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Public brand copy</text>
+<text x="62" y="244" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Home pages · App Store · RSS</text>
+<rect x="384" y="188" width="305" height="85" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="398" y="217" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">n8n + Python</text>
+<text x="398" y="244" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Collect, filter and deduplicate</text>
+<rect x="729" y="188" width="374" height="85" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="743" y="217" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Saved corpus</text>
+<text x="743" y="244" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">179 clean excerpts across 93 brands</text>
+<path d="M345 232 H380" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M689 232 H725" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<rect x="32" y="313" width="1087" height="135" rx="12" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="338" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">ASSIGNMENT 4  /  RECORDED LOCAL TEXT SCORING</text>
+<rect x="48" y="347" width="297" height="85" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="62" y="376" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Selected saved excerpts</text>
+<text x="62" y="403" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Local copy-test webhook</text>
+<rect x="384" y="347" width="305" height="85" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="398" y="376" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Three scoring steps</text>
+<text x="398" y="403" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Extract → score → coach if needed</text>
+<rect x="729" y="347" width="374" height="85" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="743" y="376" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Saved results</text>
+<text x="743" y="403" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">JSON handoffs, checks and report gallery</text>
+<path d="M1103 232 H1144 V301 H22 V391 H44" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M345 391 H380" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M689 391 H725" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<rect x="32" y="469" width="1136" height="74" rx="10" fill="#E7F2EA" stroke="none" stroke-width="1.5"/>
+<text x="48" y="497" fill="#136255" font-family="Arial, sans-serif" font-size="18" font-weight="700">61/61 requests passed the contract; judgment was less stable.</text>
+<text x="48" y="522" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Across three readings, just 4 of 12 repeated texts kept both the top archetype and the label.</text>
+</svg>
