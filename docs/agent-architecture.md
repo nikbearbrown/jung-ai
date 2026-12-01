@@ -1,5 +1,7 @@
 # Jung AI: the three-agent design (Madison framework)
 
+**Visual reference:** [Current architecture diagrams](architecture/). This page preserves the earlier Madison design; it is not a deployment description.
+
 Recorded 30 November 2026 from Nik Bear Brown's description of the project. This is a second
 account of Jung AI, separate from the strategy board. Where the two differ, the differences are
 listed at the bottom.

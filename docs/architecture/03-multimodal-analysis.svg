@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 698" width="1200" height="698" role="img" aria-labelledby="title desc">
+<title id="title">Multimodal analysis: one post, three readings</title><desc id="desc">Caption and approved image are extracted separately. The rubric reads the caption, the image and their combined message, then sends traceable evidence to the reviewer. Missing media is not negative evidence; account identity stays with provenance.</desc>
+<defs><marker id="arrow-steel" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#516667"/></marker><marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#136255"/></marker><marker id="arrow-rust" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#8A411E"/></marker><marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#962940"/></marker></defs>
+<rect x="0" y="0" width="1200" height="698" rx="0" fill="#F7F8F3" stroke="none" stroke-width="1.5"/>
+<text x="32" y="34" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">JUNG AI  /  ARCHITECTURE  /  03</text>
+<text x="32" y="77" fill="#182729" font-family="Arial, sans-serif" font-size="37" font-weight="700">Multimodal analysis: one post, three readings</text>
+<text x="32" y="108" fill="#40575A" font-family="Arial, sans-serif" font-size="19" font-weight="400">Keep caption and image evidence separate before interpreting the pair.</text>
+<path d="M32 128 H1168" stroke="#A4B4B1"/>
+<rect x="32" y="162" width="245" height="157" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="191" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">One normalized post</text>
+<text x="46" y="218" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Caption + approved image</text>
+<text x="46" y="240" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Post and asset references</text>
+<text x="46" y="262" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Media availability</text>
+<rect x="316" y="155" width="250" height="102" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="330" y="184" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Caption evidence</text>
+<text x="330" y="211" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Quoted spans + offsets</text>
+<rect x="316" y="274" width="250" height="108" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="330" y="303" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Image evidence</text>
+<text x="330" y="330" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">OCR text and visible cues</text>
+<text x="330" y="352" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">with asset regions</text>
+<path d="M277 209 H312" fill="none" stroke="#516667" stroke-width="2.2" marker-end="url(#arrow-steel)"/>
+<path d="M277 285 H299 V327 H312" fill="none" stroke="#516667" stroke-width="2.2" marker-end="url(#arrow-steel)"/>
+<rect x="600" y="144" width="568" height="252" rx="12" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="614" y="169" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">APPLY THE SAME VERSIONED 12-ARCHETYPE RUBRIC</text>
+<rect x="614" y="184" width="160" height="92" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="628" y="213" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Caption only</text>
+<text x="628" y="240" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Text reading</text>
+<rect x="795" y="184" width="166" height="92" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="809" y="213" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Image only</text>
+<text x="809" y="240" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Visual reading</text>
+<rect x="980" y="184" width="174" height="92" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="994" y="213" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Read the pair</text>
+<text x="994" y="240" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Both inputs,</text>
+<text x="994" y="262" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">not an average</text>
+<path d="M566 213 H610" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M566 303 H878 V280" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M694 184 V178 H1050 V182" fill="none" stroke="#136255" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow-teal)"/>
+<path d="M961 231 H976" fill="none" stroke="#136255" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow-teal)"/>
+<text x="620" y="346" fill="#136255" font-family="Arial, sans-serif" font-size="17" font-weight="700">Compare: reinforces  /  adds context  /  contrasts</text>
+<text x="620" y="374" fill="#40575A" font-family="Arial, sans-serif" font-size="16" font-weight="400">Record evidence IDs, counterevidence and any abstention.</text>
+<path d="M881 396 V433" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<rect x="600" y="437" width="568" height="102" rx="10" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="614" y="466" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Reviewer packet</text>
+<text x="614" y="493" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Modality scores + paired rationale + sample coverage</text>
+<text x="614" y="515" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Compare the intended archetype after evidence scoring.</text>
+<rect x="32" y="438" width="534" height="101" rx="10" fill="#FFF1E1" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="467" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">If the image is missing</text>
+<text x="46" y="494" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Keep the caption-only result.</text>
+<text x="46" y="516" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Mark image and paired readings unassessed.</text>
+<rect x="32" y="578" width="1136" height="74" rx="10" fill="#E7F2EA" stroke="none" stroke-width="1.5"/>
+<text x="48" y="606" fill="#136255" font-family="Arial, sans-serif" font-size="18" font-weight="700">Company identity is provenance, not a shortcut to a score.</text>
+<text x="48" y="631" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">An ironic image may change the paired reading. A weak signal remains insufficient evidence.</text>
+</svg>

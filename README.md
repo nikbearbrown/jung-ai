@@ -80,6 +80,12 @@ flowchart LR
   end
 ```
 
+## Architecture
+
+![Jung AI system map: reported copy prototype and proposed company audit.](docs/architecture/01-system-map.svg)
+
+[See all three architecture diagrams](docs/architecture/), including the agent handoffs and how captions and images are scored together.
+
 ## Agentic workflows
 
 Each workflow has a folder in [agents/](agents/). Start with the [company social archetype audit](agents/company-social-archetype-audit/) for the proposed company-wide text and image analysis, or the [pasted-copy scorer](agents/pasted-copy-scorer/) for the reported v1 prototype.

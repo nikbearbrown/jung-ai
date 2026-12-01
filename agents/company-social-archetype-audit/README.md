@@ -2,6 +2,8 @@
 
 **Status:** workflow specification and fictional review case, not a running scraper or scorer. No accounts or services are enabled. This is an audit of how a brand presents itself in the sampled content, not a personality test, a study of audience perceptions, or a measure of campaign performance.
 
+[Architecture diagrams: system map, handoffs, and multimodal analysis](../../docs/architecture/)
+
 ## Trigger and plan
 
 Start with a human-triggered offline run on a known company and an approved export. The operator chooses the company, relevant brand or sub-brand, a dated window, the official publisher accounts or approved exports, platform/locale, caps for posts and media, and the intended archetype if one is known. Confirm account ownership via the company's official sites or another primary source before collecting. Capture source access method, effective date range and what is excluded in the plan. Keep live account configuration and credentials outside Git; approval to collect is separate from API authentication. Use exact publisher IDs, not a model-generated search URL.

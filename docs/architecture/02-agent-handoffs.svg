@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="title desc">
+<title id="title">Agent handoffs: source to report</title><desc id="desc">A human approves the run plan. Shared collection dispatches named sources and normalizes records. A proposed internal handoff sends eligible records to extraction and scoring. An evidence check and human reviewer control report release.</desc>
+<defs><marker id="arrow-steel" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#516667"/></marker><marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#136255"/></marker><marker id="arrow-rust" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#8A411E"/></marker><marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#962940"/></marker></defs>
+<rect x="0" y="0" width="1200" height="700" rx="0" fill="#F7F8F3" stroke="none" stroke-width="1.5"/>
+<text x="32" y="34" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">JUNG AI  /  ARCHITECTURE  /  02</text>
+<text x="32" y="77" fill="#182729" font-family="Arial, sans-serif" font-size="37" font-weight="700">Agent handoffs: source to report</text>
+<text x="32" y="108" fill="#40575A" font-family="Arial, sans-serif" font-size="19" font-weight="400">Each stage has a named output. One failed source does not become a zero.</text>
+<path d="M32 128 H1168" stroke="#A4B4B1"/>
+<rect x="32" y="155" width="244" height="96" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="184" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">1  Operator</text>
+<text x="46" y="211" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Company, sources, dates,</text>
+<text x="46" y="233" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">caps and approval</text>
+<rect x="302" y="147" width="584" height="140" rx="12" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="316" y="172" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">2  SHARED COLLECTION  /  EXISTING COMPONENTS</text>
+<rect x="317" y="184" width="252" height="87" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="331" y="213" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Collector dispatch</text>
+<text x="331" y="240" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Native items + receipts</text>
+<rect x="603" y="184" width="266" height="87" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="617" y="213" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Normalize + deduplicate</text>
+<text x="617" y="240" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Eligible records + coverage</text>
+<path d="M276 213 H313" fill="none" stroke="#516667" stroke-width="2.2" marker-end="url(#arrow-steel)"/>
+<path d="M569 228 H599" fill="none" stroke="#516667" stroke-width="2.2" marker-end="url(#arrow-steel)"/>
+<rect x="919" y="163" width="249" height="106" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="933" y="192" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Lexicon aggregate</text>
+<text x="933" y="219" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Existing upstream counts;</text>
+<text x="933" y="241" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">not a Jung AI input</text>
+<path d="M869 218 H915" fill="none" stroke="#516667" stroke-width="2.2" marker-end="url(#arrow-steel)"/>
+<rect x="32" y="338" width="1136" height="158" rx="12" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="363" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">3  JUNG AI  /  PROPOSED ANALYSIS COMPONENTS</text>
+<path d="M854 271 V314 H22 V426 H42" fill="none" stroke="#136255" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow-teal)"/>
+<text x="306" y="307" fill="#136255" font-family="Arial, sans-serif" font-size="16" font-weight="700">Proposed internal handoff: validated post records + source receipts</text>
+<rect x="46" y="374" width="260" height="105" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="60" y="403" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Pattern Extractor</text>
+<text x="60" y="430" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Caption spans, image text,</text>
+<text x="60" y="452" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">visible cues + evidence IDs</text>
+<rect x="334" y="374" width="250" height="105" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="348" y="403" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Archetype Scorer</text>
+<text x="348" y="430" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">All 12 scores; reasons,</text>
+<text x="348" y="452" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">counterevidence or abstain</text>
+<rect x="612" y="374" width="250" height="105" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="626" y="403" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Report Builder</text>
+<text x="626" y="430" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Compare like periods;</text>
+<text x="626" y="452" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">check gaps and denominators</text>
+<rect x="891" y="374" width="260" height="105" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="905" y="403" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Human reviewer</text>
+<text x="905" y="430" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Inspect findings; accept,</text>
+<text x="905" y="452" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">revise or withhold</text>
+<path d="M306 423 H330" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M584 423 H608" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M862 423 H887" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<rect x="32" y="522" width="549" height="71" rx="10" fill="#FFF1E1" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="551" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Temporary failure</text>
+<text x="46" y="578" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Retry the affected source only; log attempts.</text>
+<rect x="605" y="522" width="563" height="71" rx="10" fill="#FCECF0" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="619" y="551" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Required source unavailable</text>
+<text x="619" y="578" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Withhold the planned comparison; report what is missing.</text>
+<rect x="32" y="610" width="1136" height="74" rx="10" fill="#E7F2EA" stroke="none" stroke-width="1.5"/>
+<text x="48" y="638" fill="#136255" font-family="Arial, sans-serif" font-size="18" font-weight="700">The model does not collect or release content.</text>
+<text x="48" y="663" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Operational alerts contain status and failure stage, not source content. No automated posting.</text>
+</svg>

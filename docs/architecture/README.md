@@ -1,0 +1,28 @@
+# Jung AI architecture at a glance
+
+These diagrams distinguish the **reported local copy prototype**, the **existing upstream collection components**, and the **proposed Jung AI company audit**. The company audit is a design, not a deployed scraper or scorer.
+
+## 1. System map
+
+![Two tracks: the local pasted-copy prototype; and the proposed company social audit, from approved company posts to shared collection, Jung AI analysis and human review.](01-system-map.svg)
+
+The existing Social Media Agent keeps its lexicon report. Jung AI needs a proposed internal **post-level handoff before aggregation**, rather than a new set of scrapers or access to the public lexicon report.
+
+## 2. Agent handoffs
+
+![The operator approves the plan. Collectors return native items and receipts. Normalization feeds the existing lexicon report and a proposed Jung AI branch: evidence extraction, scoring, report building and human review.](02-agent-handoffs.svg)
+
+The **Pattern Extractor** records evidence. The **Scorer** applies the rubric and can abstain. The **Report Builder** assembles the evidence and coverage. A **human reviewer** decides whether to share. Temporary errors retry only the affected source; a required source that stays unavailable blocks the planned comparison.
+
+## 3. Text and image analysis
+
+![The same rubric is used for caption-only, image-only and paired readings. The packet preserves evidence and coverage; missing images are marked unassessed.](03-multimodal-analysis.svg)
+
+The paired reading looks at what the two media communicate together. For example, a playful image can make a serious caption read as deliberate humor. Preserve the separate readings and use the approved account identity for provenance, not as a substitute for scoring the content.
+
+## Details and diagram sources
+
+- [Company social archetype audit](../../agents/company-social-archetype-audit/)
+- [Pasted-copy scorer](../../agents/pasted-copy-scorer/)
+- [Earlier Madison three-agent design](../agent-architecture.md)
+- [SVG generator](make_diagrams.py). Regenerate from the repository root with `python3 docs/architecture/make_diagrams.py`.

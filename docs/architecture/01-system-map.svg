@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 570" width="1200" height="570" role="img" aria-labelledby="title desc">
+<title id="title">System map: two workflows</title><desc id="desc">The reported path is pasted text to local n8n to a scored response. The proposed path is approved company content to shared intake, Jung AI scoring, and human review. The lexicon reports stay upstream.</desc>
+<defs><marker id="arrow-steel" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#516667"/></marker><marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#136255"/></marker><marker id="arrow-rust" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#8A411E"/></marker><marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#962940"/></marker></defs>
+<rect x="0" y="0" width="1200" height="570" rx="0" fill="#F7F8F3" stroke="none" stroke-width="1.5"/>
+<text x="32" y="34" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">JUNG AI  /  ARCHITECTURE  /  01</text>
+<text x="32" y="77" fill="#182729" font-family="Arial, sans-serif" font-size="37" font-weight="700">System map: two workflows</text>
+<text x="32" y="108" fill="#40575A" font-family="Arial, sans-serif" font-size="19" font-weight="400">Same 12 archetypes. Separate entry points and different implementation states.</text>
+<path d="M32 128 H1168" stroke="#A4B4B1"/>
+<text x="32" y="165" fill="#8A411E" font-family="Arial, sans-serif" font-size="15" font-weight="700">REPORTED LOCAL PROTOTYPE  /  EXPORT NOT IN REPO</text>
+<rect x="32" y="181" width="230" height="95" rx="10" fill="#FFF1E1" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="210" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Pasted copy</text>
+<text x="46" y="237" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">One submitted draft</text>
+<rect x="298" y="181" width="260" height="95" rx="10" fill="#FFF1E1" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="312" y="210" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Local n8n workflow</text>
+<text x="312" y="237" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Text-only model call</text>
+<rect x="595" y="181" width="270" height="95" rx="10" fill="#FFF1E1" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="609" y="210" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Copy score</text>
+<text x="609" y="237" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Results returned; Slack</text>
+<text x="609" y="259" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">reported in local prototype</text>
+<path d="M262 228 H294" fill="none" stroke="#8A411E" stroke-width="2.2" marker-end="url(#arrow-rust)"/>
+<path d="M558 228 H591" fill="none" stroke="#8A411E" stroke-width="2.2" marker-end="url(#arrow-rust)"/>
+<text x="32" y="320" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">PROPOSED COMPANY AUDIT  /  NOT IMPLEMENTED</text>
+<rect x="32" y="336" width="225" height="109" rx="10" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="365" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Approved content</text>
+<text x="46" y="392" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Company posts +</text>
+<text x="46" y="414" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">approved assets</text>
+<rect x="282" y="336" width="245" height="109" rx="10" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="296" y="365" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Shared collection</text>
+<text x="296" y="392" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Social Media Agent adapters</text>
+<text x="296" y="414" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">and source receipts</text>
+<rect x="553" y="336" width="277" height="109" rx="10" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="567" y="365" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Jung AI analysis</text>
+<text x="567" y="392" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Extract evidence and score</text>
+<text x="567" y="414" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">all 12 archetypes</text>
+<rect x="856" y="336" width="312" height="109" rx="10" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="870" y="365" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Human review</text>
+<text x="870" y="392" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Check evidence and coverage;</text>
+<text x="870" y="414" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">decide whether to share</text>
+<path d="M257 390 H278" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M527 390 H549" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M830 390 H852" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<rect x="32" y="468" width="1136" height="74" rx="10" fill="#E7F2EA" stroke="none" stroke-width="1.5"/>
+<text x="48" y="496" fill="#136255" font-family="Arial, sans-serif" font-size="18" font-weight="700">Reuse the collectors, not the lexicon report.</text>
+<text x="48" y="521" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Jung AI needs a new internal handoff for individual posts before upstream aggregation.</text>
+</svg>
