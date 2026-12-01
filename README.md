@@ -129,6 +129,7 @@ build the world that personality lives in.
 | [docs/customer-story.md](docs/customer-story.md) | Maya's story, the illustrative customer journey |
 | [docs/agent-architecture.md](docs/agent-architecture.md) | The three-agent design (Pattern Extractor, Scorer, Voice Coach), the Rebel-first focus, and where it differs from the strategy board |
 | [docs/visualizations.md](docs/visualizations.md) | Suggested ways to show a blend of archetypes |
+| [docs/existing-material.md](docs/existing-material.md) | What the Branding and AI book, Madison and the films already hold: shadows for all 12, the five-input reading, where brand mappings disagree, and what is missing |
 
 The first six files in `docs/` were transcribed on 30 November 2026 from the two Figma files linked at the top.
 The Figma files are the source; if they change, these files need updating.
