@@ -1,0 +1,159 @@
+brand,wheel_sources,wheel_archetypes,wheel_status,wheel_majority,wheel_source_ids,nina_board,book,wheels_vs_nina,wheels_vs_book,nina_vs_book,all_sources
+Dove,9,Innocent 9,unanimous,Innocent,w02 w03 w05 w06 w08 w09 w11 w12 w13,Innocent,Innocent,agree,agree,agree,11
+Nike,8,Hero 8,unanimous,Hero,w02 w03 w05 w06 w07 w08 w11 w13,Hero,Hero,agree,agree,agree,10
+Rolex,8,Ruler 8,unanimous,Ruler,w02 w03 w04 w05 w06 w08 w09 w12,Ruler,Ruler,agree,agree,agree,10
+Apple,7,Creator 7,unanimous,Creator,w02 w03 w05 w06 w08 w11 w13,Magician,Rebel (early) / Magician (mature) / Ruler (arguably now),disagree,disagree,partly,9
+Disney,7,Magician 7,unanimous,Magician,w02 w03 w05 w07 w08 w11 w13,Magician,Magician,agree,agree,agree,9
+Harley-Davidson,5,Rebel 5,unanimous,Rebel,w05 w08 w09 w12 w13,Rebel,Rebel,agree,agree,agree,7
+IKEA,5,Everyman 5,unanimous,Everyman,w04 w05 w06 w12 w13,Everyman,Everyman,agree,agree,agree,7
+Chanel,4,Lover 3; Ruler 1,split,Lover,w03 w05 w10 w12,Lover,Lover,partly,partly,agree,6
+TED,4,Sage 4,unanimous,Sage,w04 w06 w07 w12,Sage,Sage,agree,agree,agree,6
+M&M's,4,Jester 4,unanimous,Jester,w05 w06 w09 w12,Jester,,agree,,,5
+The North Face,4,Explorer 4,unanimous,Explorer,w05 w07 w11 w13,Explorer,,agree,,,5
+Dior,3,Lover 2; Hero 1,split,Lover,w06 w09 w10,Lover,,partly,,,4
+Godiva,3,Lover 3,unanimous,Lover,w02 w08 w13,Lover,,agree,,,4
+Google,2,Sage 2,unanimous,Sage,w05 w09,Sage,Sage (early),agree,agree,agree,4
+LEGO,2,Creator 2,unanimous,Creator,w04 w12,Creator,Creator,agree,agree,agree,4
+Old Spice,2,Jester 2,unanimous,Jester,w07 w13,Jester,Jester,agree,agree,agree,4
+REI,2,Explorer 2,unanimous,Explorer,w02 w08,Explorer,Explorer,agree,agree,agree,4
+UNICEF,2,Caregiver 2,unanimous,Caregiver,w12 w13,Caregiver,Caregiver,agree,agree,agree,4
+BBC,2,Sage 2,unanimous,Sage,w02 w13,Sage,,agree,,,3
+Liquid Death,2,Rebel 2,unanimous,Rebel,w04 w07,Rebel,,agree,,,3
+National Geographic,2,Explorer 1; Sage 1,split,no majority,w03 w09,Explorer,,partly,,,3
+Pampers,2,Caregiver 2,unanimous,Caregiver,w03 w09,Caregiver,,agree,,,3
+The Home Depot,2,Everyman 2,unanimous,Everyman,w02 w08,Everyman,,agree,,,3
+TOMS,2,Caregiver 2,unanimous,Caregiver,w04 w06,Caregiver,,agree,,,3
+Virgin,2,Rebel 2,unanimous,Rebel,w02 w03,Rebel,,agree,,,3
+Compare the Market,2,Jester 2,unanimous,Jester,w04 w11,,,,,,2
+GEICO,2,Jester 2,unanimous,Jester,w02 w08,,,,,,2
+Adobe,1,Creator 1,one wheel only,Creator,w07,Creator,Creator,agree,agree,agree,3
+Jeep,1,Explorer 1,one wheel only,Explorer,w06,Explorer,Explorer,agree,agree,agree,3
+Johnson & Johnson,1,Caregiver 1,one wheel only,Caregiver,w07,Caregiver,Caregiver,agree,agree,agree,3
+Patagonia,1,Explorer 1,one wheel only,Explorer,w12,Explorer,Explorer,agree,agree,agree,3
+Target,1,Everyman 1,one wheel only,Everyman,w07,Everyman,Everyman,agree,agree,agree,3
+Tesla,1,Magician 1,one wheel only,Magician,w06,Magician,Magician,agree,agree,agree,3
+Victoria's Secret,1,Lover 1,one wheel only,Lover,w07,Lover,Lover,agree,agree,agree,3
+Adidas,1,Hero 1,one wheel only,Hero,w04,Hero,,agree,,,2
+Duracell,1,Hero 1,one wheel only,Hero,w09,Hero,,agree,,,2
+Dyson,1,Magician 1,one wheel only,Magician,w04,Magician,,agree,,,2
+Gatorade,1,Hero 1,one wheel only,Hero,w12,Hero,,agree,,,2
+Harvard,1,Sage 1,one wheel only,Sage,w08,Sage,,agree,,,2
+IBM,1,Ruler 1,one wheel only,Ruler,w11,Ruler,,agree,,,2
+innocent drinks,1,Innocent 1,one wheel only,Innocent,w04,Innocent,,agree,,,2
+Lindt,1,Lover 1,one wheel only,Lover,w04,Lover,,agree,,,2
+Louis Vuitton,1,Everyman 1,one wheel only,Everyman,w10,Ruler,,disagree,,,2
+Microsoft,1,Ruler 1,one wheel only,Ruler,w07,Ruler,,agree,,,2
+MTV,1,Rebel 1,one wheel only,Rebel,w06,Rebel,,agree,,,2
+Polaroid,1,Magician 1,one wheel only,Magician,w09,Magician,,agree,,,2
+Tiffany & Co.,1,Lover 1,one wheel only,Lover,w10,Lover,,agree,,,2
+Acne Studios,1,Innocent 1,one wheel only,Innocent,w10,,,,,,1
+Alexander McQueen,1,Rebel 1,one wheel only,Rebel,w10,,,,,,1
+Audi,1,Sage 1,one wheel only,Sage,w11,,,,,,1
+Balenciaga,1,Rebel 1,one wheel only,Rebel,w10,,,,,,1
+Brunello Cucinelli,1,Sage 1,one wheel only,Sage,w10,,,,,,1
+Cadbury,1,Lover 1,one wheel only,Lover,w11,,,,,,1
+Cartier,1,Lover 1,one wheel only,Lover,w10,,,,,,1
+Casa Cipriani,1,Caregiver 1,one wheel only,Caregiver,w10,,,,,,1
+Casablanca,1,Jester 1,one wheel only,Jester,w10,,,,,,1
+Cirque du Soleil,1,Magician 1,one wheel only,Magician,w12,,,,,,1
+Comme des Garcons,1,Rebel 1,one wheel only,Rebel,w10,,,,,,1
+CVS,1,Caregiver 1,one wheel only,Caregiver,w08,,,,,,1
+Dignity Health,1,Caregiver 1,one wheel only,Caregiver,w02,,,,,,1
+Dolce & Gabbana,1,Lover 1,one wheel only,Lover,w10,,,,,,1
+Dries Van Noten,1,Creator 1,one wheel only,Creator,w10,,,,,,1
+Fairy,1,Caregiver 1,one wheel only,Caregiver,w11,,,,,,1
+Ganni,1,Innocent 1,one wheel only,Innocent,w10,,,,,,1
+Giorgio Armani,1,Hero 1,one wheel only,Hero,w10,,,,,,1
+Gucci,1,Creator 1,one wheel only,Creator,w10,,,,,,1
+Haribo,1,Jester 1,one wheel only,Jester,w03,,,,,,1
+Hauser & Wirth,1,Explorer 1,one wheel only,Explorer,w10,,,,,,1
+Heinz,1,Everyman 1,one wheel only,Everyman,w03,,,,,,1
+Helmut Lang,1,Explorer 1,one wheel only,Explorer,w10,,,,,,1
+Hermes,1,Magician 1,one wheel only,Magician,w10,,,,,,1
+Hugo Boss,1,Ruler 1,one wheel only,Ruler,w13,,,,,,1
+Jacquemus,1,Creator 1,one wheel only,Creator,w10,,,,,,1
+Jean Paul Gaultier,1,Rebel 1,one wheel only,Rebel,w10,,,,,,1
+JW Anderson,1,Jester 1,one wheel only,Jester,w10,,,,,,1
+Kenzo,1,Innocent 1,one wheel only,Innocent,w10,,,,,,1
+Khaite,1,Sage 1,one wheel only,Sage,w10,,,,,,1
+La Mer,1,Innocent 1,one wheel only,Innocent,w10,,,,,,1
+Lanserhof,1,Caregiver 1,one wheel only,Caregiver,w10,,,,,,1
+Levi's,1,Everyman 1,one wheel only,Everyman,w09,,,,,,1
+Loewe,1,Jester 1,one wheel only,Jester,w10,,,,,,1
+Maison Margiela,1,Creator 1,one wheel only,Creator,w10,,,,,,1
+Marc Jacobs,1,Explorer 1,one wheel only,Explorer,w10,,,,,,1
+Marni,1,Jester 1,one wheel only,Jester,w10,,,,,,1
+Moncler,1,Explorer 1,one wheel only,Explorer,w10,,,,,,1
+MSCHF,1,Jester 1,one wheel only,Jester,w10,,,,,,1
+NASA,1,Explorer 1,one wheel only,Explorer,w03,,,,,,1
+Nintendo,1,Innocent 1,one wheel only,Innocent,w07,,,,,,1
+PG Tips,1,Everyman 1,one wheel only,Everyman,w11,,,,,,1
+Phoebe Philo,1,Sage 1,one wheel only,Sage,w10,,,,,,1
+Prada,1,Hero 1,one wheel only,Hero,w10,,,,,,1
+Ralph Lauren,1,Creator 1,one wheel only,Creator,w10,,,,,,1
+Rebel (brand),1,Rebel 1,one wheel only,Rebel,w11,,,,,,1
+Red Bull,1,Explorer 1,one wheel only,Explorer,w04,,,,,,1
+Rick Owens,1,Explorer 1,one wheel only,Explorer,w10,,,,,,1
+Skims,1,Everyman 1,one wheel only,Everyman,w10,,,,,,1
+Swarovski,1,Everyman 1,one wheel only,Everyman,w10,,,,,,1
+The Row,1,Sage 1,one wheel only,Sage,w10,,,,,,1
+Tom Ford,1,Lover 1,one wheel only,Lover,w10,,,,,,1
+UGG,1,Everyman 1,one wheel only,Everyman,w10,,,,,,1
+Valentino,1,Hero 1,one wheel only,Hero,w10,,,,,,1
+Vivienne Westwood,1,Rebel 1,one wheel only,Rebel,w10,,,,,,1
+WWF,1,Caregiver 1,one wheel only,Caregiver,w05,,,,,,1
+YouTube,1,Creator 1,one wheel only,Creator,w09,,,,,,1
+Zara,1,Everyman 1,one wheel only,Everyman,w10,,,,,,1
+American Express,0,,,,,Ruler,Ruler,,,agree,2
+Coca-Cola,0,,,,,Innocent,Innocent (early),,,agree,2
+FedEx,0,,,,,Hero,Hero,,,agree,2
+Mercedes-Benz,0,,,,,Ruler,Ruler,,,agree,2
+Pixar,0,,,,,Magician,Creator,,,disagree,2
+Skittles,0,,,,,Jester,Jester,,,agree,2
+The Economist,0,,,,,Sage,Sage,,,agree,2
+U.S. Army,0,,,,,Hero,Hero,,,agree,2
+Airbnb,0,,,,,Explorer,,,,,1
+Alfa Romeo,0,,,,,Lover,,,,,1
+Aveeno,0,,,,,Innocent,,,,,1
+Ben & Jerry's,0,,,,,Jester,,,,,1
+BMW,0,,,,,Hero,,,,,1
+BrewDog,0,,,,,Rebel,,,,,1
+Budweiser,0,,,,,Everyman,,,,,1
+Canva,0,,,,,Creator,,,,,1
+Cards Against Humanity,0,,,,,Jester,,,,,1
+Converse,0,,,,,Rebel,,,,,1
+Crayola,0,,,,,Creator,,,,,1
+Diesel,0,,,,,Rebel,,,,,1
+Dr. Martens,0,,,,,Rebel,,,,,1
+Duolingo,0,,,,,Jester,,,,,1
+eBay,0,,,,,Everyman,,,,,1
+Etsy,0,,,,,Creator,,,,,1
+Figma,0,,,,,Creator,,,,,1
+Four Seasons,0,,,,,Ruler,,,,,1
+GitHub,0,,,,,Creator,,,,,1
+GoFundMe,0,,,,,Caregiver,,,,,1
+Hallmark,0,,,,,Caregiver,,,,,1
+Häagen-Dazs,0,,,,,Lover,,,,,1
+Ivory,0,,,,,Innocent,,,,,1
+Khan Academy,0,,,,,Sage,,,,,1
+Land Rover,0,,,,,Explorer,,,,,1
+Lonely Planet,0,,,,,Explorer,,,,,1
+Mailchimp,0,,,,,Jester,,,,,1
+Mastercard,0,,,,,Magician,,,,,1
+Mayo Clinic,0,,,,,Sage,,,,,1
+Method,0,,,,,Innocent,,,,,1
+MIT,0,,,,,Sage,,,,,1
+Oatly,0,,,,,Jester,,,,,1
+Old Navy,0,,,,,Everyman,,,,,1
+OpenAI,0,,,,,Magician,,,,,1
+Pinterest,0,,,,,Creator,,,,,1
+Rolls-Royce,0,,,,,Ruler,,,,,1
+Salvation Army,0,,,,,Caregiver,,,,,1
+Seventh Generation,0,,,,,Innocent,,,,,1
+The Honest Company,0,,,,,Innocent,,,,,1
+Tropicana,0,,,,,,Innocent,,,,1
+Twitter,0,,,,,,Everyman (original),,,,1
+Under Armour,0,,,,,Hero,,,,,1
+Volvo,0,,,,,Caregiver,,,,,1
+Walmart,0,,,,,Everyman,,,,,1
+WhatsApp,0,,,,,Everyman,,,,,1

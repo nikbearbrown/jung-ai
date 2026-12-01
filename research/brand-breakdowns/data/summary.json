@@ -1,0 +1,1592 @@
+{
+ "texts_scored": 36,
+ "rows_in_readings_jsonl": 39,
+ "rows_copied_as_2026_time_points": 3,
+ "model_calls": {
+  "real_calls": 216,
+  "ok": 216,
+  "not_ok": 0,
+  "second_attempts": 0,
+  "notes": 1,
+  "budget": 240,
+  "models_reported": [
+   "claude-haiku-5-5"
+  ]
+ },
+ "texts_with_fewer_than_3_readings": [],
+ "texts_failed": [],
+ "three_reading_stability": {
+  "texts": 36,
+  "same_top_all_3": 25,
+  "same_label_all_3": 17,
+  "median_largest_swing": 19.0,
+  "max_largest_swing": 42,
+  "min_largest_swing": 10,
+  "assignment_4_median_largest_swing_for_comparison": 22.5
+ },
+ "three_reading_stability_by_brand": {
+  "Nike": {
+   "texts": 11,
+   "same_top_all_3": 7,
+   "same_label_all_3": 4,
+   "median_largest_swing": 19
+  },
+  "NASA": {
+   "texts": 13,
+   "same_top_all_3": 11,
+   "same_label_all_3": 8,
+   "median_largest_swing": 18
+  },
+  "Apple": {
+   "texts": 9,
+   "same_top_all_3": 4,
+   "same_label_all_3": 4,
+   "median_largest_swing": 27
+  },
+  "Dove": {
+   "texts": 3,
+   "same_top_all_3": 3,
+   "same_label_all_3": 1,
+   "median_largest_swing": 14
+  }
+ },
+ "texts_where_brand_name_did_not_occur": [
+  "nike-genre-careers-page-2026-11-30",
+  "apple-genre-careers-page-2026-11-30",
+  "apple-genre-product-page-2026-11-30",
+  "nike-genre-podcast-description-2026-11-30"
+ ],
+ "cost_usd_reported_by_cli_sum": 0.1453,
+ "top_archetype_counts_middle_scores": {
+  "Explorer": 10,
+  "Hero": 7,
+  "Creator": 7,
+  "Caregiver": 4,
+  "Everyman": 2,
+  "Sage": 2,
+  "Magician": 2,
+  "Rebel": 1,
+  "Ruler": 1
+ },
+ "top_archetype_counts_single_readings": {
+  "Explorer": 30,
+  "Creator": 23,
+  "Hero": 20,
+  "Caregiver": 10,
+  "Everyman": 6,
+  "Sage": 6,
+  "Rebel": 5,
+  "Magician": 5,
+  "Ruler": 3
+ },
+ "label_counts": {
+  "Mixed": 4,
+  "Single": 19,
+  "Confused": 13
+ },
+ "mean_middle_score_by_archetype_all_texts": {
+  "Innocent": 6.8,
+  "Everyman": 27.9,
+  "Hero": 36.7,
+  "Rebel": 13.9,
+  "Explorer": 36.2,
+  "Sage": 30.8,
+  "Magician": 25.3,
+  "Lover": 8.4,
+  "Jester": 6.1,
+  "Caregiver": 30.8,
+  "Creator": 35.9,
+  "Ruler": 25.5
+ },
+ "brands": {
+  "Nike": {
+   "published_archetype": "Hero",
+   "genre_texts": 5,
+   "average_profile": {
+    "Innocent": {
+     "mean_middle": 8.2,
+     "genre_low": 5,
+     "genre_high": 12,
+     "reading_low": 4,
+     "reading_high": 18,
+     "mean_share": 3.2
+    },
+    "Everyman": {
+     "mean_middle": 30.8,
+     "genre_low": 10,
+     "genre_high": 58,
+     "reading_low": 10,
+     "reading_high": 62,
+     "mean_share": 10.9
+    },
+    "Hero": {
+     "mean_middle": 44,
+     "genre_low": 20,
+     "genre_high": 75,
+     "reading_low": 18,
+     "reading_high": 78,
+     "mean_share": 16.1
+    },
+    "Rebel": {
+     "mean_middle": 7.4,
+     "genre_low": 4,
+     "genre_high": 14,
+     "reading_low": 3,
+     "reading_high": 14,
+     "mean_share": 2.6
+    },
+    "Explorer": {
+     "mean_middle": 19.2,
+     "genre_low": 8,
+     "genre_high": 42,
+     "reading_low": 8,
+     "reading_high": 42,
+     "mean_share": 7.7
+    },
+    "Sage": {
+     "mean_middle": 28.4,
+     "genre_low": 8,
+     "genre_high": 72,
+     "reading_low": 6,
+     "reading_high": 78,
+     "mean_share": 11.5
+    },
+    "Magician": {
+     "mean_middle": 15.2,
+     "genre_low": 10,
+     "genre_high": 22,
+     "reading_low": 8,
+     "reading_high": 22,
+     "mean_share": 5.7
+    },
+    "Lover": {
+     "mean_middle": 10.6,
+     "genre_low": 4,
+     "genre_high": 35,
+     "reading_low": 2,
+     "reading_high": 36,
+     "mean_share": 4.6
+    },
+    "Jester": {
+     "mean_middle": 12.2,
+     "genre_low": 4,
+     "genre_high": 26,
+     "reading_low": 3,
+     "reading_high": 30,
+     "mean_share": 4.8
+    },
+    "Caregiver": {
+     "mean_middle": 30.8,
+     "genre_low": 8,
+     "genre_high": 46,
+     "reading_low": 4,
+     "reading_high": 56,
+     "mean_share": 10.9
+    },
+    "Creator": {
+     "mean_middle": 29.4,
+     "genre_low": 10,
+     "genre_high": 72,
+     "reading_low": 6,
+     "reading_high": 72,
+     "mean_share": 10.4
+    },
+    "Ruler": {
+     "mean_middle": 29.6,
+     "genre_low": 8,
+     "genre_high": 62,
+     "reading_low": 6,
+     "reading_high": 66,
+     "mean_share": 11.6
+    }
+   },
+   "top_three_by_mean_middle": [
+    {
+     "archetype": "Hero",
+     "mean_middle": 44,
+     "genre_low": 20,
+     "genre_high": 75,
+     "reading_low": 18,
+     "reading_high": 78,
+     "mean_share": 16.1
+    },
+    {
+     "archetype": "Everyman",
+     "mean_middle": 30.8,
+     "genre_low": 10,
+     "genre_high": 58,
+     "reading_low": 10,
+     "reading_high": 62,
+     "mean_share": 10.9
+    },
+    {
+     "archetype": "Caregiver",
+     "mean_middle": 30.8,
+     "genre_low": 8,
+     "genre_high": 46,
+     "reading_low": 4,
+     "reading_high": 56,
+     "mean_share": 10.9
+    }
+   ],
+   "published_rank_in_average_profile": 1,
+   "published_mean_middle": 44,
+   "by_genre": [
+    {
+     "genre": "mission page",
+     "label": "Confused",
+     "top_two": [
+      "Creator",
+      "Everyman"
+     ],
+     "top_scores": [
+      72,
+      58
+     ],
+     "published_score": 42,
+     "published_range": [
+      30,
+      42
+     ],
+     "published_rank": 4,
+     "published_place": "neither"
+    },
+    {
+     "genre": "careers page",
+     "label": "Mixed",
+     "top_two": [
+      "Hero",
+      "Ruler"
+     ],
+     "top_scores": [
+      75,
+      62
+     ],
+     "published_score": 75,
+     "published_range": [
+      64,
+      78
+     ],
+     "published_rank": 1,
+     "published_place": "first"
+    },
+    {
+     "genre": "home page",
+     "label": "Confused",
+     "top_two": [
+      "Explorer",
+      "Hero"
+     ],
+     "top_scores": [
+      42,
+      35
+     ],
+     "published_score": 35,
+     "published_range": [
+      30,
+      42
+     ],
+     "published_rank": 2,
+     "published_place": "top two"
+    },
+    {
+     "genre": "app store listing",
+     "label": "Confused",
+     "top_two": [
+      "Ruler",
+      "Sage"
+     ],
+     "top_scores": [
+      40,
+      26
+     ],
+     "published_score": 20,
+     "published_range": [
+      18,
+      24
+     ],
+     "published_rank": 4,
+     "published_place": "neither"
+    },
+    {
+     "genre": "podcast description",
+     "label": "Single",
+     "top_two": [
+      "Sage",
+      "Hero"
+     ],
+     "top_scores": [
+      72,
+      48
+     ],
+     "published_score": 48,
+     "published_range": [
+      45,
+      55
+     ],
+     "published_rank": 2,
+     "published_place": "top two"
+    }
+   ],
+   "published_place_counts_by_genre": {
+    "neither": 2,
+    "first": 1,
+    "top two": 2
+   },
+   "distinct_top_archetypes_across_genres": [
+    "Creator",
+    "Explorer",
+    "Hero",
+    "Ruler",
+    "Sage"
+   ],
+   "largest_change_across_genres": {
+    "archetype": "Sage",
+    "low": 8,
+    "high": 72,
+    "points": 64
+   },
+   "median_change_across_genres_over_12": 36.0,
+   "time": {
+    "points": 7,
+    "first": "2002-08-09",
+    "last": "2026-11-30",
+    "published_place_counts": {
+     "first": 3,
+     "neither": 4
+    },
+    "series": [
+     {
+      "date": "2002-08-09",
+      "genre": "about page",
+      "label": "Single",
+      "top_two": [
+       "Hero",
+       "Caregiver"
+      ],
+      "top_scores": [
+       78,
+       52
+      ],
+      "published_score": 78,
+      "published_range": [
+       72,
+       78
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2006-01-10",
+      "genre": "about page",
+      "label": "Single",
+      "top_two": [
+       "Hero",
+       "Caregiver"
+      ],
+      "top_scores": [
+       78,
+       52
+      ],
+      "published_score": 78,
+      "published_range": [
+       72,
+       80
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2010-01-03",
+      "genre": "about page",
+      "label": "Confused",
+      "top_two": [
+       "Creator",
+       "Ruler"
+      ],
+      "top_scores": [
+       66,
+       58
+      ],
+      "published_score": 48,
+      "published_range": [
+       45,
+       52
+      ],
+      "published_rank": 3,
+      "published_place": "neither",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2013-01-01",
+      "genre": "about page",
+      "label": "Single",
+      "top_two": [
+       "Caregiver",
+       "Creator"
+      ],
+      "top_scores": [
+       62,
+       46
+      ],
+      "published_score": 14,
+      "published_range": [
+       12,
+       18
+      ],
+      "published_rank": 5,
+      "published_place": "neither",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2017-01-15",
+      "genre": "about page",
+      "label": "Single",
+      "top_two": [
+       "Creator",
+       "Caregiver"
+      ],
+      "top_scores": [
+       68,
+       50
+      ],
+      "published_score": 22,
+      "published_range": [
+       18,
+       25
+      ],
+      "published_rank": 6,
+      "published_place": "neither",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2021-01-01",
+      "genre": "about page",
+      "label": "Mixed",
+      "top_two": [
+       "Hero",
+       "Everyman"
+      ],
+      "top_scores": [
+       72,
+       66
+      ],
+      "published_score": 72,
+      "published_range": [
+       66,
+       72
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2026-11-30",
+      "genre": "about page",
+      "label": "Confused",
+      "top_two": [
+       "Creator",
+       "Everyman"
+      ],
+      "top_scores": [
+       72,
+       58
+      ],
+      "published_score": 42,
+      "published_range": [
+       30,
+       42
+      ],
+      "published_rank": 4,
+      "published_place": "neither",
+      "copied_from_genre_row": true
+     }
+    ]
+   }
+  },
+  "NASA": {
+   "published_archetype": "Explorer",
+   "genre_texts": 6,
+   "average_profile": {
+    "Innocent": {
+     "mean_middle": 5.3,
+     "genre_low": 4,
+     "genre_high": 8,
+     "reading_low": 3,
+     "reading_high": 12,
+     "mean_share": 1.7
+    },
+    "Everyman": {
+     "mean_middle": 23.5,
+     "genre_low": 12,
+     "genre_high": 45,
+     "reading_low": 8,
+     "reading_high": 55,
+     "mean_share": 7.1
+    },
+    "Hero": {
+     "mean_middle": 45.3,
+     "genre_low": 20,
+     "genre_high": 68,
+     "reading_low": 8,
+     "reading_high": 72,
+     "mean_share": 13.8
+    },
+    "Rebel": {
+     "mean_middle": 5.2,
+     "genre_low": 3,
+     "genre_high": 8,
+     "reading_low": 3,
+     "reading_high": 25,
+     "mean_share": 1.6
+    },
+    "Explorer": {
+     "mean_middle": 73.7,
+     "genre_low": 55,
+     "genre_high": 85,
+     "reading_low": 48,
+     "reading_high": 88,
+     "mean_share": 22.6
+    },
+    "Sage": {
+     "mean_middle": 45.3,
+     "genre_low": 30,
+     "genre_high": 55,
+     "reading_low": 22,
+     "reading_high": 62,
+     "mean_share": 14.1
+    },
+    "Magician": {
+     "mean_middle": 42.8,
+     "genre_low": 22,
+     "genre_high": 74,
+     "reading_low": 22,
+     "reading_high": 75,
+     "mean_share": 13.6
+    },
+    "Lover": {
+     "mean_middle": 5.7,
+     "genre_low": 2,
+     "genre_high": 18,
+     "reading_low": 2,
+     "reading_high": 20,
+     "mean_share": 1.7
+    },
+    "Jester": {
+     "mean_middle": 4.7,
+     "genre_low": 3,
+     "genre_high": 8,
+     "reading_low": 2,
+     "reading_high": 10,
+     "mean_share": 1.5
+    },
+    "Caregiver": {
+     "mean_middle": 17.2,
+     "genre_low": 4,
+     "genre_high": 25,
+     "reading_low": 3,
+     "reading_high": 33,
+     "mean_share": 5.1
+    },
+    "Creator": {
+     "mean_middle": 34.7,
+     "genre_low": 12,
+     "genre_high": 58,
+     "reading_low": 12,
+     "reading_high": 62,
+     "mean_share": 10.4
+    },
+    "Ruler": {
+     "mean_middle": 23.2,
+     "genre_low": 6,
+     "genre_high": 42,
+     "reading_low": 5,
+     "reading_high": 58,
+     "mean_share": 6.8
+    }
+   },
+   "top_three_by_mean_middle": [
+    {
+     "archetype": "Explorer",
+     "mean_middle": 73.7,
+     "genre_low": 55,
+     "genre_high": 85,
+     "reading_low": 48,
+     "reading_high": 88,
+     "mean_share": 22.6
+    },
+    {
+     "archetype": "Hero",
+     "mean_middle": 45.3,
+     "genre_low": 20,
+     "genre_high": 68,
+     "reading_low": 8,
+     "reading_high": 72,
+     "mean_share": 13.8
+    },
+    {
+     "archetype": "Sage",
+     "mean_middle": 45.3,
+     "genre_low": 30,
+     "genre_high": 55,
+     "reading_low": 22,
+     "reading_high": 62,
+     "mean_share": 14.1
+    }
+   ],
+   "published_rank_in_average_profile": 1,
+   "published_mean_middle": 73.7,
+   "by_genre": [
+    {
+     "genre": "about page",
+     "label": "Mixed",
+     "top_two": [
+      "Explorer",
+      "Magician"
+     ],
+     "top_scores": [
+      78,
+      70
+     ],
+     "published_score": 78,
+     "published_range": [
+      72,
+      78
+     ],
+     "published_rank": 1,
+     "published_place": "first"
+    },
+    {
+     "genre": "home page",
+     "label": "Single",
+     "top_two": [
+      "Explorer",
+      "Sage"
+     ],
+     "top_scores": [
+      84,
+      50
+     ],
+     "published_score": 84,
+     "published_range": [
+      84,
+      88
+     ],
+     "published_rank": 1,
+     "published_place": "first"
+    },
+    {
+     "genre": "careers page",
+     "label": "Single",
+     "top_two": [
+      "Explorer",
+      "Sage"
+     ],
+     "top_scores": [
+      85,
+      50
+     ],
+     "published_score": 85,
+     "published_range": [
+      85,
+      88
+     ],
+     "published_rank": 1,
+     "published_place": "first"
+    },
+    {
+     "genre": "program page",
+     "label": "Single",
+     "top_two": [
+      "Explorer",
+      "Hero"
+     ],
+     "top_scores": [
+      82,
+      62
+     ],
+     "published_score": 82,
+     "published_range": [
+      78,
+      85
+     ],
+     "published_rank": 1,
+     "published_place": "first"
+    },
+    {
+     "genre": "news release",
+     "label": "Confused",
+     "top_two": [
+      "Hero",
+      "Explorer"
+     ],
+     "top_scores": [
+      68,
+      58
+     ],
+     "published_score": 58,
+     "published_range": [
+      55,
+      62
+     ],
+     "published_rank": 2,
+     "published_place": "top two"
+    },
+    {
+     "genre": "app store listing",
+     "label": "Single",
+     "top_two": [
+      "Magician",
+      "Explorer"
+     ],
+     "top_scores": [
+      74,
+      55
+     ],
+     "published_score": 55,
+     "published_range": [
+      48,
+      62
+     ],
+     "published_rank": 2,
+     "published_place": "top two"
+    }
+   ],
+   "published_place_counts_by_genre": {
+    "first": 4,
+    "top two": 2
+   },
+   "distinct_top_archetypes_across_genres": [
+    "Explorer",
+    "Hero",
+    "Magician"
+   ],
+   "largest_change_across_genres": {
+    "archetype": "Magician",
+    "low": 22,
+    "high": 74,
+    "points": 52
+   },
+   "median_change_across_genres_over_12": 27.5,
+   "time": {
+    "points": 8,
+    "first": "1997-06-05",
+    "last": "2026-11-30",
+    "published_place_counts": {
+     "top two": 1,
+     "neither": 1,
+     "first": 6
+    },
+    "series": [
+     {
+      "date": "1997-06-05",
+      "genre": "home page",
+      "label": "Single",
+      "top_two": [
+       "Sage",
+       "Explorer"
+      ],
+      "top_scores": [
+       72,
+       32
+      ],
+      "published_score": 32,
+      "published_range": [
+       30,
+       56
+      ],
+      "published_rank": 2,
+      "published_place": "top two",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2001-01-07",
+      "genre": "home page",
+      "label": "Confused",
+      "top_two": [
+       "Creator",
+       "Hero"
+      ],
+      "top_scores": [
+       58,
+       48
+      ],
+      "published_score": 40,
+      "published_range": [
+       30,
+       42
+      ],
+      "published_rank": 3,
+      "published_place": "neither",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2003-06-17",
+      "genre": "about page",
+      "label": "Single",
+      "top_two": [
+       "Explorer",
+       "Hero"
+      ],
+      "top_scores": [
+       72,
+       45
+      ],
+      "published_score": 72,
+      "published_range": [
+       72,
+       76
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2006-01-01",
+      "genre": "about page",
+      "label": "Single",
+      "top_two": [
+       "Explorer",
+       "Sage"
+      ],
+      "top_scores": [
+       82,
+       66
+      ],
+      "published_score": 82,
+      "published_range": [
+       78,
+       88
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2010-01-06",
+      "genre": "about page",
+      "label": "Single",
+      "top_two": [
+       "Explorer",
+       "Sage"
+      ],
+      "top_scores": [
+       78,
+       62
+      ],
+      "published_score": 78,
+      "published_range": [
+       78,
+       82
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2015-01-03",
+      "genre": "about page",
+      "label": "Single",
+      "top_two": [
+       "Explorer",
+       "Sage"
+      ],
+      "top_scores": [
+       84,
+       56
+      ],
+      "published_score": 84,
+      "published_range": [
+       82,
+       85
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2024-01-01",
+      "genre": "about page",
+      "label": "Single",
+      "top_two": [
+       "Explorer",
+       "Hero"
+      ],
+      "top_scores": [
+       80,
+       62
+      ],
+      "published_score": 80,
+      "published_range": [
+       72,
+       82
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2026-11-30",
+      "genre": "about page",
+      "label": "Mixed",
+      "top_two": [
+       "Explorer",
+       "Magician"
+      ],
+      "top_scores": [
+       78,
+       70
+      ],
+      "published_score": 78,
+      "published_range": [
+       72,
+       78
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": true
+     }
+    ]
+   }
+  },
+  "Apple": {
+   "published_archetype": "Creator",
+   "genre_texts": 5,
+   "average_profile": {
+    "Innocent": {
+     "mean_middle": 5,
+     "genre_low": 5,
+     "genre_high": 5,
+     "reading_low": 4,
+     "reading_high": 6,
+     "mean_share": 2.5
+    },
+    "Everyman": {
+     "mean_middle": 26.6,
+     "genre_low": 8,
+     "genre_high": 45,
+     "reading_low": 5,
+     "reading_high": 48,
+     "mean_share": 12.4
+    },
+    "Hero": {
+     "mean_middle": 22.4,
+     "genre_low": 4,
+     "genre_high": 46,
+     "reading_low": 3,
+     "reading_high": 65,
+     "mean_share": 10.4
+    },
+    "Rebel": {
+     "mean_middle": 3.6,
+     "genre_low": 2,
+     "genre_high": 5,
+     "reading_low": 0,
+     "reading_high": 6,
+     "mean_share": 1.7
+    },
+    "Explorer": {
+     "mean_middle": 18,
+     "genre_low": 8,
+     "genre_high": 30,
+     "reading_low": 5,
+     "reading_high": 40,
+     "mean_share": 8.6
+    },
+    "Sage": {
+     "mean_middle": 12,
+     "genre_low": 10,
+     "genre_high": 18,
+     "reading_low": 8,
+     "reading_high": 18,
+     "mean_share": 5.8
+    },
+    "Magician": {
+     "mean_middle": 20,
+     "genre_low": 12,
+     "genre_high": 42,
+     "reading_low": 10,
+     "reading_high": 50,
+     "mean_share": 9.0
+    },
+    "Lover": {
+     "mean_middle": 7.8,
+     "genre_low": 4,
+     "genre_high": 20,
+     "reading_low": 2,
+     "reading_high": 25,
+     "mean_share": 3.9
+    },
+    "Jester": {
+     "mean_middle": 5.4,
+     "genre_low": 3,
+     "genre_high": 12,
+     "reading_low": 2,
+     "reading_high": 15,
+     "mean_share": 2.6
+    },
+    "Caregiver": {
+     "mean_middle": 34.2,
+     "genre_low": 22,
+     "genre_high": 60,
+     "reading_low": 15,
+     "reading_high": 62,
+     "mean_share": 16.3
+    },
+    "Creator": {
+     "mean_middle": 35.6,
+     "genre_low": 10,
+     "genre_high": 70,
+     "reading_low": 7,
+     "reading_high": 72,
+     "mean_share": 15.8
+    },
+    "Ruler": {
+     "mean_middle": 21,
+     "genre_low": 10,
+     "genre_high": 36,
+     "reading_low": 8,
+     "reading_high": 42,
+     "mean_share": 11.1
+    }
+   },
+   "top_three_by_mean_middle": [
+    {
+     "archetype": "Creator",
+     "mean_middle": 35.6,
+     "genre_low": 10,
+     "genre_high": 70,
+     "reading_low": 7,
+     "reading_high": 72,
+     "mean_share": 15.8
+    },
+    {
+     "archetype": "Caregiver",
+     "mean_middle": 34.2,
+     "genre_low": 22,
+     "genre_high": 60,
+     "reading_low": 15,
+     "reading_high": 62,
+     "mean_share": 16.3
+    },
+    {
+     "archetype": "Everyman",
+     "mean_middle": 26.6,
+     "genre_low": 8,
+     "genre_high": 45,
+     "reading_low": 5,
+     "reading_high": 48,
+     "mean_share": 12.4
+    }
+   ],
+   "published_rank_in_average_profile": 1,
+   "published_mean_middle": 35.6,
+   "by_genre": [
+    {
+     "genre": "careers page",
+     "label": "Mixed",
+     "top_two": [
+      "Creator",
+      "Caregiver"
+     ],
+     "top_scores": [
+      70,
+      60
+     ],
+     "published_score": 70,
+     "published_range": [
+      68,
+      72
+     ],
+     "published_rank": 1,
+     "published_place": "first"
+    },
+    {
+     "genre": "news release",
+     "label": "Confused",
+     "top_two": [
+      "Everyman",
+      "Creator"
+     ],
+     "top_scores": [
+      42,
+      38
+     ],
+     "published_score": 38,
+     "published_range": [
+      10,
+      52
+     ],
+     "published_rank": 2,
+     "published_place": "top two"
+    },
+    {
+     "genre": "product page",
+     "label": "Confused",
+     "top_two": [
+      "Hero",
+      "Creator"
+     ],
+     "top_scores": [
+      38,
+      35
+     ],
+     "published_score": 35,
+     "published_range": [
+      25,
+      35
+     ],
+     "published_rank": 2,
+     "published_place": "top two"
+    },
+    {
+     "genre": "home page",
+     "label": "Confused",
+     "top_two": [
+      "Hero",
+      "Explorer"
+     ],
+     "top_scores": [
+      46,
+      30
+     ],
+     "published_score": 25,
+     "published_range": [
+      12,
+      26
+     ],
+     "published_rank": 3,
+     "published_place": "neither"
+    },
+    {
+     "genre": "app store listing",
+     "label": "Confused",
+     "top_two": [
+      "Caregiver",
+      "Ruler"
+     ],
+     "top_scores": [
+      38,
+      36
+     ],
+     "published_score": 10,
+     "published_range": [
+      7,
+      10
+     ],
+     "published_rank": 6,
+     "published_place": "neither"
+    }
+   ],
+   "published_place_counts_by_genre": {
+    "first": 1,
+    "top two": 2,
+    "neither": 2
+   },
+   "distinct_top_archetypes_across_genres": [
+    "Caregiver",
+    "Creator",
+    "Everyman",
+    "Hero"
+   ],
+   "largest_change_across_genres": {
+    "archetype": "Creator",
+    "low": 10,
+    "high": 70,
+    "points": 60
+   },
+   "median_change_across_genres_over_12": 24.0,
+   "time": {
+    "points": 5,
+    "first": "1998-05-06",
+    "last": "2026-11-30",
+    "published_place_counts": {
+     "neither": 2,
+     "first": 2,
+     "top two": 1
+    },
+    "series": [
+     {
+      "date": "1998-05-06",
+      "genre": "news release",
+      "label": "Confused",
+      "top_two": [
+       "Everyman",
+       "Rebel"
+      ],
+      "top_scores": [
+       55,
+       45
+      ],
+      "published_score": 30,
+      "published_range": [
+       28,
+       45
+      ],
+      "published_rank": 5,
+      "published_place": "neither",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2001-10-23",
+      "genre": "news release",
+      "label": "Single",
+      "top_two": [
+       "Creator",
+       "Explorer"
+      ],
+      "top_scores": [
+       78,
+       42
+      ],
+      "published_score": 78,
+      "published_range": [
+       72,
+       78
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2007-01-09",
+      "genre": "news release",
+      "label": "Confused",
+      "top_two": [
+       "Magician",
+       "Rebel"
+      ],
+      "top_scores": [
+       68,
+       58
+      ],
+      "published_score": 52,
+      "published_range": [
+       48,
+       62
+      ],
+      "published_rank": 3,
+      "published_place": "neither",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2016-09-07",
+      "genre": "news release",
+      "label": "Single",
+      "top_two": [
+       "Creator",
+       "Ruler"
+      ],
+      "top_scores": [
+       70,
+       45
+      ],
+      "published_score": 70,
+      "published_range": [
+       62,
+       74
+      ],
+      "published_rank": 1,
+      "published_place": "first",
+      "copied_from_genre_row": false
+     },
+     {
+      "date": "2026-11-30",
+      "genre": "news release",
+      "label": "Confused",
+      "top_two": [
+       "Everyman",
+       "Creator"
+      ],
+      "top_scores": [
+       42,
+       38
+      ],
+      "published_score": 38,
+      "published_range": [
+       10,
+       52
+      ],
+      "published_rank": 2,
+      "published_place": "top two",
+      "copied_from_genre_row": true
+     }
+    ]
+   }
+  },
+  "Dove": {
+   "published_archetype": "Innocent",
+   "genre_texts": 3,
+   "average_profile": {
+    "Innocent": {
+     "mean_middle": 7.7,
+     "genre_low": 5,
+     "genre_high": 10,
+     "reading_low": 5,
+     "reading_high": 14,
+     "mean_share": 2.3
+    },
+    "Everyman": {
+     "mean_middle": 50.7,
+     "genre_low": 45,
+     "genre_high": 55,
+     "reading_low": 45,
+     "reading_high": 65,
+     "mean_share": 15.6
+    },
+    "Hero": {
+     "mean_middle": 18.7,
+     "genre_low": 12,
+     "genre_high": 22,
+     "reading_low": 12,
+     "reading_high": 28,
+     "mean_share": 5.7
+    },
+    "Rebel": {
+     "mean_middle": 55.3,
+     "genre_low": 40,
+     "genre_high": 74,
+     "reading_low": 38,
+     "reading_high": 75,
+     "mean_share": 16.9
+    },
+    "Explorer": {
+     "mean_middle": 16,
+     "genre_low": 6,
+     "genre_high": 34,
+     "reading_low": 4,
+     "reading_high": 42,
+     "mean_share": 4.7
+    },
+    "Sage": {
+     "mean_middle": 33.3,
+     "genre_low": 25,
+     "genre_high": 45,
+     "reading_low": 18,
+     "reading_high": 52,
+     "mean_share": 10.2
+    },
+    "Magician": {
+     "mean_middle": 24.3,
+     "genre_low": 18,
+     "genre_high": 30,
+     "reading_low": 15,
+     "reading_high": 35,
+     "mean_share": 7.4
+    },
+    "Lover": {
+     "mean_middle": 11.7,
+     "genre_low": 8,
+     "genre_high": 15,
+     "reading_low": 6,
+     "reading_high": 18,
+     "mean_share": 3.6
+    },
+    "Jester": {
+     "mean_middle": 3,
+     "genre_low": 3,
+     "genre_high": 3,
+     "reading_low": 2,
+     "reading_high": 4,
+     "mean_share": 0.9
+    },
+    "Caregiver": {
+     "mean_middle": 69.3,
+     "genre_low": 62,
+     "genre_high": 78,
+     "reading_low": 50,
+     "reading_high": 78,
+     "mean_share": 21.4
+    },
+    "Creator": {
+     "mean_middle": 16.7,
+     "genre_low": 10,
+     "genre_high": 30,
+     "reading_low": 10,
+     "reading_high": 40,
+     "mean_share": 5.1
+    },
+    "Ruler": {
+     "mean_middle": 20.3,
+     "genre_low": 8,
+     "genre_high": 35,
+     "reading_low": 6,
+     "reading_high": 42,
+     "mean_share": 6.2
+    }
+   },
+   "top_three_by_mean_middle": [
+    {
+     "archetype": "Caregiver",
+     "mean_middle": 69.3,
+     "genre_low": 62,
+     "genre_high": 78,
+     "reading_low": 50,
+     "reading_high": 78,
+     "mean_share": 21.4
+    },
+    {
+     "archetype": "Rebel",
+     "mean_middle": 55.3,
+     "genre_low": 40,
+     "genre_high": 74,
+     "reading_low": 38,
+     "reading_high": 75,
+     "mean_share": 16.9
+    },
+    {
+     "archetype": "Everyman",
+     "mean_middle": 50.7,
+     "genre_low": 45,
+     "genre_high": 55,
+     "reading_low": 45,
+     "reading_high": 65,
+     "mean_share": 15.6
+    }
+   ],
+   "published_rank_in_average_profile": 11,
+   "published_mean_middle": 7.7,
+   "by_genre": [
+    {
+     "genre": "brand purpose page (owner site)",
+     "label": "Confused",
+     "top_two": [
+      "Rebel",
+      "Caregiver"
+     ],
+     "top_scores": [
+      74,
+      62
+     ],
+     "published_score": 8,
+     "published_range": [
+      8,
+      8
+     ],
+     "published_rank": 10,
+     "published_place": "neither"
+    },
+    {
+     "genre": "campaign text (owner site)",
+     "label": "Single",
+     "top_two": [
+      "Caregiver",
+      "Everyman"
+     ],
+     "top_scores": [
+      78,
+      55
+     ],
+     "published_score": 5,
+     "published_range": [
+      5,
+      6
+     ],
+     "published_rank": 11,
+     "published_place": "neither"
+    },
+    {
+     "genre": "brand profile page (owner US site)",
+     "label": "Single",
+     "top_two": [
+      "Caregiver",
+      "Everyman"
+     ],
+     "top_scores": [
+      68,
+      45
+     ],
+     "published_score": 10,
+     "published_range": [
+      10,
+      14
+     ],
+     "published_rank": 9,
+     "published_place": "neither"
+    }
+   ],
+   "published_place_counts_by_genre": {
+    "neither": 3
+   },
+   "distinct_top_archetypes_across_genres": [
+    "Caregiver",
+    "Rebel"
+   ],
+   "largest_change_across_genres": {
+    "archetype": "Rebel",
+    "low": 40,
+    "high": 74,
+    "points": 34
+   },
+   "median_change_across_genres_over_12": 14.0
+  }
+ },
+ "near_duplicate_texts": [
+  {
+   "a": "nasa-time-about-page-2006-01-01",
+   "b": "nasa-time-about-page-2010-01-06",
+   "word_overlap_ratio": 0.8,
+   "largest_middle_score_difference": 16,
+   "on": "Everyman",
+   "top_a": "Explorer",
+   "top_b": "Explorer",
+   "label_a": "Single",
+   "label_b": "Single"
+  },
+  {
+   "a": "nasa-time-about-page-2006-01-01",
+   "b": "nasa-time-about-page-2015-01-03",
+   "word_overlap_ratio": 0.76,
+   "largest_middle_score_difference": 25,
+   "on": "Caregiver",
+   "top_a": "Explorer",
+   "top_b": "Explorer",
+   "label_a": "Single",
+   "label_b": "Single"
+  },
+  {
+   "a": "nasa-time-about-page-2010-01-06",
+   "b": "nasa-time-about-page-2015-01-03",
+   "word_overlap_ratio": 0.86,
+   "largest_middle_score_difference": 20,
+   "on": "Caregiver",
+   "top_a": "Explorer",
+   "top_b": "Explorer",
+   "label_a": "Single",
+   "label_b": "Single"
+  },
+  {
+   "a": "nike-time-about-page-2002-08-09",
+   "b": "nike-time-about-page-2006-01-10",
+   "word_overlap_ratio": 0.99,
+   "largest_middle_score_difference": 13,
+   "on": "Sage",
+   "top_a": "Hero",
+   "top_b": "Hero",
+   "label_a": "Single",
+   "label_b": "Single"
+  }
+ ],
+ "published_place_all_scored_texts": {
+  "Nike": {
+   "neither": 5,
+   "first": 4,
+   "top two": 2
+  },
+  "NASA": {
+   "first": 9,
+   "top two": 3,
+   "neither": 1
+  },
+  "Apple": {
+   "first": 3,
+   "top two": 2,
+   "neither": 4
+  },
+  "Dove": {
+   "neither": 3
+  }
+ }
+}

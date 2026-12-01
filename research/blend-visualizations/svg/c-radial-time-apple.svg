@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 790" width="1280" height="790" role="img">
+<title>Apple: archetype by time, radial and rectangular</title>
+<desc>The same shares twice. Left: rings are texts in date order, sectors are archetypes. Right: rows are texts, columns are archetypes. Data: research/brand-breakdowns/data/readings.jsonl, 5 dated texts for Apple, oldest first. Shares = middle scores scaled to add to 100.</desc>
+<rect x="0" y="0" width="1280" height="790" fill="#FAF7F2"/>
+<text x="32" y="46" font-size="24" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif">Apple: archetype by time, radial and rectangular</text>
+<text x="32" y="70" font-size="13.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">The same shares twice. Left: rings are texts in date order, sectors are archetypes. Right: rows are texts, columns are archetypes.</text>
+<text x="300" y="112" font-size="15" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Radial: time runs outward</text>
+<path d="M311.2,347.2 L318.3,313.9 A88,88 0 0 1 356.6,332.6 L334.7,358.6 A54,54 0 0 0 311.2,347.2 Z" fill="#AAA9A5" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M334.7,358.6 L356.6,332.6 A88,88 0 0 1 381.6,367 L350.1,379.8 A54,54 0 0 0 334.7,358.6 Z" fill="#C5C2BF" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M350.1,379.8 L381.6,367 A88,88 0 0 1 387.5,409.2 L353.7,405.6 A54,54 0 0 0 350.1,379.8 Z" fill="#DDDAD6" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M353.7,405.6 L387.5,409.2 A88,88 0 0 1 373,449.2 L344.8,430.2 A54,54 0 0 0 353.7,405.6 Z" fill="#DDDAD6" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M344.8,430.2 L373,449.2 A88,88 0 0 1 341.3,477.7 L325.4,447.7 A54,54 0 0 0 344.8,430.2 Z" fill="#969592" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M325.4,447.7 L341.3,477.7 A88,88 0 0 1 300,488 L300,454 A54,54 0 0 0 325.4,447.7 Z" fill="#C1BEBB" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M300,454 L300,488 A88,88 0 0 1 258.7,477.7 L274.6,447.7 A54,54 0 0 0 300,454 Z" fill="#82817E" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M274.6,447.7 L258.7,477.7 A88,88 0 0 1 227,449.2 L255.2,430.2 A54,54 0 0 0 274.6,447.7 Z" fill="#A4A39F" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M255.2,430.2 L227,449.2 A88,88 0 0 1 212.5,409.2 L246.3,405.6 A54,54 0 0 0 255.2,430.2 Z" fill="#E1DEDA" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M246.3,405.6 L212.5,409.2 A88,88 0 0 1 218.4,367 L249.9,379.8 A54,54 0 0 0 246.3,405.6 Z" fill="#E1DEDA" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M249.9,379.8 L218.4,367 A88,88 0 0 1 243.4,332.6 L265.3,358.6 A54,54 0 0 0 249.9,379.8 Z" fill="#B5B2AF" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M265.3,358.6 L243.4,332.6 A88,88 0 0 1 281.7,313.9 L288.8,347.2 A54,54 0 0 0 265.3,358.6 Z" fill="#D9D6D2" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M299.2,455.5 L298.8,486.5 A86.5,86.5 0 0 1 260.5,476.9 L274.6,449.4 A55.5,55.5 0 0 0 299.2,455.5 Z" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<path d="M299.2,455.5 L298.8,486.5 A86.5,86.5 0 0 1 260.5,476.9 L274.6,449.4 A55.5,55.5 0 0 0 299.2,455.5 Z" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<path d="M345.6,431.7 L371,449.4 A86.5,86.5 0 0 1 341.7,475.8 L326.7,448.6 A55.5,55.5 0 0 0 345.6,431.7 Z" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<path d="M345.6,431.7 L371,449.4 A86.5,86.5 0 0 1 341.7,475.8 L326.7,448.6 A55.5,55.5 0 0 0 345.6,431.7 Z" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="300" y="333" font-size="10.5" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1</text>
+<path d="M318.3,313.9 L325.4,280.7 A122,122 0 0 1 378.4,306.5 L356.6,332.6 A88,88 0 0 0 318.3,313.9 Z" fill="#CFCCC8" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M356.6,332.6 L378.4,306.5 A122,122 0 0 1 413.1,354.3 L381.6,367 A88,88 0 0 0 356.6,332.6 Z" fill="#8A8986" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M381.6,367 L413.1,354.3 A122,122 0 0 1 421.3,412.8 L387.5,409.2 A88,88 0 0 0 381.6,367 Z" fill="#D9D6D2" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M387.5,409.2 L421.3,412.8 A122,122 0 0 1 401.1,468.2 L373,449.2 A88,88 0 0 0 387.5,409.2 Z" fill="#B6B4B1" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M373,449.2 L401.1,468.2 A122,122 0 0 1 357.3,507.7 L341.3,477.7 A88,88 0 0 0 373,449.2 Z" fill="#E5E2DE" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M341.3,477.7 L357.3,507.7 A122,122 0 0 1 300,522 L300,488 A88,88 0 0 0 341.3,477.7 Z" fill="#8F8E8B" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M300,488 L300,522 A122,122 0 0 1 242.7,507.7 L258.7,477.7 A88,88 0 0 0 300,488 Z" fill="#DEDBD7" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M258.7,477.7 L242.7,507.7 A122,122 0 0 1 198.9,468.2 L227,449.2 A88,88 0 0 0 258.7,477.7 Z" fill="#E7E5E0" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M227,449.2 L198.9,468.2 A122,122 0 0 1 178.7,412.8 L212.5,409.2 A88,88 0 0 0 227,449.2 Z" fill="#EAE7E2" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M212.5,409.2 L178.7,412.8 A122,122 0 0 1 186.9,354.3 L218.4,367 A88,88 0 0 0 212.5,409.2 Z" fill="#EAE7E2" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M218.4,367 L186.9,354.3 A122,122 0 0 1 221.6,306.5 L243.4,332.6 A88,88 0 0 0 218.4,367 Z" fill="#323231" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M243.4,332.6 L221.6,306.5 A122,122 0 0 1 274.6,280.7 L281.7,313.9 A88,88 0 0 0 243.4,332.6 Z" fill="#CFCCC8" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M217.5,365.3 L188.9,353.3 A120.5,120.5 0 0 1 221.3,308.8 L241.5,332.2 A89.5,89.5 0 0 0 217.5,365.3 Z" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<path d="M217.5,365.3 L188.9,353.3 A120.5,120.5 0 0 1 221.3,308.8 L241.5,332.2 A89.5,89.5 0 0 0 217.5,365.3 Z" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<path d="M358.5,332.2 L378.7,308.8 A120.5,120.5 0 0 1 411.1,353.3 L382.5,365.3 A89.5,89.5 0 0 0 358.5,332.2 Z" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<path d="M358.5,332.2 L378.7,308.8 A120.5,120.5 0 0 1 411.1,353.3 L382.5,365.3 A89.5,89.5 0 0 0 358.5,332.2 Z" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="300" y="299" font-size="10.5" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<path d="M325.4,280.7 L332.4,247.4 A156,156 0 0 1 400.3,280.5 L378.4,306.5 A122,122 0 0 0 325.4,280.7 Z" fill="#E8E5E1" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M378.4,306.5 L400.3,280.5 A156,156 0 0 1 444.6,341.6 L413.1,354.3 A122,122 0 0 0 378.4,306.5 Z" fill="#D6D3CF" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M413.1,354.3 L444.6,341.6 A156,156 0 0 1 455.1,416.3 L421.3,412.8 A122,122 0 0 0 413.1,354.3 Z" fill="#DBD9D4" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M421.3,412.8 L455.1,416.3 A156,156 0 0 1 429.3,487.2 L401.1,468.2 A122,122 0 0 0 421.3,412.8 Z" fill="#CCCAC6" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M401.1,468.2 L429.3,487.2 A156,156 0 0 1 373.2,537.7 L357.3,507.7 A122,122 0 0 0 401.1,468.2 Z" fill="#878583" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M357.3,507.7 L373.2,537.7 A156,156 0 0 1 300,556 L300,522 A122,122 0 0 0 357.3,507.7 Z" fill="#747371" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M300,522 L300,556 A156,156 0 0 1 226.8,537.7 L242.7,507.7 A122,122 0 0 0 300,522 Z" fill="#BAB8B4" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M242.7,507.7 L226.8,537.7 A156,156 0 0 1 170.7,487.2 L198.9,468.2 A122,122 0 0 0 242.7,507.7 Z" fill="#DBD9D4" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M198.9,468.2 L170.7,487.2 A156,156 0 0 1 144.9,416.3 L178.7,412.8 A122,122 0 0 0 198.9,468.2 Z" fill="#E8E5E1" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M178.7,412.8 L144.9,416.3 A156,156 0 0 1 155.4,341.6 L186.9,354.3 A122,122 0 0 0 178.7,412.8 Z" fill="#E8E5E1" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M186.9,354.3 L155.4,341.6 A156,156 0 0 1 199.7,280.5 L221.6,306.5 A122,122 0 0 0 186.9,354.3 Z" fill="#92908E" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M221.6,306.5 L199.7,280.5 A156,156 0 0 1 267.6,247.4 L274.6,280.7 A122,122 0 0 0 221.6,306.5 Z" fill="#9F9D9A" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M356.5,509.8 L370.6,537.4 A154.5,154.5 0 0 1 302.2,554.5 L301.7,523.5 A123.5,123.5 0 0 0 356.5,509.8 Z" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<path d="M356.5,509.8 L370.6,537.4 A154.5,154.5 0 0 1 302.2,554.5 L301.7,523.5 A123.5,123.5 0 0 0 356.5,509.8 Z" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<path d="M401.4,470.5 L426.9,488.2 A154.5,154.5 0 0 1 374.4,535.4 L359.5,508.2 A123.5,123.5 0 0 0 401.4,470.5 Z" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<path d="M401.4,470.5 L426.9,488.2 A154.5,154.5 0 0 1 374.4,535.4 L359.5,508.2 A123.5,123.5 0 0 0 401.4,470.5 Z" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="300" y="265" font-size="10.5" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<path d="M332.4,247.4 L339.5,214.2 A190,190 0 0 1 422.1,254.5 L400.3,280.5 A156,156 0 0 0 332.4,247.4 Z" fill="#EAE7E3" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M400.3,280.5 L422.1,254.5 A190,190 0 0 1 476.2,328.8 L444.6,341.6 A156,156 0 0 0 400.3,280.5 Z" fill="#E3E0DC" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M444.6,341.6 L476.2,328.8 A190,190 0 0 1 489,419.9 L455.1,416.3 A156,156 0 0 0 444.6,341.6 Z" fill="#DEDCD7" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M455.1,416.3 L489,419.9 A190,190 0 0 1 457.5,506.2 L429.3,487.2 A156,156 0 0 0 455.1,416.3 Z" fill="#ABA9A6" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M429.3,487.2 L457.5,506.2 A190,190 0 0 1 389.2,567.8 L373.2,537.7 A156,156 0 0 0 429.3,487.2 Z" fill="#E8E5E0" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M373.2,537.7 L389.2,567.8 A190,190 0 0 1 300,590 L300,556 A156,156 0 0 0 373.2,537.7 Z" fill="#A1A09D" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M300,556 L300,590 A190,190 0 0 1 210.8,567.8 L226.8,537.7 A156,156 0 0 0 300,556 Z" fill="#D5D3CE" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M226.8,537.7 L210.8,567.8 A190,190 0 0 1 142.5,506.2 L170.7,487.2 A156,156 0 0 0 226.8,537.7 Z" fill="#9F9D9A" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M170.7,487.2 L142.5,506.2 A190,190 0 0 1 111,419.9 L144.9,416.3 A156,156 0 0 0 170.7,487.2 Z" fill="#EAE7E3" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M144.9,416.3 L111,419.9 A190,190 0 0 1 123.8,328.8 L155.4,341.6 A156,156 0 0 0 144.9,416.3 Z" fill="#E3E0DC" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M155.4,341.6 L123.8,328.8 A190,190 0 0 1 177.9,254.5 L199.7,280.5 A156,156 0 0 0 155.4,341.6 Z" fill="#4D4C4B" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M199.7,280.5 L177.9,254.5 A190,190 0 0 1 260.5,214.2 L267.6,247.4 A156,156 0 0 0 199.7,280.5 Z" fill="#888684" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M154.8,339 L126.2,327 A188.5,188.5 0 0 1 176.8,257.3 L197.1,280.8 A157.5,157.5 0 0 0 154.8,339 Z" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<path d="M154.8,339 L126.2,327 A188.5,188.5 0 0 1 176.8,257.3 L197.1,280.8 A157.5,157.5 0 0 0 154.8,339 Z" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<path d="M200.5,277.9 L180.9,253.9 A188.5,188.5 0 0 1 258.2,216.2 L265.1,246.4 A157.5,157.5 0 0 0 200.5,277.9 Z" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<path d="M200.5,277.9 L180.9,253.9 A188.5,188.5 0 0 1 258.2,216.2 L265.1,246.4 A157.5,157.5 0 0 0 200.5,277.9 Z" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="300" y="231" font-size="10.5" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">4</text>
+<path d="M339.5,214.2 L346.6,180.9 A224,224 0 0 1 444,228.4 L422.1,254.5 A190,190 0 0 0 339.5,214.2 Z" fill="#E2DFDB" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M422.1,254.5 L444,228.4 A224,224 0 0 1 507.7,316.1 L476.2,328.8 A190,190 0 0 0 422.1,254.5 Z" fill="#D3D1CC" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M476.2,328.8 L507.7,316.1 A224,224 0 0 1 522.8,423.4 L489,419.9 A190,190 0 0 0 476.2,328.8 Z" fill="#D3D1CC" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M489,419.9 L522.8,423.4 A224,224 0 0 1 485.7,525.3 L457.5,506.2 A190,190 0 0 0 489,419.9 Z" fill="#DFDCD8" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M457.5,506.2 L485.7,525.3 A224,224 0 0 1 405.2,597.8 L389.2,567.8 A190,190 0 0 0 457.5,506.2 Z" fill="#E8E5E1" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M389.2,567.8 L405.2,597.8 A224,224 0 0 1 300,624 L300,590 A190,190 0 0 0 389.2,567.8 Z" fill="#AFADAA" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M300,590 L300,624 A224,224 0 0 1 194.8,597.8 L210.8,567.8 A190,190 0 0 0 300,590 Z" fill="#73716F" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M210.8,567.8 L194.8,597.8 A224,224 0 0 1 114.3,525.3 L142.5,506.2 A190,190 0 0 0 210.8,567.8 Z" fill="#B5B3AF" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M142.5,506.2 L114.3,525.3 A224,224 0 0 1 77.2,423.4 L111,419.9 A190,190 0 0 0 142.5,506.2 Z" fill="#E2DFDB" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M111,419.9 L77.2,423.4 A224,224 0 0 1 92.3,316.1 L123.8,328.8 A190,190 0 0 0 111,419.9 Z" fill="#A09E9B" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M123.8,328.8 L92.3,316.1 A224,224 0 0 1 156,228.4 L177.9,254.5 A190,190 0 0 0 123.8,328.8 Z" fill="#7F7D7B" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M177.9,254.5 L156,228.4 A224,224 0 0 1 253.4,180.9 L260.5,214.2 A190,190 0 0 0 177.9,254.5 Z" fill="#D0CEC9" stroke="#FAF7F2" stroke-width="1"/>
+<path d="M297.3,591.5 L296.9,622.5 A222.5,222.5 0 0 1 198.3,597.9 L212.5,570.3 A191.5,191.5 0 0 0 297.3,591.5 Z" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<path d="M297.3,591.5 L296.9,622.5 A222.5,222.5 0 0 1 198.3,597.9 L212.5,570.3 A191.5,191.5 0 0 0 297.3,591.5 Z" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<path d="M123.5,325.8 L94.9,313.8 A222.5,222.5 0 0 1 154.6,231.6 L174.9,255 A191.5,191.5 0 0 0 123.5,325.8 Z" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<path d="M123.5,325.8 L94.9,313.8 A222.5,222.5 0 0 1 154.6,231.6 L174.9,255 A191.5,191.5 0 0 0 123.5,325.8 Z" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="300" y="197" font-size="10.5" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">5</text>
+<text x="404.3" y="190.1" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Innocent</text>
+<text x="492.5" y="264.1" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Explorer</text>
+<text x="535.7" y="370.9" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Sage</text>
+<text x="523.6" y="485.4" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Hero</text>
+<text x="459.3" y="580.9" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Rebel</text>
+<text x="357.6" y="634.9" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Magician</text>
+<text x="242.4" y="634.9" font-size="12.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Everyman</text>
+<text x="140.7" y="580.9" font-size="12.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Lover</text>
+<text x="76.4" y="485.4" font-size="12.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Jester</text>
+<text x="64.3" y="370.9" font-size="12.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Caregiver</text>
+<text x="107.5" y="264.1" font-size="12.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Creator</text>
+<text x="195.7" y="190.1" font-size="12.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Ruler</text>
+<text x="300" y="404" font-size="9.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1 = first</text>
+<text x="300" y="684" font-size="12" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Ring numbers match the rows of the table at right.</text>
+<text x="300" y="702" font-size="12" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Outer rings are bigger, so later texts look heavier than they are.</text>
+<text x="940" y="112" font-size="15" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">The same numbers as a plain grid (share of blend, %)</text>
+<line x1="703" y1="150" x2="817" y2="150" stroke="#8A877F" stroke-width="1"/>
+<text x="760" y="144" font-size="11" fill="#5F5A54" text-anchor="middle" font-weight="600" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Independence</text>
+<line x1="823" y1="150" x2="937" y2="150" stroke="#8A877F" stroke-width="1"/>
+<text x="880" y="144" font-size="11" fill="#5F5A54" text-anchor="middle" font-weight="600" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Mastery</text>
+<line x1="943" y1="150" x2="1057" y2="150" stroke="#8A877F" stroke-width="1"/>
+<text x="1000" y="144" font-size="11" fill="#5F5A54" text-anchor="middle" font-weight="600" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Belonging</text>
+<line x1="1063" y1="150" x2="1177" y2="150" stroke="#8A877F" stroke-width="1"/>
+<text x="1120" y="144" font-size="11" fill="#5F5A54" text-anchor="middle" font-weight="600" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Stability</text>
+<text x="724" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 724 204)">Innocent</text>
+<text x="764" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 764 204)">Explorer</text>
+<text x="804" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 804 204)">Sage</text>
+<text x="844" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 844 204)">Hero</text>
+<text x="884" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 884 204)">Rebel</text>
+<text x="924" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 924 204)">Magician</text>
+<text x="964" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 964 204)">Everyman</text>
+<text x="1004" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 1004 204)">Lover</text>
+<text x="1044" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 1044 204)">Jester</text>
+<text x="1084" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 1084 204)">Caregiver</text>
+<text x="1124" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 1124 204)">Creator</text>
+<text x="1164" y="204" font-size="11.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="rotate(-48 1164 204)">Ruler</text>
+<text x="1214" y="204" font-size="11" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">top score</text>
+<text x="690" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1 · 6 May 1998</text>
+<rect x="700" y="212" width="40" height="30" fill="#AAA9A5" stroke="#FAF7F2" stroke-width="1"/>
+<text x="720" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">12</text>
+<rect x="740" y="212" width="40" height="30" fill="#C5C2BF" stroke="#FAF7F2" stroke-width="1"/>
+<text x="760" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">7</text>
+<rect x="780" y="212" width="40" height="30" fill="#DDDAD6" stroke="#FAF7F2" stroke-width="1"/>
+<text x="800" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<rect x="820" y="212" width="40" height="30" fill="#DDDAD6" stroke="#FAF7F2" stroke-width="1"/>
+<text x="840" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<rect x="860" y="212" width="40" height="30" fill="#969592" stroke="#FAF7F2" stroke-width="1"/>
+<text x="880" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">15</text>
+<rect x="900" y="212" width="40" height="30" fill="#C1BEBB" stroke="#FAF7F2" stroke-width="1"/>
+<text x="920" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">8</text>
+<rect x="940" y="212" width="40" height="30" fill="#82817E" stroke="#FAF7F2" stroke-width="1"/>
+<text x="960" y="231" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">19</text>
+<rect x="980" y="212" width="40" height="30" fill="#A4A39F" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1000" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">13</text>
+<rect x="1020" y="212" width="40" height="30" fill="#E1DEDA" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1040" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<rect x="1060" y="212" width="40" height="30" fill="#E1DEDA" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1080" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<rect x="1100" y="212" width="40" height="30" fill="#B5B2AF" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1120" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">10</text>
+<rect x="1140" y="212" width="40" height="30" fill="#D9D6D2" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1160" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">4</text>
+<rect x="942" y="214" width="36" height="26" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<rect x="942" y="214" width="36" height="26" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<rect x="862" y="214" width="36" height="26" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<rect x="862" y="214" width="36" height="26" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="1214" y="231" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">55</text>
+<text x="690" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2 · 23 Oct 2001</text>
+<rect x="700" y="242" width="40" height="30" fill="#CFCCC8" stroke="#FAF7F2" stroke-width="1"/>
+<text x="720" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">6</text>
+<rect x="740" y="242" width="40" height="30" fill="#8A8986" stroke="#FAF7F2" stroke-width="1"/>
+<text x="760" y="261" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">17</text>
+<rect x="780" y="242" width="40" height="30" fill="#D9D6D2" stroke="#FAF7F2" stroke-width="1"/>
+<text x="800" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">4</text>
+<rect x="820" y="242" width="40" height="30" fill="#B6B4B1" stroke="#FAF7F2" stroke-width="1"/>
+<text x="840" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">10</text>
+<rect x="860" y="242" width="40" height="30" fill="#E5E2DE" stroke="#FAF7F2" stroke-width="1"/>
+<text x="880" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<rect x="900" y="242" width="40" height="30" fill="#8F8E8B" stroke="#FAF7F2" stroke-width="1"/>
+<text x="920" y="261" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">16</text>
+<rect x="940" y="242" width="40" height="30" fill="#DEDBD7" stroke="#FAF7F2" stroke-width="1"/>
+<text x="960" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<rect x="980" y="242" width="40" height="30" fill="#E7E5E0" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1000" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<rect x="1020" y="242" width="40" height="30" fill="#EAE7E2" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1040" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1</text>
+<rect x="1060" y="242" width="40" height="30" fill="#EAE7E2" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1080" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1</text>
+<rect x="1100" y="242" width="40" height="30" fill="#323231" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1120" y="261" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">32</text>
+<rect x="1140" y="242" width="40" height="30" fill="#CFCCC8" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1160" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">6</text>
+<rect x="1102" y="244" width="36" height="26" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<rect x="1102" y="244" width="36" height="26" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<rect x="742" y="244" width="36" height="26" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<rect x="742" y="244" width="36" height="26" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="1214" y="261" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">78</text>
+<text x="690" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3 · 9 Jan 2007</text>
+<rect x="700" y="272" width="40" height="30" fill="#E8E5E1" stroke="#FAF7F2" stroke-width="1"/>
+<text x="720" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<rect x="740" y="272" width="40" height="30" fill="#D6D3CF" stroke="#FAF7F2" stroke-width="1"/>
+<text x="760" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">5</text>
+<rect x="780" y="272" width="40" height="30" fill="#DBD9D4" stroke="#FAF7F2" stroke-width="1"/>
+<text x="800" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">4</text>
+<rect x="820" y="272" width="40" height="30" fill="#CCCAC6" stroke="#FAF7F2" stroke-width="1"/>
+<text x="840" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">6</text>
+<rect x="860" y="272" width="40" height="30" fill="#878583" stroke="#FAF7F2" stroke-width="1"/>
+<text x="880" y="291" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">18</text>
+<rect x="900" y="272" width="40" height="30" fill="#747371" stroke="#FAF7F2" stroke-width="1"/>
+<text x="920" y="291" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">21</text>
+<rect x="940" y="272" width="40" height="30" fill="#BAB8B4" stroke="#FAF7F2" stroke-width="1"/>
+<text x="960" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">9</text>
+<rect x="980" y="272" width="40" height="30" fill="#DBD9D4" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1000" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">4</text>
+<rect x="1020" y="272" width="40" height="30" fill="#E8E5E1" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1040" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<rect x="1060" y="272" width="40" height="30" fill="#E8E5E1" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1080" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<rect x="1100" y="272" width="40" height="30" fill="#92908E" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1120" y="291" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">16</text>
+<rect x="1140" y="272" width="40" height="30" fill="#9F9D9A" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1160" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">14</text>
+<rect x="902" y="274" width="36" height="26" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<rect x="902" y="274" width="36" height="26" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<rect x="862" y="274" width="36" height="26" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<rect x="862" y="274" width="36" height="26" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="1214" y="291" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">68</text>
+<text x="690" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">4 · 7 Sep 2016</text>
+<rect x="700" y="302" width="40" height="30" fill="#EAE7E3" stroke="#FAF7F2" stroke-width="1"/>
+<text x="720" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1</text>
+<rect x="740" y="302" width="40" height="30" fill="#E3E0DC" stroke="#FAF7F2" stroke-width="1"/>
+<text x="760" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<rect x="780" y="302" width="40" height="30" fill="#DEDCD7" stroke="#FAF7F2" stroke-width="1"/>
+<text x="800" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<rect x="820" y="302" width="40" height="30" fill="#ABA9A6" stroke="#FAF7F2" stroke-width="1"/>
+<text x="840" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">12</text>
+<rect x="860" y="302" width="40" height="30" fill="#E8E5E0" stroke="#FAF7F2" stroke-width="1"/>
+<text x="880" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<rect x="900" y="302" width="40" height="30" fill="#A1A09D" stroke="#FAF7F2" stroke-width="1"/>
+<text x="920" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">13</text>
+<rect x="940" y="302" width="40" height="30" fill="#D5D3CE" stroke="#FAF7F2" stroke-width="1"/>
+<text x="960" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">5</text>
+<rect x="980" y="302" width="40" height="30" fill="#9F9D9A" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1000" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">14</text>
+<rect x="1020" y="302" width="40" height="30" fill="#EAE7E3" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1040" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1</text>
+<rect x="1060" y="302" width="40" height="30" fill="#E3E0DC" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1080" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<rect x="1100" y="302" width="40" height="30" fill="#4D4C4B" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1120" y="321" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">27</text>
+<rect x="1140" y="302" width="40" height="30" fill="#888684" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1160" y="321" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">18</text>
+<rect x="1102" y="304" width="36" height="26" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<rect x="1102" y="304" width="36" height="26" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<rect x="1142" y="304" width="36" height="26" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<rect x="1142" y="304" width="36" height="26" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="1214" y="321" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">70</text>
+<text x="690" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">5 · 30 Nov 2026</text>
+<rect x="700" y="332" width="40" height="30" fill="#E2DFDB" stroke="#FAF7F2" stroke-width="1"/>
+<text x="720" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<rect x="740" y="332" width="40" height="30" fill="#D3D1CC" stroke="#FAF7F2" stroke-width="1"/>
+<text x="760" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">5</text>
+<rect x="780" y="332" width="40" height="30" fill="#D3D1CC" stroke="#FAF7F2" stroke-width="1"/>
+<text x="800" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">5</text>
+<rect x="820" y="332" width="40" height="30" fill="#DFDCD8" stroke="#FAF7F2" stroke-width="1"/>
+<text x="840" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<rect x="860" y="332" width="40" height="30" fill="#E8E5E1" stroke="#FAF7F2" stroke-width="1"/>
+<text x="880" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<rect x="900" y="332" width="40" height="30" fill="#AFADAA" stroke="#FAF7F2" stroke-width="1"/>
+<text x="920" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">11</text>
+<rect x="940" y="332" width="40" height="30" fill="#73716F" stroke="#FAF7F2" stroke-width="1"/>
+<text x="960" y="351" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">21</text>
+<rect x="980" y="332" width="40" height="30" fill="#B5B3AF" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1000" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">10</text>
+<rect x="1020" y="332" width="40" height="30" fill="#E2DFDB" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1040" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<rect x="1060" y="332" width="40" height="30" fill="#A09E9B" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1080" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">14</text>
+<rect x="1100" y="332" width="40" height="30" fill="#7F7D7B" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1120" y="351" font-size="11.5" fill="#FAF7F2" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">19</text>
+<rect x="1140" y="332" width="40" height="30" fill="#D0CEC9" stroke="#FAF7F2" stroke-width="1"/>
+<text x="1160" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">6</text>
+<rect x="942" y="334" width="36" height="26" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<rect x="942" y="334" width="36" height="26" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<rect x="1102" y="334" width="36" height="26" fill="none" stroke="#FAF7F2" stroke-width="4.5"/>
+<rect x="1102" y="334" width="36" height="26" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="1214" y="351" font-size="11.5" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">42</text>
+<text x="700" y="396" font-size="12" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Darker = larger share.</text>
+<rect x="850" y="384" width="26" height="14" fill="#F1EEE9" stroke="#FAF7F2" stroke-width="1"/>
+<rect x="876" y="384" width="26" height="14" fill="#CBC9C5" stroke="#FAF7F2" stroke-width="1"/>
+<rect x="902" y="384" width="26" height="14" fill="#A5A3A0" stroke="#FAF7F2" stroke-width="1"/>
+<rect x="928" y="384" width="26" height="14" fill="#7F7D7B" stroke="#FAF7F2" stroke-width="1"/>
+<rect x="954" y="384" width="26" height="14" fill="#585856" stroke="#FAF7F2" stroke-width="1"/>
+<rect x="980" y="384" width="26" height="14" fill="#323231" stroke="#FAF7F2" stroke-width="1"/>
+<text x="850" y="412" font-size="10.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">0%</text>
+<text x="1006" y="412" font-size="10.5" fill="#5F5A54" text-anchor="end" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">32%</text>
+<rect x="700" y="426" width="22" height="14" fill="none" stroke="#8C1D18" stroke-width="2.5"/>
+<text x="730" y="438" font-size="12" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">solid outline: first archetype of that text</text>
+<rect x="700" y="448" width="22" height="14" fill="none" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="730" y="460" font-size="12" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">dashed outline: second</text>
+<line x1="32" y1="750" x2="1248" y2="750" stroke="#D9D6CF" stroke-width="1"/>
+<text x="32" y="772" font-size="12" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Data: research/brand-breakdowns/data/readings.jsonl, 5 dated texts for Apple, oldest first. Shares = middle scores scaled to add to 100.</text>
+</svg>

@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 790" width="1280" height="790" role="img">
+<title>NASA: the blend over time, one rose per text</title>
+<desc>Small multiples. Same sectors, same scale. Deep Red is that text's first archetype, Ink Blue its second. Data: research/brand-breakdowns/data/readings.jsonl, 8 dated texts for NASA. Middle of three readings. Outer ring = 40% share in every panel. Bar under each rose: top score, mark at 50.</desc>
+<rect x="0" y="0" width="1280" height="790" fill="#FAF7F2"/>
+<text x="32" y="46" font-size="24" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif">NASA: the blend over time, one rose per text</text>
+<text x="32" y="70" font-size="13.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Small multiples. Same sectors, same scale. Deep Red is that text's first archetype, Ink Blue its second.</text>
+<text x="118" y="118" font-size="12" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Where each archetype sits</text>
+<path d="M118,230 L118,184.4 A45.6,45.6 0 0 1 140.8,190.5 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="137.2" y="162.5" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Inn</text>
+<path d="M118,230 L140.8,190.5 A45.6,45.6 0 0 1 157.5,207.2 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="170.3" y="181.7" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Exp</text>
+<path d="M118,230 L157.5,207.2 A45.6,45.6 0 0 1 163.6,230 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="189.5" y="214.8" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Sag</text>
+<path d="M118,230 L163.6,230 A45.6,45.6 0 0 1 157.5,252.8 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="189.5" y="253.2" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Her</text>
+<path d="M118,230 L157.5,252.8 A45.6,45.6 0 0 1 140.8,269.5 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="170.3" y="286.3" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Reb</text>
+<path d="M118,230 L140.8,269.5 A45.6,45.6 0 0 1 118,275.6 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="137.2" y="305.5" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Mag</text>
+<path d="M118,230 L118,275.6 A45.6,45.6 0 0 1 95.2,269.5 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="98.8" y="305.5" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Eve</text>
+<path d="M118,230 L95.2,269.5 A45.6,45.6 0 0 1 78.5,252.8 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="65.7" y="286.3" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Lov</text>
+<path d="M118,230 L78.5,252.8 A45.6,45.6 0 0 1 72.4,230 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="46.5" y="253.2" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Jes</text>
+<path d="M118,230 L72.4,230 A45.6,45.6 0 0 1 78.5,207.2 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="46.5" y="214.8" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Car</text>
+<path d="M118,230 L78.5,207.2 A45.6,45.6 0 0 1 95.2,190.5 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="65.7" y="181.7" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Cre</text>
+<path d="M118,230 L95.2,190.5 A45.6,45.6 0 0 1 118,184.4 Z" fill="#FFFFFF" stroke="#8A877F" stroke-width="1"/>
+<text x="98.8" y="162.5" font-size="11" fill="#1C1C1C" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Rul</text>
+<text x="118" y="336" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Clockwise from the top:</text>
+<text x="118" y="352" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Independence: Inn, Exp, Sag</text>
+<text x="118" y="366" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Mastery: Her, Reb, Mag</text>
+<text x="118" y="380" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Belonging: Eve, Lov, Jes</text>
+<text x="118" y="394" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Stability: Car, Cre, Rul</text>
+<text x="322" y="132" font-size="13" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">5 Jun 1997</text>
+<text x="322" y="147" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">home page</text>
+<circle cx="322" cy="230" r="24" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="322" cy="230" r="34" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="322" cy="230" r="48.1" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="322" cy="230" r="68" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="230" x2="322" y2="162" stroke="#8A877F" stroke-width="1"/>
+<line x1="322" y1="230" x2="356" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="230" x2="380.9" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="230" x2="390" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="322" y1="230" x2="380.9" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="230" x2="356" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="230" x2="322" y2="298" stroke="#8A877F" stroke-width="1"/>
+<line x1="322" y1="230" x2="288" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="230" x2="263.1" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="230" x2="254" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="322" y1="230" x2="263.1" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="230" x2="288" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<path d="M322,230 L322,214.1 A15.9,15.9 0 0 1 330,216.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L342.1,195.1 A40.3,40.3 0 0 1 356.9,209.9 Z" fill="#1F4E79" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L374.3,199.8 A60.4,60.4 0 0 1 382.4,230 Z" fill="#8C1D18" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L358.3,230 A36.3,36.3 0 0 1 353.4,248.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L332.7,236.2 A12.3,12.3 0 0 1 328.2,240.7 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L335.3,253.1 A26.6,26.6 0 0 1 322,256.6 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L322,254.7 A24.7,24.7 0 0 1 309.7,251.4 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L315.8,240.7 A12.3,12.3 0 0 1 311.3,236.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L311.3,236.2 A12.3,12.3 0 0 1 309.7,230 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L288.6,230 A33.4,33.4 0 0 1 293.1,213.3 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L304.6,219.9 A20.1,20.1 0 0 1 311.9,212.6 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,230 L303.2,197.4 A37.7,37.7 0 0 1 322,192.3 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<text x="322" y="320" font-size="12" fill="#8C1D18" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1st Sage 32%</text>
+<text x="322" y="336" font-size="12" fill="#1F4E79" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2nd Explorer 14%</text>
+<rect x="272" y="346" width="100" height="8" fill="#FFFFFF" stroke="#D9D6CF" stroke-width="1"/>
+<rect x="272" y="346" width="72" height="8" fill="#1C1C1C"/>
+<line x1="322" y1="343" x2="322" y2="357" stroke="#5F5A54" stroke-width="1.2"/>
+<text x="322" y="370" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">top score 72 (Single)</text>
+<text x="494" y="132" font-size="13" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">7 Jan 2001</text>
+<text x="494" y="147" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">home page</text>
+<circle cx="494" cy="230" r="24" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="494" cy="230" r="34" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="494" cy="230" r="48.1" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="494" cy="230" r="68" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="230" x2="494" y2="162" stroke="#8A877F" stroke-width="1"/>
+<line x1="494" y1="230" x2="528" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="230" x2="552.9" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="230" x2="562" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="494" y1="230" x2="552.9" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="230" x2="528" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="230" x2="494" y2="298" stroke="#8A877F" stroke-width="1"/>
+<line x1="494" y1="230" x2="460" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="230" x2="435.1" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="230" x2="426" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="494" y1="230" x2="435.1" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="230" x2="460" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<path d="M494,230 L494,211.9 A18.1,18.1 0 0 1 503.1,214.3 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L514.2,194.9 A40.5,40.5 0 0 1 529.1,209.8 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L529.1,209.8 A40.5,40.5 0 0 1 534.5,230 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L538.4,230 A44.4,44.4 0 0 1 532.4,252.2 Z" fill="#1F4E79" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L506.4,237.2 A14.3,14.3 0 0 1 501.2,242.4 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L505.1,249.2 A22.2,22.2 0 0 1 494,252.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L494,260 A30,30 0 0 1 479,256 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L488.5,239.6 A11.1,11.1 0 0 1 484.4,235.5 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L463.6,247.5 A35.1,35.1 0 0 1 458.9,230 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L478.3,230 A15.7,15.7 0 0 1 480.4,222.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L451.8,205.6 A48.8,48.8 0 0 1 469.6,187.8 Z" fill="#8C1D18" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,230 L483.9,212.5 A20.2,20.2 0 0 1 494,209.8 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<text x="494" y="320" font-size="12" fill="#8C1D18" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1st Creator 21%</text>
+<text x="494" y="336" font-size="12" fill="#1F4E79" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2nd Hero 17%</text>
+<rect x="444" y="346" width="100" height="8" fill="#FFFFFF" stroke="#D9D6CF" stroke-width="1"/>
+<rect x="444" y="346" width="58" height="8" fill="#1C1C1C"/>
+<line x1="494" y1="343" x2="494" y2="357" stroke="#5F5A54" stroke-width="1.2"/>
+<text x="494" y="370" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">top score 58 (Confused)</text>
+<text x="666" y="132" font-size="13" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">17 Jun 2003</text>
+<text x="666" y="147" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">about page</text>
+<circle cx="666" cy="230" r="24" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="666" cy="230" r="34" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="666" cy="230" r="48.1" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="666" cy="230" r="68" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="666" y1="230" x2="666" y2="162" stroke="#8A877F" stroke-width="1"/>
+<line x1="666" y1="230" x2="700" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="666" y1="230" x2="724.9" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="666" y1="230" x2="734" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="666" y1="230" x2="724.9" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="666" y1="230" x2="700" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="666" y1="230" x2="666" y2="298" stroke="#8A877F" stroke-width="1"/>
+<line x1="666" y1="230" x2="632" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="666" y1="230" x2="607.1" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="666" y1="230" x2="598" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="666" y1="230" x2="607.1" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="666" y1="230" x2="632" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<path d="M666,230 L666,218.7 A11.3,11.3 0 0 1 671.6,220.3 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M666,230 L693.6,182.3 A55.1,55.1 0 0 1 713.7,202.4 Z" fill="#8C1D18" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M666,230 L693.6,214.1 A31.8,31.8 0 0 1 697.8,230 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M666,230 L709.6,230 A43.6,43.6 0 0 1 703.7,251.8 Z" fill="#1F4E79" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M666,230 L679.8,238 A15.9,15.9 0 0 1 674,243.8 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M666,230 L679.8,253.9 A27.6,27.6 0 0 1 666,257.6 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M666,230 L666,248.4 A18.4,18.4 0 0 1 656.8,245.9 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M666,230 L658,234.6 A9.2,9.2 0 0 1 656.8,230 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M666,230 L630.4,230 A35.6,35.6 0 0 1 635.2,212.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M666,230 L635.2,212.2 A35.6,35.6 0 0 1 648.2,199.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M666,230 L646.5,196.2 A39,39 0 0 1 666,191 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<text x="666" y="320" font-size="12" fill="#8C1D18" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1st Explorer 26%</text>
+<text x="666" y="336" font-size="12" fill="#1F4E79" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2nd Hero 16%</text>
+<rect x="616" y="346" width="100" height="8" fill="#FFFFFF" stroke="#D9D6CF" stroke-width="1"/>
+<rect x="616" y="346" width="72" height="8" fill="#1C1C1C"/>
+<line x1="666" y1="343" x2="666" y2="357" stroke="#5F5A54" stroke-width="1.2"/>
+<text x="666" y="370" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">top score 72 (Single)</text>
+<text x="838" y="132" font-size="13" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1 Jan 2006</text>
+<text x="838" y="147" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">about page</text>
+<circle cx="838" cy="230" r="24" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="838" cy="230" r="34" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="838" cy="230" r="48.1" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="838" cy="230" r="68" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="838" y1="230" x2="838" y2="162" stroke="#8A877F" stroke-width="1"/>
+<line x1="838" y1="230" x2="872" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="838" y1="230" x2="896.9" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="838" y1="230" x2="906" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="838" y1="230" x2="896.9" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="838" y1="230" x2="872" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="838" y1="230" x2="838" y2="298" stroke="#8A877F" stroke-width="1"/>
+<line x1="838" y1="230" x2="804" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="838" y1="230" x2="779.1" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="838" y1="230" x2="770" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="838" y1="230" x2="779.1" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="838" y1="230" x2="804" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<path d="M838,230 L838,215.6 A14.4,14.4 0 0 1 845.2,217.5 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L867.2,179.3 A58.5,58.5 0 0 1 888.7,200.8 Z" fill="#8C1D18" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L883.5,203.8 A52.5,52.5 0 0 1 890.5,230 Z" fill="#1F4E79" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L876.2,230 A38.2,38.2 0 0 1 871.1,249.1 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L849.2,236.5 A12.9,12.9 0 0 1 844.5,241.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L848.2,247.7 A20.4,20.4 0 0 1 838,250.4 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L838,250.4 A20.4,20.4 0 0 1 827.8,247.7 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L832.4,239.7 A11.2,11.2 0 0 1 828.3,235.6 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L826.8,236.5 A12.9,12.9 0 0 1 825.1,230 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L805.7,230 A32.3,32.3 0 0 1 810,213.8 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L814.3,216.3 A27.4,27.4 0 0 1 824.3,206.3 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M838,230 L825.5,208.3 A25,25 0 0 1 838,205 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<text x="838" y="320" font-size="12" fill="#8C1D18" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1st Explorer 30%</text>
+<text x="838" y="336" font-size="12" fill="#1F4E79" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2nd Sage 24%</text>
+<rect x="788" y="346" width="100" height="8" fill="#FFFFFF" stroke="#D9D6CF" stroke-width="1"/>
+<rect x="788" y="346" width="82" height="8" fill="#1C1C1C"/>
+<line x1="838" y1="343" x2="838" y2="357" stroke="#5F5A54" stroke-width="1.2"/>
+<text x="838" y="370" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">top score 82 (Single)</text>
+<text x="1010" y="132" font-size="13" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">6 Jan 2010</text>
+<text x="1010" y="147" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">about page</text>
+<circle cx="1010" cy="230" r="24" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="1010" cy="230" r="34" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="1010" cy="230" r="48.1" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="1010" cy="230" r="68" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1010" y1="230" x2="1010" y2="162" stroke="#8A877F" stroke-width="1"/>
+<line x1="1010" y1="230" x2="1044" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1010" y1="230" x2="1068.9" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1010" y1="230" x2="1078" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="1010" y1="230" x2="1068.9" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1010" y1="230" x2="1044" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1010" y1="230" x2="1010" y2="298" stroke="#8A877F" stroke-width="1"/>
+<line x1="1010" y1="230" x2="976" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1010" y1="230" x2="951.1" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1010" y1="230" x2="942" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="1010" y1="230" x2="951.1" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1010" y1="230" x2="976" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<path d="M1010,230 L1010,214.6 A15.4,15.4 0 0 1 1017.7,216.7 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L1037.8,181.9 A55.6,55.6 0 0 1 1058.1,202.2 Z" fill="#8C1D18" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L1052.9,205.2 A49.5,49.5 0 0 1 1059.5,230 Z" fill="#1F4E79" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L1038.1,230 A28.1,28.1 0 0 1 1034.4,244.1 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L1022.2,237 A14.1,14.1 0 0 1 1017,242.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L1021.8,250.4 A23.5,23.5 0 0 1 1010,253.5 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L1010,262.1 A32.1,32.1 0 0 1 994,257.8 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L1004.6,239.4 A10.9,10.9 0 0 1 1000.6,235.4 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L1000.6,235.4 A10.9,10.9 0 0 1 999.1,230 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L975.5,230 A34.5,34.5 0 0 1 980.2,212.8 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L982.8,214.3 A31.5,31.5 0 0 1 994.3,202.8 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1010,230 L995.9,205.6 A28.1,28.1 0 0 1 1010,201.9 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<text x="1010" y="320" font-size="12" fill="#8C1D18" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1st Explorer 27%</text>
+<text x="1010" y="336" font-size="12" fill="#1F4E79" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2nd Sage 21%</text>
+<rect x="960" y="346" width="100" height="8" fill="#FFFFFF" stroke="#D9D6CF" stroke-width="1"/>
+<rect x="960" y="346" width="78" height="8" fill="#1C1C1C"/>
+<line x1="1010" y1="343" x2="1010" y2="357" stroke="#5F5A54" stroke-width="1.2"/>
+<text x="1010" y="370" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">top score 78 (Single)</text>
+<text x="1182" y="132" font-size="13" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3 Jan 2015</text>
+<text x="1182" y="147" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">about page</text>
+<circle cx="1182" cy="230" r="24" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="1182" cy="230" r="34" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="1182" cy="230" r="48.1" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="1182" cy="230" r="68" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1182" y2="162" stroke="#8A877F" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1216" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1240.9" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1250" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1240.9" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1216" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1182" y2="298" stroke="#8A877F" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1148" y2="288.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1123.1" y2="264" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1114" y2="230" stroke="#8A877F" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1123.1" y2="196" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="1182" y1="230" x2="1148" y2="171.1" stroke="#D9D6CF" stroke-width="1"/>
+<path d="M1182,230 L1182,213.1 A16.9,16.9 0 0 1 1190.5,215.3 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1209.5,182.4 A54.9,54.9 0 0 1 1229.6,202.5 Z" fill="#8C1D18" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1220.8,207.6 A44.8,44.8 0 0 1 1226.8,230 Z" fill="#1F4E79" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1214.8,230 A32.8,32.8 0 0 1 1210.4,246.4 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1192.4,236 A12,12 0 0 1 1188,240.4 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1195.4,253.2 A26.8,26.8 0 0 1 1182,256.8 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1182,255.4 A25.4,25.4 0 0 1 1169.3,252 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1176,240.4 A12,12 0 0 1 1171.6,236 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1171.6,236 A12,12 0 0 1 1170,230 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1139.6,230 A42.4,42.4 0 0 1 1145.3,208.8 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1154.5,214.1 A31.7,31.7 0 0 1 1166.1,202.5 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M1182,230 L1170,209.2 A24,24 0 0 1 1182,206 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<text x="1182" y="320" font-size="12" fill="#8C1D18" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1st Explorer 26%</text>
+<text x="1182" y="336" font-size="12" fill="#1F4E79" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2nd Sage 17%</text>
+<rect x="1132" y="346" width="100" height="8" fill="#FFFFFF" stroke="#D9D6CF" stroke-width="1"/>
+<rect x="1132" y="346" width="84" height="8" fill="#1C1C1C"/>
+<line x1="1182" y1="343" x2="1182" y2="357" stroke="#5F5A54" stroke-width="1.2"/>
+<text x="1182" y="370" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">top score 84 (Single)</text>
+<text x="322" y="422" font-size="13" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1 Jan 2024</text>
+<text x="322" y="437" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">about page</text>
+<circle cx="322" cy="520" r="24" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="322" cy="520" r="34" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="322" cy="520" r="48.1" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="322" cy="520" r="68" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="520" x2="322" y2="452" stroke="#8A877F" stroke-width="1"/>
+<line x1="322" y1="520" x2="356" y2="461.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="520" x2="380.9" y2="486" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="520" x2="390" y2="520" stroke="#8A877F" stroke-width="1"/>
+<line x1="322" y1="520" x2="380.9" y2="554" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="520" x2="356" y2="578.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="520" x2="322" y2="588" stroke="#8A877F" stroke-width="1"/>
+<line x1="322" y1="520" x2="288" y2="578.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="520" x2="263.1" y2="554" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="520" x2="254" y2="520" stroke="#8A877F" stroke-width="1"/>
+<line x1="322" y1="520" x2="263.1" y2="486" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="322" y1="520" x2="288" y2="461.1" stroke="#D9D6CF" stroke-width="1"/>
+<path d="M322,520 L322,508.8 A11.2,11.2 0 0 1 327.6,510.3 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L347.1,476.6 A50.1,50.1 0 0 1 365.4,494.9 Z" fill="#8C1D18" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L359.6,498.3 A43.4,43.4 0 0 1 365.4,520 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L366.1,520 A44.1,44.1 0 0 1 360.2,542.1 Z" fill="#1F4E79" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L340.2,530.5 A21,21 0 0 1 332.5,538.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L338.8,549.1 A33.6,33.6 0 0 1 322,553.6 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L322,535.9 A15.9,15.9 0 0 1 314.1,533.7 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L317.1,528.4 A9.7,9.7 0 0 1 313.6,524.9 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L311.1,526.3 A12.5,12.5 0 0 1 309.5,520 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L291.3,520 A30.7,30.7 0 0 1 295.4,504.7 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L287.7,500.2 A39.6,39.6 0 0 1 302.2,485.7 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M322,520 L310.8,500.6 A22.4,22.4 0 0 1 322,497.6 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<text x="322" y="610" font-size="12" fill="#8C1D18" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1st Explorer 22%</text>
+<text x="322" y="626" font-size="12" fill="#1F4E79" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2nd Hero 17%</text>
+<rect x="272" y="636" width="100" height="8" fill="#FFFFFF" stroke="#D9D6CF" stroke-width="1"/>
+<rect x="272" y="636" width="80" height="8" fill="#1C1C1C"/>
+<line x1="322" y1="633" x2="322" y2="647" stroke="#5F5A54" stroke-width="1.2"/>
+<text x="322" y="660" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">top score 80 (Single)</text>
+<text x="494" y="422" font-size="13" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">30 Nov 2026</text>
+<text x="494" y="437" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">about page</text>
+<circle cx="494" cy="520" r="24" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="494" cy="520" r="34" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="494" cy="520" r="48.1" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<circle cx="494" cy="520" r="68" fill="none" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="520" x2="494" y2="452" stroke="#8A877F" stroke-width="1"/>
+<line x1="494" y1="520" x2="528" y2="461.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="520" x2="552.9" y2="486" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="520" x2="562" y2="520" stroke="#8A877F" stroke-width="1"/>
+<line x1="494" y1="520" x2="552.9" y2="554" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="520" x2="528" y2="578.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="520" x2="494" y2="588" stroke="#8A877F" stroke-width="1"/>
+<line x1="494" y1="520" x2="460" y2="578.9" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="520" x2="435.1" y2="554" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="520" x2="426" y2="520" stroke="#8A877F" stroke-width="1"/>
+<line x1="494" y1="520" x2="435.1" y2="486" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="494" y1="520" x2="460" y2="461.1" stroke="#D9D6CF" stroke-width="1"/>
+<path d="M494,520 L494,507.6 A12.4,12.4 0 0 1 500.2,509.2 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L518.6,477.5 A49.1,49.1 0 0 1 536.5,495.4 Z" fill="#8C1D18" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L529.7,499.4 A41.2,41.2 0 0 1 535.2,520 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L523.4,520 A29.4,29.4 0 0 1 519.5,534.7 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L503.6,525.6 A11.1,11.1 0 0 1 499.6,529.6 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L517.3,560.3 A46.5,46.5 0 0 1 494,566.5 Z" fill="#1F4E79" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L494,539.3 A19.3,19.3 0 0 1 484.4,536.7 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L489.2,528.3 A9.6,9.6 0 0 1 485.7,524.8 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L485.7,524.8 A9.6,9.6 0 0 1 484.4,520 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L466.8,520 A27.2,27.2 0 0 1 470.4,506.4 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L460,500.3 A39.3,39.3 0 0 1 474.3,486 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<path d="M494,520 L476,488.8 A36,36 0 0 1 494,484 Z" fill="#8A877F" stroke="#FAF7F2" stroke-width="1.2"/>
+<text x="494" y="610" font-size="12" fill="#8C1D18" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1st Explorer 21%</text>
+<text x="494" y="626" font-size="12" fill="#1F4E79" text-anchor="middle" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2nd Magician 19%</text>
+<rect x="444" y="636" width="100" height="8" fill="#FFFFFF" stroke="#D9D6CF" stroke-width="1"/>
+<rect x="444" y="636" width="78" height="8" fill="#1C1C1C"/>
+<line x1="494" y1="633" x2="494" y2="647" stroke="#5F5A54" stroke-width="1.2"/>
+<text x="494" y="660" font-size="10.5" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">top score 78 (Mixed)</text>
+<line x1="32" y1="750" x2="1248" y2="750" stroke="#D9D6CF" stroke-width="1"/>
+<text x="32" y="772" font-size="12" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Data: research/brand-breakdowns/data/readings.jsonl, 8 dated texts for NASA. Middle of three readings. Outer ring = 40% share in every panel. Bar under each rose: top score, mark at 50.</text>
+</svg>

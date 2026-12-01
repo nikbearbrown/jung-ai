@@ -143,6 +143,9 @@ build the world that personality lives in.
 | [docs/existing-material.md](docs/existing-material.md) | What the Branding and AI book, Madison and the films already hold: shadows for all 12, the five-input reading, where brand mappings disagree, and what is missing |
 | [docs/consistency-second-axis.md](docs/consistency-second-axis.md) | Research notes: consistency as a second axis (does this sound like our other copy, or like another brand), with methods, validation and open decisions |
 | [assignments/](assignments/) | Every INFO 7375 Branding and AI assignment worked with Jung AI as the project, including a pipeline that was built and run |
+| [research/expert-mappings/](research/expert-mappings/) | 177 brand-to-archetype assignments transcribed from 12 published archetype wheels |
+| [research/brand-breakdowns/](research/brand-breakdowns/) | Do the published mappings hold? Nike, NASA, Apple and Dove scored on their own text, by genre and over time, plus the published evidence |
+| [research/blend-visualizations/](research/blend-visualizations/) | Ways to show a blend and its change over time: Nightingale roses, stacked shares, rank charts, dot-and-range, an interactive explorer |
 
 The first six files in `docs/` were transcribed on 30 November 2026 from the two Figma files linked at the top.
 The Figma files are the source; if they change, these files need updating.

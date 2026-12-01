@@ -1,0 +1,296 @@
+{
+ "wheel_rows": 177,
+ "wheel_sources": 12,
+ "wheel_rows_from_fashion_only_wheel_w10": 45,
+ "distinct_brands_on_wheels": 105,
+ "brands_on_one_wheel_only": 78,
+ "brands_on_two_or_more_wheels": 27,
+ "unanimous_among_multi": 24,
+ "split_among_multi": [
+  {
+   "brand": "Chanel",
+   "archetypes": "Lover 3; Ruler 1"
+  },
+  {
+   "brand": "Dior",
+   "archetypes": "Lover 2; Hero 1"
+  },
+  {
+   "brand": "National Geographic",
+   "archetypes": "Explorer 1; Sage 1"
+  }
+ ],
+ "most_repeated": [
+  {
+   "brand": "Dove",
+   "wheels": 9,
+   "archetypes": "Innocent 9"
+  },
+  {
+   "brand": "Nike",
+   "wheels": 8,
+   "archetypes": "Hero 8"
+  },
+  {
+   "brand": "Rolex",
+   "wheels": 8,
+   "archetypes": "Ruler 8"
+  },
+  {
+   "brand": "Apple",
+   "wheels": 7,
+   "archetypes": "Creator 7"
+  },
+  {
+   "brand": "Disney",
+   "wheels": 7,
+   "archetypes": "Magician 7"
+  },
+  {
+   "brand": "Harley-Davidson",
+   "wheels": 5,
+   "archetypes": "Rebel 5"
+  },
+  {
+   "brand": "IKEA",
+   "wheels": 5,
+   "archetypes": "Everyman 5"
+  },
+  {
+   "brand": "Chanel",
+   "wheels": 4,
+   "archetypes": "Lover 3; Ruler 1"
+  },
+  {
+   "brand": "TED",
+   "wheels": 4,
+   "archetypes": "Sage 4"
+  },
+  {
+   "brand": "M&M's",
+   "wheels": 4,
+   "archetypes": "Jester 4"
+  },
+  {
+   "brand": "The North Face",
+   "wheels": 4,
+   "archetypes": "Explorer 4"
+  }
+ ],
+ "nina_board_brands": 96,
+ "book_brands": 31,
+ "brands_on_wheels_and_nina": 45,
+ "wheels_vs_nina": {
+  "agree": 40,
+  "disagree": 2,
+  "partly": 3
+ },
+ "wheels_vs_nina_not_agree": [
+  {
+   "brand": "Apple",
+   "wheels": "Creator 7",
+   "nina": "Magician"
+  },
+  {
+   "brand": "Chanel",
+   "wheels": "Lover 3; Ruler 1",
+   "nina": "Lover"
+  },
+  {
+   "brand": "Dior",
+   "wheels": "Lover 2; Hero 1",
+   "nina": "Lover"
+  },
+  {
+   "brand": "National Geographic",
+   "wheels": "Explorer 1; Sage 1",
+   "nina": "Explorer"
+  },
+  {
+   "brand": "Louis Vuitton",
+   "wheels": "Everyman 1",
+   "nina": "Ruler"
+  }
+ ],
+ "brands_on_wheels_and_book": 21,
+ "wheels_vs_book": {
+  "agree": 19,
+  "disagree": 1,
+  "partly": 1
+ },
+ "wheels_vs_book_not_agree": [
+  {
+   "brand": "Apple",
+   "wheels": "Creator 7",
+   "book": "Rebel (early) / Magician (mature) / Ruler (arguably now)"
+  },
+  {
+   "brand": "Chanel",
+   "wheels": "Lover 3; Ruler 1",
+   "book": "Lover"
+  }
+ ],
+ "nina_vs_book": {
+  "agree": 27,
+  "partly": 1,
+  "disagree": 1
+ },
+ "nina_vs_book_not_agree": [
+  {
+   "brand": "Apple",
+   "nina": "Magician",
+   "book": "Rebel (early) / Magician (mature) / Ruler (arguably now)"
+  },
+  {
+   "brand": "Pixar",
+   "nina": "Magician",
+   "book": "Creator"
+  }
+ ],
+ "focus_brands": {
+  "Nike": {
+   "wheel_sources": 8,
+   "wheel_archetypes": "Hero 8",
+   "wheel_source_ids": "w02 w03 w05 w06 w07 w08 w11 w13",
+   "nina_board": "Hero",
+   "book": "Hero"
+  },
+  "NASA": {
+   "wheel_sources": 1,
+   "wheel_archetypes": "Explorer 1",
+   "wheel_source_ids": "w03",
+   "nina_board": "",
+   "book": ""
+  },
+  "Apple": {
+   "wheel_sources": 7,
+   "wheel_archetypes": "Creator 7",
+   "wheel_source_ids": "w02 w03 w05 w06 w08 w11 w13",
+   "nina_board": "Magician",
+   "book": "Rebel (early) / Magician (mature) / Ruler (arguably now)"
+  },
+  "Dove": {
+   "wheel_sources": 9,
+   "wheel_archetypes": "Innocent 9",
+   "wheel_source_ids": "w02 w03 w05 w06 w08 w09 w11 w12 w13",
+   "nina_board": "Innocent",
+   "book": "Innocent"
+  }
+ },
+ "motivation_wheels_with_groups": 10,
+ "motivation_partitions": [
+  {
+   "partition": "Caregiver+Creator+Ruler | Everyman+Lover+Jester | Hero+Rebel+Magician | Innocent+Explorer+Sage",
+   "wheels": 9
+  },
+  {
+   "partition": "Everyman+Lover+Jester | Explorer+Sage+Creator | Hero+Rebel+Magician | Innocent+Caregiver+Ruler",
+   "wheels": 1
+  }
+ ],
+ "motivation_same_partition_as_mark_pearson": [
+  "w04",
+  "w05",
+  "w06",
+  "w08",
+  "w09",
+  "w10",
+  "w11",
+  "w12",
+  "w13"
+ ],
+ "motivation_labels_by_triple": {
+  "Caregiver+Creator+Ruler": {
+   "Stability": 2,
+   "Provide structure": 4,
+   "Control": 1,
+   "Need for stability": 1,
+   "Provides structure": 1
+  },
+  "Innocent+Caregiver+Ruler": {
+   "Protection": 1
+  },
+  "Hero+Rebel+Magician": {
+   "Achievement": 1,
+   "Legacy": 2,
+   "Leave legacy": 2,
+   "Leave a mark": 2,
+   "Pursuit of mastery": 1,
+   "Adventure": 1,
+   "Leaves a mark": 1
+  },
+  "Innocent+Explorer+Sage": {
+   "Spirituality": 1,
+   "Explore spirituality": 2,
+   "Enlightenment": 2,
+   "Seek a better world": 1,
+   "Quest for discovery": 1,
+   "Explore purpose": 1,
+   "Spiritual journey": 1
+  },
+  "Explorer+Sage+Creator": {
+   "Evolution": 1
+  },
+  "Everyman+Lover+Jester": {
+   "Connection": 4,
+   "Pursue connection": 1,
+   "Connect to others": 3,
+   "Desire for connection": 1,
+   "Connects to others": 1
+  }
+ },
+ "wheel_overlap": {
+  "general_wheels": 11,
+  "pairs_of_wheels": 55,
+  "identical_assignments_between_two_wheels_max": {
+   "count_of_12": 9,
+   "wheels": [
+    "w02",
+    "w08"
+   ]
+  },
+  "identical_assignments_median": 4,
+  "pairs_of_wheels_sharing_6_or_more_of_12": 9,
+  "top_5": [
+   {
+    "wheels": [
+     "w02",
+     "w08"
+    ],
+    "identical_of_12": 9
+   },
+   {
+    "wheels": [
+     "w05",
+     "w13"
+    ],
+    "identical_of_12": 7
+   },
+   {
+    "wheels": [
+     "w08",
+     "w13"
+    ],
+    "identical_of_12": 6
+   },
+   {
+    "wheels": [
+     "w05",
+     "w12"
+    ],
+    "identical_of_12": 6
+   },
+   {
+    "wheels": [
+     "w05",
+     "w08"
+    ],
+    "identical_of_12": 6
+   }
+  ],
+  "splits_that_involve_the_fashion_wheel_w10": [
+   "Chanel",
+   "Dior"
+  ]
+ }
+}

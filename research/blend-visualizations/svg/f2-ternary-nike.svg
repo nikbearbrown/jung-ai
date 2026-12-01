@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img">
+<title>Nike: where each text sits among its top three</title>
+<desc>Ternary plot. A dot near a corner is mostly that archetype. A dot in the middle is in thirds. Data: research/brand-breakdowns/data/readings.jsonl, 7 texts for Nike. Corners are the brand's three strongest archetypes by mean middle score. The other nine are left out, so read the cover figure.</desc>
+<rect x="0" y="0" width="1200" height="720" fill="#FAF7F2"/>
+<text x="32" y="46" font-size="24" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif">Nike: where each text sits among its top three</text>
+<text x="32" y="70" font-size="13.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Ternary plot. A dot near a corner is mostly that archetype. A dot in the middle is in thirds.</text>
+<polygon points="300,150 80,531.1 520,531.1" fill="#FFFFFF" stroke="#1C1C1C" stroke-width="1.5"/>
+<line x1="124" y1="454.8" x2="476" y2="454.8" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="432" y1="531.1" x2="256" y2="226.2" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="344" y1="226.2" x2="168" y2="531.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="168" y1="378.6" x2="432" y2="378.6" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="344" y1="531.1" x2="212" y2="302.4" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="388" y1="302.4" x2="256" y2="531.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="212" y1="302.4" x2="388" y2="302.4" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="256" y1="531.1" x2="168" y2="378.6" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="432" y1="378.6" x2="344" y2="531.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="256" y1="226.2" x2="344" y2="226.2" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="168" y1="531.1" x2="124" y2="454.8" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="476" y1="454.8" x2="432" y2="531.1" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="294" y1="404" x2="306" y2="404" stroke="#8A877F" stroke-width="1.2"/>
+<line x1="300" y1="398" x2="300" y2="410" stroke="#8A877F" stroke-width="1.2"/>
+<text x="300" y="120" font-size="15" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif">Hero</text>
+<text x="300" y="137" font-size="11" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">100% here</text>
+<text x="80" y="555.1" font-size="15" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif">Creator</text>
+<text x="80" y="571.1" font-size="11" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">100% here</text>
+<text x="520" y="555.1" font-size="15" fill="#1C1C1C" text-anchor="middle" font-weight="700" font-family="'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif">Caregiver</text>
+<text x="520" y="571.1" font-size="11" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">100% here</text>
+<text x="300" y="605.1" font-size="12" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">The cross is an even three-way split. Grid lines are 20% steps.</text>
+<text x="640" y="126" font-size="14" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Each numbered dot is one text</text>
+<text x="640" y="144" font-size="11.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Hero / Creator / Caregiver, as % of the three, then how much of the whole blend they cover</text>
+<polyline points="350.5,330.2 356.1,326.1 205.7,385.9 328.9,487.3 271.7,471.2 271.1,350.6 264.2,431" fill="none" stroke="#8A877F" stroke-width="1.5"/>
+<text x="300" y="623.1" font-size="12" fill="#5F5A54" text-anchor="middle" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">The line joins the texts in date order, 1 first.</text>
+<circle cx="350.5" cy="330.2" r="5.5" fill="#1C1C1C" stroke="#FAF7F2" stroke-width="1.5"/>
+<text x="360.5" y="322.2" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" stroke="#FAF7F2" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="640" y="172" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1</text>
+<text x="666" y="172" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">9 Aug 2002, about page</text>
+<text x="666" y="186" font-size="11.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">53 / 12 / 35   covers 50% of the blend, top score 78</text>
+<circle cx="356.1" cy="326.1" r="5.5" fill="#1C1C1C" stroke="#FAF7F2" stroke-width="1.5"/>
+<text x="346.1" y="342.1" font-size="12.5" fill="#1C1C1C" text-anchor="end" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" stroke="#FAF7F2" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">2</text>
+<text x="640" y="202" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+<text x="666" y="202" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">10 Jan 2006, about page</text>
+<text x="666" y="216" font-size="11.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">54 / 10 / 36   covers 48% of the blend, top score 78</text>
+<circle cx="205.7" cy="385.9" r="5.5" fill="#1C1C1C" stroke="#FAF7F2" stroke-width="1.5"/>
+<text x="215.7" y="377.9" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" stroke="#FAF7F2" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">3</text>
+<text x="640" y="232" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3</text>
+<text x="666" y="232" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">3 Jan 2010, about page</text>
+<text x="666" y="246" font-size="11.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">38 / 52 / 10   covers 47% of the blend, top score 66</text>
+<circle cx="328.9" cy="487.3" r="5.5" fill="#1C1C1C" stroke="#FAF7F2" stroke-width="1.5"/>
+<text x="338.9" y="479.3" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" stroke="#FAF7F2" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">4</text>
+<text x="640" y="262" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">4</text>
+<text x="666" y="262" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1 Jan 2013, about page</text>
+<text x="666" y="276" font-size="11.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">11 / 38 / 51   covers 50% of the blend, top score 62</text>
+<circle cx="271.7" cy="471.2" r="5.5" fill="#1C1C1C" stroke="#FAF7F2" stroke-width="1.5"/>
+<text x="281.7" y="463.2" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" stroke="#FAF7F2" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">5</text>
+<text x="640" y="292" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">5</text>
+<text x="666" y="292" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">15 Jan 2017, about page</text>
+<text x="666" y="306" font-size="11.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">16 / 49 / 36   covers 46% of the blend, top score 68</text>
+<circle cx="271.1" cy="350.6" r="5.5" fill="#1C1C1C" stroke="#FAF7F2" stroke-width="1.5"/>
+<text x="281.1" y="342.6" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" stroke="#FAF7F2" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">6</text>
+<text x="640" y="322" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">6</text>
+<text x="666" y="322" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">1 Jan 2021, about page</text>
+<text x="666" y="336" font-size="11.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">47 / 33 / 20   covers 47% of the blend, top score 72</text>
+<circle cx="264.2" cy="431" r="5.5" fill="#1C1C1C" stroke="#FAF7F2" stroke-width="1.5"/>
+<text x="274.2" y="423" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" stroke="#FAF7F2" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">7</text>
+<text x="640" y="352" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="700" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">7</text>
+<text x="666" y="352" font-size="12.5" fill="#1C1C1C" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">30 Nov 2026, about page</text>
+<text x="666" y="366" font-size="11.5" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">26 / 45 / 29   covers 48% of the blend, top score 72</text>
+<line x1="32" y1="680" x2="1168" y2="680" stroke="#D9D6CF" stroke-width="1"/>
+<text x="32" y="702" font-size="12" fill="#5F5A54" text-anchor="start" font-weight="400" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Data: research/brand-breakdowns/data/readings.jsonl, 7 texts for Nike. Corners are the brand's three strongest archetypes by mean middle score. The other nine are left out, so read the cover figure.</text>
+</svg>
