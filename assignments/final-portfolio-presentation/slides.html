@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jung AI: brand portfolio presentation</title>
+<style>
+:root{--ink:#1C1C1C;--paper:#FAF7F2;--red:#8C1D18;--blue:#1F4E79;--stone:#5F5A54;--graphite:#8A877F;--rule:#D9D6CF;--white:#FFFFFF;
+--serif:"Source Serif 4","Source Serif Pro",Georgia,"Times New Roman",serif;--sans:Inter,"Helvetica Neue",Arial,sans-serif;--base:32px;--small:26px}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1C1C1C;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center center}
+.slide{position:absolute;left:0;top:0;width:1280px;height:720px;background:var(--paper);color:var(--ink);padding:38px 60px 34px;display:none;flex-direction:column;font-family:var(--sans);font-size:var(--base);line-height:1.22;overflow:hidden;border-top:10px solid var(--red)}
+.slide.on{display:flex}
+h1,h2{font-family:var(--serif);font-weight:600;margin:0 0 22px;line-height:1.1;letter-spacing:-0.01em}
+h1{font-size:76px} h2{font-size:54px}
+p{margin:0 0 16px} ul{margin:0;padding:0;list-style:none} li{margin:0 0 16px;padding-left:34px;position:relative}
+li:before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;background:var(--red)}
+.cols{display:flex;gap:40px;flex:1;min-height:0;align-items:flex-start}
+.cols>div{flex:1;min-width:0}
+.fig{border:1px solid var(--rule);background:var(--white);padding:8px;display:block;max-width:100%;max-height:100%}
+img{display:block;max-width:100%}
+.red{color:var(--red)} .blue{color:var(--blue)} .stone{color:var(--stone)} .small{font-size:var(--small)}
+.kicker{font-weight:700;color:var(--red);margin:0 0 10px}
+.flag{display:inline-block;border:3px dashed var(--red);color:var(--red);font-weight:700;padding:6px 16px;background:var(--white);margin:6px 0}
+.stat{font-family:var(--serif);font-weight:600;font-size:66px;line-height:1;color:var(--red);margin:0 0 6px}
+.sw{display:flex;flex-wrap:wrap;gap:10px}.sw div{width:136px;height:92px;padding:8px;font-size:20px;line-height:1.15;font-weight:700;border:1px solid var(--rule);display:flex;flex-direction:column;justify-content:flex-end}
+.grow{flex:1;min-height:0}
+.notes{display:none}
+#notesbar{position:fixed;left:0;right:0;bottom:0;max-height:45%;overflow:auto;background:#fff;color:#1C1C1C;font:18px/1.45 Inter,Arial,sans-serif;padding:14px 22px;border-top:4px solid #8C1D18;display:none;z-index:9}
+#notesbar.on{display:block}
+#hint{position:fixed;right:10px;top:6px;color:#8A877F;font:13px Inter,Arial,sans-serif;z-index:9}
+@page{size:1280px 720px;margin:0}
+@media print{html,body{height:auto;overflow:visible;background:none}#stage{position:static;transform:none!important;width:1280px;height:auto}
+.slide{display:flex!important;position:relative;break-after:page;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#notesbar,#hint{display:none!important}}
+</style></head><body>
+<div id="hint"></div><div id="stage">
+<section class="slide" id="s1" aria-label="Slide 1">
+<img src="../08-visual-identity-and-wireframes/logos/jung-ai-lockup-horizontal.svg" alt="Jung AI logo: a twelve-spoke wheel and the name" style="height:120px;margin:6px 0 30px">
+<h1>Know who your brand sounds like.</h1>
+<p style="font-size:36px;max-width:1040px">Jung AI reads a piece of brand copy and tells you which of the 12 brand archetypes it sounds like, how sure it is, and whether the personality is single, mixed or confused.</p>
+<div class="grow"></div>
+<p class="stone small">Brand portfolio · Path B: the tool as a startup brand · [Presenter name] · A Humanitarians AI project led by Nik Bear Brown · Strategy and wireframes by Nina</p>
+<aside class="notes"><p><b>Time:</b> 0:00 to 0:25</p><p><b>Say:</b> This is Jung AI. Path B: our tool as a startup brand. In one sentence: Jung AI reads a piece of brand copy and tells you which of the twelve brand archetypes it sounds like, how sure it is, and whether the personality is single, mixed or confused. The key thought is six words. Know who your brand sounds like.</p><p><b>Sources:</b> Name, one sentence, key thought: <code>assignments/README.md</code>, fixed decisions. "Jung AI" is a working name pending a trademark attorney's review; reserve name Twelvespoke (<code>assignments/07-brand-strategy-and-naming/README.md</code>). Presenter name: NOT DONE: needs a person.</p></aside>
+</section>
+<section class="slide" id="s2" aria-label="Slide 2">
+<h2>Where it sits, and what makes it ours</h2>
+<p class="kicker">Position</p>
+<p style="font-family:var(--serif);font-size:38px;line-height:1.2">For teams and people who already know the voice they want, Jung AI is the check that reads the copy itself and shows who it sounds like, with the evidence.</p>
+<div class="cols" style="margin-top:14px"><div><p class="kicker">Promise</p><p>You will always see the evidence.</p></div>
+<div><p class="kicker">Ours</p><p>It shows its doubt: three readings, and the range.</p></div></div>
+<div><span class="flag small">What makes it yours, in your words: NOT DONE: needs a person</span></div>
+<aside class="notes"><p><b>Time:</b> 0:25 to 1:00</p><p><b>Say:</b> Our position: for teams and people who already know the voice they want, Jung AI is the check that reads the copy itself and shows who it sounds like, with the evidence. Guardrail tools check rules. Quizzes ask what you intend. We read the draft. The promise is short: you will always see the evidence. And what makes this brand ours is that it also shows its doubt. We measured that one reading is not stable, so the product reads three times and puts the range on the screen. [Presenter: add one true sentence of your own here on why this is yours.]</p><p><b>Sources:</b> Position in one sentence, brand promise: <code>assignments/07-brand-strategy-and-naming/README.md</code>, Part 1B. No item named "brand essence" exists in the record; the key thought (slide 1) and the promise stand in for it, and the team should confirm. Three readings: <code>assignments/06a-wrap-your-tool/app/engine.py</code>. The personal line is NOT DONE: needs a person; nothing is invented for it.</p></aside>
+</section>
+<section class="slide" id="s3" aria-label="Slide 3">
+<h2>Identity: the Sage, with a Caregiver's manner</h2>
+<div class="cols" style="flex:0 0 auto;align-items:center;margin-bottom:16px"><div style="flex:0 0 130px"><img src="../08-visual-identity-and-wireframes/logos/jung-ai-icon.svg" alt="The logo: twelve spokes, two longer" style="width:130px"></div>
+<div><p style="margin:0"><b>Why Sage:</b> it explains and shows evidence. <b>Why Caregiver:</b> results describe the writing, never the person. <b>Logo:</b> twelve spokes; the two long ones are the blend we intend.</p></div></div>
+<div class="sw"><div style="background:#1C1C1C;color:#FAF7F2">Ink<br>#1C1C1C</div><div style="background:#FAF7F2;color:#1C1C1C">Paper<br>#FAF7F2</div><div style="background:#8C1D18;color:#FAF7F2">Deep Red<br>#8C1D18</div><div style="background:#1F4E79;color:#FAF7F2">Ink Blue<br>#1F4E79</div><div style="background:#5F5A54;color:#FAF7F2">Stone<br>#5F5A54</div><div style="background:#8A877F;color:#1C1C1C">Graphite<br>#8A877F</div><div style="background:#D9D6CF;color:#1C1C1C">Rule<br>#D9D6CF</div><div style="background:#FFFFFF;color:#1C1C1C">White<br>#FFFFFF</div></div>
+<div class="cols" style="margin-top:20px"><div><p class="kicker small">Primary type: headings</p><p style="font-family:var(--serif);font-weight:600;font-size:44px;margin:0">Source Serif 4</p></div>
+<div><p class="kicker small">Secondary type: body and numbers</p><p style="font-size:44px;margin:0">Inter</p></div></div>
+<aside class="notes"><p><b>Time:</b> 1:00 to 1:30</p><p><b>Say:</b> The identity. Our archetype is the Sage, with a Caregiver's manner. Sage, because the product explains and shows evidence. Caregiver, because pasting your own writing is personal, and a result describes the writing, never the person. The logo is a wheel of twelve spokes. The two long ones are the blend we intend. The palette is ink on paper, one deep red used like an editor's pen, and one ink blue for the second archetype. Headings are Source Serif 4. Everything else is Inter.</p><p><b>Sources:</b> All from <code>assignments/08-visual-identity-and-wireframes/README.md</code>: archetype reasons (also Assignment 7), logo concept 1, the eight hex values, the two typefaces. Every text pair passes WCAG AA: <code>assignments/08-visual-identity-and-wireframes/style-guide/contrast-report.md</code>. Not measured: Jung AI's own copy read Sage first and Rebel second in the one run so far (<code>assignments/06a-wrap-your-tool/runs/resp-06-browser-sample.json</code>), so the Caregiver spoke is an intention, not a result. If Source Serif 4 is not installed on the presenting computer the headings fall back to Georgia.</p></aside>
+</section>
+<section class="slide" id="s4" aria-label="Slide 4">
+<h2>Visual identity: evidence on the page</h2>
+<div class="cols"><div style="flex:0 0 760px"><img class="fig" src="../09-digital-presence/visuals/01-three-labels-three-shapes.svg" alt="Three wheels showing the shapes of a Single, a Mixed and a Confused result"></div>
+<div><ul><li>Text first, thin rules</li><li>One chart: the wheel</li><li>Position, not color, names the archetype</li></ul></div></div>
+<aside class="notes"><p><b>Time:</b> 1:30 to 1:38</p><p><b>Say:</b> The visual identity is text first, with thin rules and one chart: the wheel. Position, not color, tells you which archetype.</p><p><b>Sources:</b> Image: <code>assignments/09-digital-presence/visuals/01-three-labels-three-shapes.svg</code>. Chart rules: <code>assignments/08-visual-identity-and-wireframes/README.md</code>, style guide. The three wheels use illustrative scores, as the image itself says; they are not output from real copy.</p></aside>
+</section>
+<section class="slide" id="s5" aria-label="Slide 5">
+<h2>Proposed revision: “Twelve cells”</h2>
+<div class="cols"><div style="flex:0 0 770px"><img class="fig" src="../11-make-it-yours/revised/before-and-after.svg" alt="Before and after: the Assignment 8 identity beside the proposed Twelve cells identity"></div>
+<div><p>Obsidian, blood red, warm clay. Oswald, Inter, JetBrains Mono.</p><div class="flag small">A recommendation. The team has not chosen it. This deck uses the applied identity.</div></div></div>
+<aside class="notes"><p><b>Time:</b> 1:38 to 1:45</p><p><b>Say:</b> One proposed revision, from Assignment 11: Twelve cells. It is a recommendation. The team has not chosen it yet, so today you are seeing the identity that is actually applied.</p><p><b>Sources:</b> <code>assignments/11-make-it-yours/README.md</code> and <code>revised/before-and-after.svg</code>. Revised palette: Obsidian #1B1B1B, White #FFFFFF, Blood Red #7A0000, Warm Clay #A89068, Walnut #5C4520, Dim Gray #4A4D4F, Mist #797C7F, Clay Wash #F3EDE2. The brief asks the final to be presented in the Assignment 11 identity. That is not done here because the team has not chosen it: NOT DONE: needs a person (the decision), then restyle the site, the tool and this deck.</p></aside>
+</section>
+<section class="slide" id="s6" aria-label="Slide 6">
+<p class="kicker">Demo 1 · live · 1:45</p><h2>The site: six pages</h2>
+<div class="cols"><div style="flex:0 0 600px"><img class="fig" src="assets/site-index.png" alt="Screenshot of the local home page: Know who your brand sounds like, with three buttons"></div>
+<div><ul><li>Home: value proposition and call to action</li><li>What’s an Archetype?</li><li>The 12 Archetypes</li><li>Maya’s Story (illustrative)</li><li>How It Works</li><li>Not built yet</li></ul>
+<div class="flag small">Runs on this computer. No public URL yet.</div></div></div>
+<aside class="notes"><p><b>Time:</b> 1:45 to 3:30</p><p><b>Say:</b> Demo one: the site. [Switch to the browser. Follow the Demo 1 script in the README.] The home page leads with the value proposition, know who your brand sounds like, and the call to action, Try JungAI. Then What's an Archetype, the twelve archetypes, Maya's Story, which is labeled as an illustration, and How It Works. The call to action lands on a page that says plainly: this part is not built yet.</p><p><b>Sources:</b> Site: <code>assignments/09-digital-presence/site/</code>, six pages, checked in <code>assignments/09-digital-presence/site-check-output.txt</code>. Fallback image: <code>assets/site-index.png</code> and appendix slide 12, taken from the local files with headless Chrome on 30 November 2026. A hosted live site is NOT DONE: needs a person. The home page notice still says the first version has no screen; since then a local test screen was built (Assignment 6A). The site text was not changed.</p></aside>
+</section>
+<section class="slide" id="s7" aria-label="Slide 7">
+<h2>Social and résumés</h2>
+<div class="cols"><div><p class="kicker small">LinkedIn: header drawn, post drafted</p><img class="fig" src="../09-digital-presence/linkedin/linkedin-header-1584x396.svg" alt="LinkedIn header in the Jung AI identity"></div>
+<div><p class="kicker small">Substack “Who It Sounds Like”: banner and article drafted</p><img class="fig" src="../10-brand-storytelling/visuals/substack-banner.svg" alt="Substack banner in the Jung AI identity"></div></div>
+<div><span class="flag small">Published posts and screenshots: NOT DONE: needs a person</span> <span class="flag small">Two résumés: NOT DONE: needs a person. A fact sheet stands in.</span></div>
+<aside class="notes"><p><b>Time:</b> 3:30 to 4:00</p><p><b>Say:</b> Social and résumés. A LinkedIn header is drawn and a post is drafted. A Substack publication, Who It Sounds Like, is planned, with a banner and a first article, Nobody's brand is one archetype. Neither is published. That takes a person and an account. A résumé belongs to a real person, so both résumés are placeholders, and a one-page fact sheet stands in for them.</p><p><b>Sources:</b> LinkedIn: <code>assignments/09-digital-presence/linkedin/</code>, <code>assignments/10-brand-storytelling/drafts/linkedin-post-a.md</code>. Substack: <code>assignments/10-brand-storytelling/drafts/article.md</code>, <code>visuals/substack-banner.svg</code>. Fact sheet: <code>assignments/09-digital-presence/fact-sheet/</code>. All in the Assignment 8 identity, not the revised one.</p></aside>
+</section>
+<section class="slide" id="s8" aria-label="Slide 8">
+<p class="kicker">Brand story · framework: The Quest</p><h2>Who does this copy sound like?</h2>
+<div class="cols"><div><p class="kicker small">Mission</p><p>A reading of personality, with the evidence shown.</p></div>
+<div><p class="kicker small">Obstacles</p><p>Experts disagree. A model can answer differently twice. Short copy says little.</p></div>
+<div><p class="kicker small">Goal, so far</p><p>Twelve scores come back, labeled Single, Mixed or Confused.</p></div></div>
+<p class="stone small">Values it carries: evidence before verdict · plain about limits</p>
+<aside class="notes"><p><b>Time:</b> 4:00 to 5:00</p><p><b>Say:</b> Our story uses The Quest: a mission, the obstacles, the goal. Here it is. Jung AI began with a question no dashboard answered: who does this copy sound like? Teams define a brand's personality with care, then lose it one post at a time. Their tools measure sentiment or check style rules. Our mission was a reading of personality, with the evidence shown. Three obstacles stood in the way. Experts disagree about archetypes. A language model can answer differently twice. Short copy says little. We built the first version anyway. Copy goes in, twelve scores come back, labeled Single, Mixed or Confused. The web version is drawn, not built. The question is now measurable. That story carries two of our values: evidence before verdict, and plain about limits. One update since it was written: a local test screen now exists. You are about to see it.</p><p><b>Sources:</b> Story 1, The Quest, 100 words, quoted as written: <code>assignments/10-brand-storytelling/drafts/story-1-the-quest.md</code>. Values: <code>assignments/07-brand-strategy-and-naming/README.md</code>, Part 1A. The story runs about 40 seconds aloud; the framing and the update fill the minute.</p></aside>
+</section>
+<section class="slide" id="s9" aria-label="Slide 9">
+<p class="kicker">Demo 2 · live · 3:00</p><h2>The tool, running</h2>
+<div class="cols"><div style="flex:0 0 560px"><img class="fig" src="assets/tool-paste-screen.png" alt="Screenshot of the local tool's Paste screen: What archetype does your copy express?"></div>
+<div><ul><li><b>1.</b> Three readings, and how steady they were</li><li><b>2.</b> The phrases behind the result, quoted</li><li><b>3.</b> The Voice Coach: lines pulling away from what you intend</li></ul>
+<p class="stone small">The brand in the tool: same palette and type, same Sage voice. “Evidence, not a verdict.”</p></div></div>
+<aside class="notes"><p><b>Time:</b> 5:00 to 7:00</p><p><b>Say:</b> Demo two: the tool, running on this computer. [Switch to the browser. Follow the Demo 2 script in the README.] I press Try a sample, which fills in Jung AI's own brief, and Analyze. While it reads: three assistants work in turn. One finds the phrases. One gives twelve scores. A written rule, not the AI, sets the label. A third compares the result with the archetype we intend. All of that happens three times. Feature one: the label, the top two, and the box that says how steady the three readings were. Feature two: every phrase behind the result, quoted from the copy and checked word for word. Feature three: the Voice Coach, which flags the lines pulling away from Sage and says why. It does not rewrite. And this is the brand inside the tool: the same paper, ink and red, the same typefaces, and the same voice. A result is evidence, not a verdict.</p><p><b>Sources:</b> Start command and steps: Demo 2 script in <code>README.md</code>; app in <code>assignments/06a-wrap-your-tool/app/</code>. A live run takes about 13 to 25 seconds and its scores will differ from the saved run; say so. Fallback: appendix slide 13 (<code>assets/tool-result-top.png</code>, <code>tool-phrases.png</code>, <code>tool-coach.png</code>, crops of <code>assignments/06a-wrap-your-tool/screenshots/02-completed-run.png</code>) and the saved reply <code>assignments/06a-wrap-your-tool/runs/resp-06-browser-sample.json</code>. A public tool link is NOT DONE: needs a person.</p></aside>
+</section>
+<section class="slide" id="s10" aria-label="Slide 10">
+<p class="kicker">Method · the project’s record, not a personal reflection</p><h2>What the measurements changed</h2>
+<div class="cols"><div><p class="stat">15 of 37</p><p>brands matched one strategist’s label. So we promise the evidence, not the right label.</p></div>
+<div><p class="stat">5 of 12</p><p>texts kept one label on three runs. So every check reads three times and shows the range.</p></div>
+<div><p class="stat">Open</p><p>A measurement that repeats exactly, against a brand’s own published copy. Not decided.</p></div></div>
+<aside class="notes"><p><b>Time:</b> 7:00 to 7:45</p><p><b>Say:</b> The method, and what measuring it changed. For 37 brands, our top archetype matched one strategist's label 15 times. That is agreement with one person, not accuracy. So we stopped promising the right label. We promise the evidence. Twelve texts were each read three times. Only 5 kept the same label. So every check now reads three times and shows the range. And one question is open: a second measurement that repeats exactly, comparing a draft with a brand's own published copy. The team has not decided on it.</p><p><b>Sources:</b> Counts: <code>assignments/04-scale-and-intelligence/runs/analysis.json</code> (<code>agreement_with_reference_labels</code>: 15 of 37, 18 of 37 in the top two; <code>consistency</code>: same_label_all_3 = 5 of 12, same_top_archetype_all_3 = 8 of 12, median_largest_score_swing = 22.5). Change of promise: <code>assignments/05-conductor-brief/README.md</code>, Parts 1 and 6B. Open direction: <code>docs/consistency-second-axis.md</code> and <code>agents/README.md</code> (designed, not implemented). This slide states what the work record shows. A person's own reflection on what they learned is NOT DONE: needs a person.</p></aside>
+</section>
+<section class="slide" id="s11" aria-label="Slide 11">
+<img src="../08-visual-identity-and-wireframes/logos/jung-ai-icon.svg" alt="" style="width:90px;margin-bottom:14px">
+<h1 style="font-size:64px">Know who your brand sounds like.</h1>
+<p>Project page: humanitarians.ai/jung-ai</p>
+<div><span class="flag small">Live site link: NOT DONE: needs a person</span></div>
+<div><span class="flag small">Tool demo link: NOT DONE: runs on this computer only</span></div>
+<div class="grow"></div>
+<p class="stone small">Strategy and wireframes by Nina · Project led by Nik Bear Brown · [Presenter name]</p>
+<aside class="notes"><p><b>Time:</b> 7:45 to 8:00</p><p><b>Say:</b> That is Jung AI. The site and the tool run on this computer today. Public links are the next step, and they are a person's decision. Know who your brand sounds like. Thank you.</p><p><b>Sources:</b> Project page URL: <code>assignments/09-digital-presence/README.md</code> (listed there, not fetched here). Hosting needs: <code>assignments/06a-wrap-your-tool/README.md</code>, "Tool URL".</p></aside>
+</section>
+<section class="slide" id="s12" aria-label="Slide 12">
+<p class="kicker">Appendix · site screenshots · local files, 30 November 2026</p><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px"><img class="fig" src="assets/site-index.png" alt="Screenshot of the local site page index"><img class="fig" src="assets/site-whats-an-archetype.png" alt="Screenshot of the local site page whats-an-archetype"><img class="fig" src="assets/site-archetypes.png" alt="Screenshot of the local site page archetypes"><img class="fig" src="assets/site-mayas-story.png" alt="Screenshot of the local site page mayas-story"><img class="fig" src="assets/site-how-it-works.png" alt="Screenshot of the local site page how-it-works"><img class="fig" src="assets/site-not-built-yet.png" alt="Screenshot of the local site page not-built-yet"></div><p class="stone small" style="margin-top:12px">Top of each page at 1280 px wide. Not a hosted site.</p>
+<aside class="notes"><p><b>Time:</b> not presented</p><p><b>Say:</b> Not presented. For the submission PDF and as the Demo 1 fallback.</p><p><b>Sources:</b> Screenshots taken with headless Chrome from <code>assignments/09-digital-presence/site/*.html</code> opened as local files. Saved in <code>assets/site-*.png</code>.</p></aside>
+</section>
+<section class="slide" id="s13" aria-label="Slide 13">
+<p class="kicker">Appendix · tool screenshots · real run ui-1796097028957</p>
+<div class="cols"><div><img class="fig" src="assets/tool-result-top.png" alt="Result: Single, Sage 78, Rebel 58, and the three readings"></div>
+<div><img class="fig" src="assets/tool-phrases.png" alt="The pasted copy with evidence phrases underlined and tagged" style="margin-bottom:12px"><img class="fig" src="assets/tool-coach.png" alt="Voice Coach: match with Sage, three lines pulling toward Rebel"></div></div>
+<p class="stone small" style="margin-top:10px">Crops of one real screenshot of the local build. No public link.</p>
+<aside class="notes"><p><b>Time:</b> not presented</p><p><b>Say:</b> Not presented. For the submission PDF and as the Demo 2 fallback.</p><p><b>Sources:</b> Crops of <code>assignments/06a-wrap-your-tool/screenshots/02-completed-run.png</code>; the numbers are in <code>assignments/06a-wrap-your-tool/runs/resp-06-browser-sample.json</code>.</p></aside>
+</section>
+<section class="slide" id="s14" aria-label="Slide 14">
+<p class="kicker">Appendix · what the submission PDF still needs</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:16px"><div style="border:3px dashed var(--red);background:#fff;padding:18px;height:220px"><p class="kicker small">Placeholder</p><p>Screenshot of the published LinkedIn post</p><p class="red small"><b>NOT DONE: needs a person</b></p></div><div style="border:3px dashed var(--red);background:#fff;padding:18px;height:220px"><p class="kicker small">Placeholder</p><p>Screenshot of the published Substack post</p><p class="red small"><b>NOT DONE: needs a person</b></p></div><div style="border:3px dashed var(--red);background:#fff;padding:18px;height:220px"><p class="kicker small">Placeholder</p><p>ATS-optimized résumé of a real person</p><p class="red small"><b>NOT DONE: needs a person</b></p></div><div style="border:3px dashed var(--red);background:#fff;padding:18px;height:220px"><p class="kicker small">Placeholder</p><p>Visually designed résumé of a real person</p><p class="red small"><b>NOT DONE: needs a person</b></p></div></div>
+<aside class="notes"><p><b>Time:</b> not presented</p><p><b>Say:</b> Not presented. Replace each box before exporting the PDF.</p><p><b>Sources:</b> Drafts to publish: <code>assignments/10-brand-storytelling/drafts/</code>. Résumé slots and what belongs in them: <code>assignments/09-digital-presence/README.md</code>, Part 3.</p></aside>
+</section>
+</div><div id="notesbar"></div><script>
+(function(){var s=[].slice.call(document.querySelectorAll('.slide')),i=0,st=document.getElementById('stage'),nb=document.getElementById('notesbar'),hint=document.getElementById('hint');
+function fit(){var k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform='translate(-50%,-50%) scale('+k+')';}
+function show(n){i=Math.max(0,Math.min(s.length-1,n));s.forEach(function(e,j){e.classList.toggle('on',j===i)});
+ var a=s[i].querySelector('.notes');nb.innerHTML='<b>Slide '+(i+1)+' of '+s.length+' notes</b><br>'+(a?a.innerHTML:'');hint.textContent=(i+1)+' / '+s.length+'  (arrows move, N notes)';
+ if(location.hash!=='#'+(i+1))history.replaceState(null,'','#'+(i+1));}
+addEventListener('resize',fit);addEventListener('hashchange',function(){show((parseInt(location.hash.slice(1))||1)-1)});
+addEventListener('keydown',function(e){var k=e.key;if(k==='ArrowRight'||k==='PageDown'||k===' ')show(i+1);else if(k==='ArrowLeft'||k==='PageUp')show(i-1);else if(k==='Home')show(0);else if(k==='End')show(s.length-1);else if(k==='n'||k==='N')nb.classList.toggle('on');});
+fit();show((parseInt(location.hash.slice(1))||1)-1);
+if(location.search==='?check'){hint.style.display='none';addEventListener('load',function(){var out=[];s.forEach(function(e,j){show(j);var o=e.scrollHeight-e.clientHeight,w=e.scrollWidth-e.clientWidth;var bad=[].filter.call(e.querySelectorAll('img'),function(m){return !m.naturalWidth}).map(function(m){return m.getAttribute('src')});
+ var r=e.getBoundingClientRect(),clip=[].filter.call(e.querySelectorAll('h1,h2,p,li,img,div.flag'),function(c){var b=c.getBoundingClientRect();return b.bottom>r.bottom-4||b.right>r.right-4}).length;
+ var min=1e9;[].forEach.call(e.querySelectorAll('h1,h2,p,li,span,div,td,b'),function(c){if(c.closest('.notes'))return;if(c.childNodes.length&&[].some.call(c.childNodes,function(x){return x.nodeType===3&&x.textContent.trim()})){min=Math.min(min,parseFloat(getComputedStyle(c).fontSize))}});
+ out.push('slide '+(j+1)+': overflowY='+o+' overflowX='+w+' clipped='+clip+' minFontPx='+min+' missingImages='+JSON.stringify(bad))});
+ var p=document.createElement('pre');p.id='check';p.textContent=out.join('\n');document.body.appendChild(p);})}
+})();
+</script></body></html>

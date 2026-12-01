@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jung AI: midterm pitch deck</title>
+<style>
+:root{--ink:#1C1C1C;--paper:#FAF7F2;--red:#8C1D18;--blue:#1F4E79;--stone:#5F5A54;--graphite:#8A877F;--rule:#D9D6CF;--white:#FFFFFF;
+--serif:"Source Serif 4","Source Serif Pro",Georgia,"Times New Roman",serif;--sans:Inter,"Helvetica Neue",Arial,sans-serif;--base:40px;--small:40px}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1C1C1C;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center center}
+.slide{position:absolute;left:0;top:0;width:1280px;height:720px;background:var(--paper);color:var(--ink);padding:38px 60px 34px;display:none;flex-direction:column;font-family:var(--sans);font-size:var(--base);line-height:1.22;overflow:hidden;border-top:10px solid var(--red)}
+.slide.on{display:flex}
+h1,h2{font-family:var(--serif);font-weight:600;margin:0 0 22px;line-height:1.1;letter-spacing:-0.01em}
+h1{font-size:76px} h2{font-size:54px}
+p{margin:0 0 16px} ul{margin:0;padding:0;list-style:none} li{margin:0 0 16px;padding-left:34px;position:relative}
+li:before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;background:var(--red)}
+.cols{display:flex;gap:40px;flex:1;min-height:0;align-items:flex-start}
+.cols>div{flex:1;min-width:0}
+.fig{border:1px solid var(--rule);background:var(--white);padding:8px;display:block;max-width:100%;max-height:100%}
+img{display:block;max-width:100%}
+.red{color:var(--red)} .blue{color:var(--blue)} .stone{color:var(--stone)} .small{font-size:var(--small)}
+.kicker{font-weight:700;color:var(--red);margin:0 0 10px}
+.flag{display:inline-block;border:3px dashed var(--red);color:var(--red);font-weight:700;padding:6px 16px;background:var(--white);margin:6px 0}
+.stat{font-family:var(--serif);font-weight:600;font-size:66px;line-height:1;color:var(--red);margin:0 0 6px}
+.sw{display:flex;flex-wrap:wrap;gap:10px}.sw div{width:136px;height:92px;padding:8px;font-size:20px;line-height:1.15;font-weight:700;border:1px solid var(--rule);display:flex;flex-direction:column;justify-content:flex-end}
+.grow{flex:1;min-height:0}
+.notes{display:none}
+#notesbar{position:fixed;left:0;right:0;bottom:0;max-height:45%;overflow:auto;background:#fff;color:#1C1C1C;font:18px/1.45 Inter,Arial,sans-serif;padding:14px 22px;border-top:4px solid #8C1D18;display:none;z-index:9}
+#notesbar.on{display:block}
+#hint{position:fixed;right:10px;top:6px;color:#8A877F;font:13px Inter,Arial,sans-serif;z-index:9}
+@page{size:1280px 720px;margin:0}
+@media print{html,body{height:auto;overflow:visible;background:none}#stage{position:static;transform:none!important;width:1280px;height:auto}
+.slide{display:flex!important;position:relative;break-after:page;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#notesbar,#hint{display:none!important}}
+</style></head><body>
+<div id="hint"></div><div id="stage">
+<section class="slide" id="s1" aria-label="Slide 1">
+<img src="../08-visual-identity-and-wireframes/logos/jung-ai-lockup-horizontal.svg" alt="Jung AI logo: a twelve-spoke wheel and the name" style="height:120px;margin:10px 0 34px">
+<h1>Know who your brand sounds like.</h1>
+<p>Jung AI reads your copy and names the brand personality it sounds like.</p>
+<div class="grow"></div>
+<p class="stone">[Presenter name] · A Humanitarians AI project led by Nik Bear Brown · Strategy and wireframes by Nina</p>
+<aside class="notes"><p><b>Time:</b> 0:00 to 0:15 (15 s)</p><p><b>Say:</b> I'm [presenter name]. This is Jung AI. It reads a piece of brand copy and tells you which brand personality it sounds like, and shows you why. Know who your brand sounds like.</p><p><b>Sources:</b> One sentence and key thought: <code>assignments/README.md</code>, fixed decisions. Logo: <code>assignments/08-visual-identity-and-wireframes/logos/</code>. The presenter name is a placeholder: NOT DONE: needs a person.</p></aside>
+</section>
+<section class="slide" id="s2" aria-label="Slide 2">
+<h2>Brands choose a personality. Then they lose it, one post at a time.</h2>
+<ul><li>A senior reader cannot read everything.</li>
+<li>A chatbot gives one label. Next try, another.</li>
+<li>Style tools check rules. A rule is not a personality.</li></ul>
+<div class="grow"></div>
+<div><span class="flag">Cost in hours or dollars: figure not yet sourced</span></div>
+<aside class="notes"><p><b>Time:</b> 0:15 to 1:20 (65 s)</p><p><b>Say:</b> A brand team spends months deciding who the brand is. A wise guide. A hero. A rebel. Then the brand starts publishing, and that personality goes out one post at a time. More of those posts are now drafted by AI. How do teams check today? Three ways. A senior person reads the draft and says, that doesn't sound like us. Good judgment, but that person can't read everything, and often can't say why. Or someone asks a chatbot. It gives one label, no evidence, and maybe a different label on the next try. Or they use a style tool, which checks terms and grammar. A rule is not a personality. A post can be positive, correct and on style, and still sound like somebody else. I can't yet tell you what this costs in hours or dollars. We have not measured it, and we found no published figure we could check. Sizing it is the first job of our user interviews.</p><p><b>Sources:</b> Problem and workarounds: <code>assignments/05-conductor-brief/README.md</code>, Part 2A, and <code>docs/creative-brief.md</code>. The user profile comes from project documents, not interviews. No cost figure exists: the same README says "No size is put on the cost". Method to source it: ask each test user how many drafts they review a week and how long a review and a late rewrite take; multiply; report the range, not one number.</p></aside>
+</section>
+<section class="slide" id="s3" aria-label="Slide 3">
+<h2>Paste your copy. See who it sounds like.</h2>
+<div class="cols"><div style="flex:0 0 440px"><ul><li>The top two of 12 personalities</li><li>The exact phrases behind the answer</li><li>One plain label: single, mixed or confused</li></ul></div>
+<div><img class="fig" src="assets/tool-result-top.png" alt="Real result screen: Single. Your copy reads as Sage. Sage 78, Rebel 58, and a box showing three readings."></div></div>
+<aside class="notes"><p><b>Time:</b> 1:20 to 2:30 (70 s)</p><p><b>Say:</b> Here is the fix. You paste a draft. Jung AI reads it against twelve classic brand personalities, called archetypes. Sage, Hero, Rebel, Caregiver and so on. It gives back four things. The top two personalities. A score for all twelve, because nobody's copy is all one thing. The exact phrases from your draft that produced the answer. And a plain label: single, mixed or confused. Confused is said about the writing, never about the writer. This is a real screen from the working build. We pasted Jung AI's own description of itself. It read as Sage first, at 78. That is what we intend. Second was Rebel, at 58, which we did not intend. The tool pointed to three lines where we criticise other tools. That is the moment it clicks: you don't get a grade, you get the lines to look at. It does not rewrite your copy. What to change is your call. In our six test requests a full check took about 13 to 25 seconds.</p><p><b>Sources:</b> Screen: a crop of <code>assignments/06a-wrap-your-tool/screenshots/02-completed-run.png</code> (real, from the running local app). Sage 78, Rebel 58, three flagged lines: <code>assignments/06a-wrap-your-tool/runs/resp-06-browser-sample.json</code>. Seconds (13.49, 16.73, 24.41): the "What ran" table in <code>assignments/06a-wrap-your-tool/README.md</code> and <code>runs/server-log.jsonl</code>.</p></aside>
+</section>
+<section class="slide" id="s4" aria-label="Slide 4">
+<h2>We use AI to read your copy three times, and show its evidence.</h2>
+<div class="cols"><div><ul><li>Every quoted phrase is checked against your text, word for word.</li><li>The label comes from a written rule, the same every time.</li></ul></div>
+<div style="flex:0 0 440px"><img class="fig" src="../04-scale-and-intelligence/outputs/reports/s10-the-economist-wheel.svg" alt="Wheel of twelve scores from a real run. Sage leads at 88." style="height:420px"></div></div>
+<aside class="notes"><p><b>Time:</b> 2:30 to 3:10 (40 s)</p><p><b>Say:</b> The magic in one sentence: we use AI to read your copy three times, and show its evidence. Two plain safeguards make that worth trusting. Every phrase the AI quotes is checked against your text, word for word. If it is not there, it is dropped. And the label comes from a fixed written rule, so the same scores always give the same label. Why now? Until recently, software could count words and measure sentiment. Reading for personality took a senior person. This wheel is a real result: The Economist's app description, Sage at 88.</p><p><b>Sources:</b> Wheel: <code>assignments/04-scale-and-intelligence/outputs/reports/s10-the-economist-wheel.svg</code>, from run <code>outputs/handoffs/s10-the-economist.json</code> (105 words of App Store text, Sage 88, Jester 22). Phrase check and label rule: <code>assignments/04-scale-and-intelligence/README.md</code>, Part 1. 307 phrases kept, 2 dropped: <code>assignments/04-scale-and-intelligence/runs/analysis.json</code>. The "why now" line is a general statement, not a measured claim.</p></aside>
+</section>
+<section class="slide" id="s5" aria-label="Slide 5">
+<h2>How it makes money: proposed, not decided</h2>
+<ul><li><b>Free:</b> one check at a time</li><li><b>Paid:</b> a plan for teams that check many drafts</li><li><b>Estimate:</b> teams × seats × price</li></ul>
+<div class="grow"></div>
+<div><span class="flag">Price: not yet set</span> &nbsp;<span class="flag">Revenue: figure not yet sourced</span></div>
+<aside class="notes"><p><b>Time:</b> 3:10 to 3:55 (45 s)</p><p><b>Say:</b> How does it make money? I'll be straight with you. This is a proposal, not a decision, and I have no revenue number to show. The proposal is a free single check, so anyone can try it on their own writing, and a paid plan for teams that check many drafts a week. The price is not set. Revenue is not estimated, and I won't invent a figure. The method is simple: number of teams, times seats, times price. We fill it in from ten design-partner teams. One thing we did record: in our test runs, the model cost the tool reported was under one cent per check. That is a tool report, not a bill.</p><p><b>Sources:</b> No pricing, revenue or market-size figure exists anywhere in the project record, and none was sourced from outside. The free and paid split is a proposal written for this deck; the team has not decided it. Reported model cost: <code>assignments/04-scale-and-intelligence/runs/analysis.json</code>, <code>model_calls.cost_usd_reported_by_cli_per_request_3_calls_mean</code> = 0.00187 US dollars for a 3-call request; a three-reading check makes 6 or 7 calls, so under one cent as reported by the command-line tool. Not a bill. A hosted product would have a different cost.</p></aside>
+</section>
+<section class="slide" id="s6" aria-label="Slide 6">
+<h2>The first 10 customers</h2>
+<ul><li><b>1.</b> Three test sessions with brand managers. The kit is written.</li><li><b>2.</b> Ten design partners: brand teams and agency creative teams.</li><li><b>3.</b> Publish what we measure: site, article, LinkedIn.</li></ul>
+<div class="grow"></div>
+<div><span class="flag">A plan. None of it has started.</span></div>
+<aside class="notes"><p><b>Time:</b> 3:55 to 4:40 (45 s)</p><p><b>Say:</b> How do we get the first ten customers? Step one: three test sessions with working brand managers. The script, the consent wording and the observation sheet are written. No session has run yet. Step two: ten design partners. In-house brand teams that have already chosen an archetype, and agency creative teams who check copy for many clients. They use it on real drafts and tell us what a check is worth. Step three: publish what we measure. A six-page site is built. An article and LinkedIn posts are drafted. Nothing is published yet. We lead with the evidence, weak spots included.</p><p><b>Sources:</b> Test kit: <code>assignments/06a-wrap-your-tool/test-kit/</code>. Audience: <code>assignments/README.md</code>, fixed decisions. Site: <code>assignments/09-digital-presence/site/</code> (six pages, local only). Article and posts: <code>assignments/10-brand-storytelling/drafts/</code>. The count of ten design partners is the brief's "first 10 customers", used as a target; nobody has been approached.</p></aside>
+</section>
+<section class="slide" id="s7" aria-label="Slide 7">
+<h2>Others check rules. We read the draft.</h2>
+<div class="cols"><div style="flex:0 0 660px"><img class="fig" src="../06a-wrap-your-tool/positioning-matrix.svg" alt="Two-by-two matrix. Jung AI is top right: reads the copy you wrote and answers with a named archetype. Markup AI top left, Jasper left, Branding5 bottom right." style="height:535px"></div>
+<div><ul><li>Jung AI shows its evidence, and its doubt.</li><li class="stone">Placed from their home pages. No tool was tried.</li></ul></div></div>
+<aside class="notes"><p><b>Time:</b> 4:40 to 5:20 (40 s)</p><p><b>Say:</b> Who else is here? We read three competitors' home pages. Markup AI checks every draft against brand guidelines. Jasper writes copy in a voice you set. Branding5 builds a strategy and names an archetype from what you tell it. None of them advertises reading your draft and naming its personality with the evidence. Two cautions. We placed them from their own sites. We did not try the tools. And our display is easy to copy. The lasting advantage would be reference data checked against several strategists. That work is not done.</p><p><b>Sources:</b> Matrix: <code>assignments/06a-wrap-your-tool/positioning-matrix.svg</code>. Home pages read on 30 November 2026: <code>assignments/05-conductor-brief/checks/competitor-headings.json</code>. Two placements (Jasper, Branding5) are marked uncertain in <code>assignments/06a-wrap-your-tool/README.md</code>, Part 3. "Easy to copy" and "calibration not done": <code>assignments/05-conductor-brief/README.md</code>, Part 6B.</p></aside>
+</section>
+<section class="slide" id="s8" aria-label="Slide 8">
+<h2>Where it stands: a working prototype</h2>
+<div class="cols"><div style="flex:0 0 520px"><p class="kicker">Built and run</p><ul><li>Nina's first version</li><li>61 of 61 test runs finished</li><li>A local screen and a site</li></ul></div>
+<div><p class="kicker">Next</p><ul><li>Tests with real users</li><li>Labels from more strategists</li><li>Public hosting</li></ul><p class="stone">Launch dates: not yet set</p></div></div>
+<img src="../../docs/architecture/05-tested-assignment-workflow.svg" alt="Diagram of the tested local workflow: copy in, three assistants, checked result out." style="position:absolute;right:60px;bottom:22px;height:250px;border:1px solid #D9D6CF;background:#fff">
+<aside class="notes"><p><b>Time:</b> 5:20 to 5:55 (35 s)</p><p><b>Say:</b> Where are we? A working prototype. Nina wrote the strategy, drew the screens, and built the first version as an automated system. For this course we built a scorer with three AI assistants working together, and ran it on real copy from 37 known brands. Sixty-one runs. All sixty-one finished. Fifty of them in under three minutes. There is a local screen and a six-page site. Still to build: tests with real users, labels from several strategists, and public hosting. Launch dates are not set.</p><p><b>Sources:</b> 61 of 61 requests finished and passed the contract check; 37 distinct brands; 50 requests in 169.98 seconds, four at a time: <code>assignments/04-scale-and-intelligence/runs/analysis.json</code> (<code>requests</code>, <code>timing_by_stage.s50</code>). Diagram: <code>docs/architecture/05-tested-assignment-workflow.svg</code>. v1 is Nina's n8n workflow (<code>assignments/07-brand-strategy-and-naming/README.md</code>, brand story); say "automated system" to this audience. No timeline exists in the record, so no date is shown.</p></aside>
+</section>
+<section class="slide" id="s9" aria-label="Slide 9">
+<h2>It runs. The results are mixed, and we show that.</h2>
+<img class="fig" src="assets/tool-steadiness.png" alt="Real screen: How steady is this reading? Three readings listed with top archetype, second, lead and label." style="width:800px">
+<div class="cols" style="margin-top:14px"><div><p class="stat">15 of 37</p><p>match one strategist's label</p></div><div><p class="stat">5 of 12</p><p>kept one label on three runs</p></div><div><p class="stat">3 readings</p><p>and the range, on every result</p></div></div>
+<aside class="notes"><p><b>Time:</b> 5:55 to 7:10 (75 s)</p><p><b>Say:</b> Here is the proof, and the honest part. [If the demo is live: press Try a sample, then Analyze.] It runs. Sixty-one of sixty-one test runs finished and passed our format check. Now quality. For 37 brands we compared our top personality with the label one strategist, Nina, gave the brand. They matched for 15 of 37. Her label was in our top two for 18. That is agreement with one person's reading. It is not accuracy. Then repeatability. We read twelve texts three times each. The top personality held for 8 of 12. The label held for only 5 of 12. Scores moved by a median of 22.5 points. The tool also leans toward one personality, Creator. It put Creator on top for 9 of 37 brands. So we changed the product. Every check now reads three times and shows the range, as on this screen. You see how far to trust a result before you act on it. We are also considering a second measurement that gives the same answer every time, by comparing a draft with a brand's own published copy. That is under consideration. It is not decided.</p><p><b>Sources:</b> All counts: <code>assignments/04-scale-and-intelligence/runs/analysis.json</code>. <code>agreement_with_reference_labels</code>: top_matches_reference 15 of 37 brands, reference_in_top_two 18 of 37, note "Agreement with one strategist's labels ... Not accuracy." <code>consistency</code>: 12 texts, 3 runs each, same_top_archetype_all_3 = 8, same_label_all_3 = 5, median_largest_score_swing = 22.5. <code>tool_top_archetype_counts.Creator</code> = 9. Screen: crop of <code>assignments/06a-wrap-your-tool/screenshots/02-completed-run.png</code>. Three readings: <code>assignments/06a-wrap-your-tool/app/engine.py</code>; whether the middle of three readings is itself steady has not been measured. In the seven three-reading results saved so far (three in <code>06a-wrap-your-tool/runs/</code>, four in <code>06b-build-the-recipe/logs/handoffs/</code>) four were steady and three were not. Deterministic, corpus-grounded measurement: <code>docs/consistency-second-axis.md</code>, decisions open. Live demo fallback: this slide's image, and <code>assignments/06a-wrap-your-tool/runs/resp-06-browser-sample.json</code>.</p></aside>
+</section>
+<section class="slide" id="s10" aria-label="Slide 10">
+<h2>The ask</h2>
+<ul><li><b>3 brand managers,</b> one hour each, to test it</li><li><b>2 or 3 strategists</b> to label 179 real excerpts</li><li><b>A decision</b> on hosting and privacy</li></ul>
+<div><span class="flag">Funding amount: not yet set</span></div>
+<div class="grow"></div>
+<p class="red" style="font-family:var(--serif);font-weight:600;font-size:48px;margin:0">Bring one paragraph. See who it sounds like.</p>
+<aside class="notes"><p><b>Time:</b> 7:10 to 7:40 (30 s)</p><p><b>Say:</b> So, the ask. Three brand managers, one hour each, to test it. Two or three strategists to label 179 real excerpts, so we can measure agreement properly. And a decision on hosting and privacy. I am not naming a funding amount today. It is not set. Your next step: bring one paragraph of your own copy, and see who it sounds like. Thank you.</p><p><b>Sources:</b> 179 verified excerpts: <code>assignments/03-data-pipeline/data/quality-report.json</code> and <code>assignments/06b-build-the-recipe/data/verified/</code>. Multi-strategist labels and user sessions are NOT DONE: needs a person (<code>assignments/05-conductor-brief/README.md</code>, <code>assignments/06a-wrap-your-tool/README.md</code>). Hosting and privacy questions: <code>assignments/06a-wrap-your-tool/README.md</code>, "Tool URL". No funding figure exists in the record.</p></aside>
+</section>
+</div><div id="notesbar"></div><script>
+(function(){var s=[].slice.call(document.querySelectorAll('.slide')),i=0,st=document.getElementById('stage'),nb=document.getElementById('notesbar'),hint=document.getElementById('hint');
+function fit(){var k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform='translate(-50%,-50%) scale('+k+')';}
+function show(n){i=Math.max(0,Math.min(s.length-1,n));s.forEach(function(e,j){e.classList.toggle('on',j===i)});
+ var a=s[i].querySelector('.notes');nb.innerHTML='<b>Slide '+(i+1)+' of '+s.length+' notes</b><br>'+(a?a.innerHTML:'');hint.textContent=(i+1)+' / '+s.length+'  (arrows move, N notes)';
+ if(location.hash!=='#'+(i+1))history.replaceState(null,'','#'+(i+1));}
+addEventListener('resize',fit);addEventListener('hashchange',function(){show((parseInt(location.hash.slice(1))||1)-1)});
+addEventListener('keydown',function(e){var k=e.key;if(k==='ArrowRight'||k==='PageDown'||k===' ')show(i+1);else if(k==='ArrowLeft'||k==='PageUp')show(i-1);else if(k==='Home')show(0);else if(k==='End')show(s.length-1);else if(k==='n'||k==='N')nb.classList.toggle('on');});
+fit();show((parseInt(location.hash.slice(1))||1)-1);
+if(location.search==='?check'){hint.style.display='none';addEventListener('load',function(){var out=[];s.forEach(function(e,j){show(j);var o=e.scrollHeight-e.clientHeight,w=e.scrollWidth-e.clientWidth;var bad=[].filter.call(e.querySelectorAll('img'),function(m){return !m.naturalWidth}).map(function(m){return m.getAttribute('src')});
+ var r=e.getBoundingClientRect(),clip=[].filter.call(e.querySelectorAll('h1,h2,p,li,img,div.flag'),function(c){var b=c.getBoundingClientRect();return b.bottom>r.bottom-4||b.right>r.right-4}).length;
+ var min=1e9;[].forEach.call(e.querySelectorAll('h1,h2,p,li,span,div,td,b'),function(c){if(c.closest('.notes'))return;if(c.childNodes.length&&[].some.call(c.childNodes,function(x){return x.nodeType===3&&x.textContent.trim()})){min=Math.min(min,parseFloat(getComputedStyle(c).fontSize))}});
+ out.push('slide '+(j+1)+': overflowY='+o+' overflowX='+w+' clipped='+clip+' minFontPx='+min+' missingImages='+JSON.stringify(bad))});
+ var p=document.createElement('pre');p.id='check';p.textContent=out.join('\n');document.body.appendChild(p);})}
+})();
+</script></body></html>
