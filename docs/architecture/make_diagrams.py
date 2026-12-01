@@ -1,4 +1,4 @@
-"""Render the three Jung AI architecture diagrams (standard library only)."""
+"""Render the Jung AI architecture diagrams (standard library only)."""
 from html import escape
 from pathlib import Path
 
@@ -113,3 +113,23 @@ a.card(600,437,568,102,"Reviewer packet",["Modality scores + paired rationale + 
 a.card(32,438,534,101,"If the image is missing",["Keep the caption-only result.","Mark image and paired readings unassessed."],"rust_bg")
 a.foot(578,"Company identity is provenance, not a shortcut to a score.","An ironic image may change the paired reading. A weak signal remains insufficient evidence.")
 a.save("03-multimodal-analysis.svg")
+
+a=Plate("04","Brand consistency: a second axis",
+    "Use the same evidence, but ask two different questions about it.",
+    "Approved drafts and published examples supply text and image features. Approved canon and peer examples go to a measured similarity path with a background comparison. Curated anchors go to a separate archetype interpretation path. Reviewers see the outputs side by side.",727)
+a.card(32,158,331,111,"01  Approved content",["Draft or sampled post; caption,","image text and visual features"])
+a.card(434,158,331,111,"02  Freeze the comparison",["Channel, format, language and era;","hold out independent examples"])
+a.card(836,158,332,111,"03  Select references",["Own canon, peer and background","corpora, or archetype anchors"])
+a.arrow("M363 213 H430","teal"); a.arrow("M765 213 H832","teal")
+a.group(32,314,551,219,"AXIS A  /  MEASURE CORPUS SIMILARITY")
+a.group(617,314,551,219,"AXIS B  /  INTERPRET ARCHETYPE")
+a.card(46,353,523,84,"Own brand: how typical is it?",["Compare with held-out examples; show counts and rank."])
+a.card(46,445,523,79,"Peer brands: does any stand out?",["Compare with category background; allow no clear match."])
+a.card(631,353,523,84,"Curated anchors for all 12",["Read text, image and their combined meaning."])
+a.card(631,445,523,79,"Evidence-backed interpretation",["Keep rationale, competing cues and insufficient evidence."])
+a.arrow("M1000 269 V291 H307 V310","teal")
+a.arrow("M1000 291 H902 V310","teal")
+a.arrow("M307 533 V557 H543 V578","teal")
+a.arrow("M902 533 V557 H658 V578","teal")
+a.card(32,582,1136,109,"Human review: two results, no blended score",["Example: “This launch post resembles our canon, yet its humor reads more Jester than our intended Sage.”","The language model can explain observed differences; it does not set the similarity score or rewrite a peer’s voice."],"teal_bg")
+a.save("04-brand-consistency.svg")

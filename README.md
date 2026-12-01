@@ -84,7 +84,7 @@ flowchart LR
 
 ![Jung AI system map: reported copy prototype and proposed company audit.](docs/architecture/01-system-map.svg)
 
-[See all three architecture diagrams](docs/architecture/), including the agent handoffs and how captions and images are scored together.
+[See all four architecture diagrams](docs/architecture/), including agent handoffs, how captions and images are read together, and corpus-grounded brand consistency.
 
 ## Agentic workflows
 

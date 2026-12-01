@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 727" width="1200" height="727" role="img" aria-labelledby="title desc">
+<title id="title">Brand consistency: a second axis</title><desc id="desc">Approved drafts and published examples supply text and image features. Approved canon and peer examples go to a measured similarity path with a background comparison. Curated anchors go to a separate archetype interpretation path. Reviewers see the outputs side by side.</desc>
+<defs><marker id="arrow-steel" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#516667"/></marker><marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#136255"/></marker><marker id="arrow-rust" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#8A411E"/></marker><marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#962940"/></marker></defs>
+<rect x="0" y="0" width="1200" height="727" rx="0" fill="#F7F8F3" stroke="none" stroke-width="1.5"/>
+<text x="32" y="34" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">JUNG AI  /  ARCHITECTURE  /  04</text>
+<text x="32" y="77" fill="#182729" font-family="Arial, sans-serif" font-size="37" font-weight="700">Brand consistency: a second axis</text>
+<text x="32" y="108" fill="#40575A" font-family="Arial, sans-serif" font-size="19" font-weight="400">Use the same evidence, but ask two different questions about it.</text>
+<path d="M32 128 H1168" stroke="#A4B4B1"/>
+<rect x="32" y="158" width="331" height="111" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="187" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">01  Approved content</text>
+<text x="46" y="214" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Draft or sampled post; caption,</text>
+<text x="46" y="236" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">image text and visual features</text>
+<rect x="434" y="158" width="331" height="111" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="448" y="187" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">02  Freeze the comparison</text>
+<text x="448" y="214" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Channel, format, language and era;</text>
+<text x="448" y="236" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">hold out independent examples</text>
+<rect x="836" y="158" width="332" height="111" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="850" y="187" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">03  Select references</text>
+<text x="850" y="214" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Own canon, peer and background</text>
+<text x="850" y="236" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">corpora, or archetype anchors</text>
+<path d="M363 213 H430" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M765 213 H832" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<rect x="32" y="314" width="551" height="219" rx="12" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="339" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">AXIS A  /  MEASURE CORPUS SIMILARITY</text>
+<rect x="617" y="314" width="551" height="219" rx="12" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="631" y="339" fill="#136255" font-family="Arial, sans-serif" font-size="15" font-weight="700">AXIS B  /  INTERPRET ARCHETYPE</text>
+<rect x="46" y="353" width="523" height="84" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="60" y="382" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Own brand: how typical is it?</text>
+<text x="60" y="409" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Compare with held-out examples; show counts and rank.</text>
+<rect x="46" y="445" width="523" height="79" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="60" y="474" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Peer brands: does any stand out?</text>
+<text x="60" y="501" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Compare with category background; allow no clear match.</text>
+<rect x="631" y="353" width="523" height="84" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="645" y="382" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Curated anchors for all 12</text>
+<text x="645" y="409" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Read text, image and their combined meaning.</text>
+<rect x="631" y="445" width="523" height="79" rx="10" fill="#FFFFFF" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="645" y="474" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Evidence-backed interpretation</text>
+<text x="645" y="501" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Keep rationale, competing cues and insufficient evidence.</text>
+<path d="M1000 269 V291 H307 V310" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M1000 291 H902 V310" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M307 533 V557 H543 V578" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<path d="M902 533 V557 H658 V578" fill="none" stroke="#136255" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+<rect x="32" y="582" width="1136" height="109" rx="10" fill="#E7F2EA" stroke="#A4B4B1" stroke-width="1.5"/>
+<text x="46" y="611" fill="#182729" font-family="Arial, sans-serif" font-size="20" font-weight="700">Human review: two results, no blended score</text>
+<text x="46" y="638" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">Example: “This launch post resembles our canon, yet its humor reads more Jester than our intended Sage.”</text>
+<text x="46" y="660" fill="#40575A" font-family="Arial, sans-serif" font-size="17" font-weight="400">The language model can explain observed differences; it does not set the similarity score or rewrite a peer’s voice.</text>
+</svg>

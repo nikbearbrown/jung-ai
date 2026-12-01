@@ -20,6 +20,12 @@ The **Pattern Extractor** records evidence. The **Scorer** applies the rubric an
 
 The paired reading looks at what the two media communicate together. For example, a playful image can make a serious caption read as deliberate humor. Preserve the separate readings and use the approved account identity for provenance, not as a substitute for scoring the content.
 
+## 4. Brand consistency
+
+![Approved content and reference sets feed separate paths for measured corpus similarity and archetype interpretation; the reviewer sees two results, not a blended score.](04-brand-consistency.svg)
+
+Compare a piece with the brand’s own published canon, or optionally with peer brands and a category baseline. Keep these measurements separate from archetype interpretation. [Brand consistency audit specification](../../agents/brand-consistency-audit/).
+
 ## Details and diagram sources
 
 - [Company social archetype audit](../../agents/company-social-archetype-audit/)
