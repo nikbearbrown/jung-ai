@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 377" role="img" aria-labelledby="title desc">
+<title id="title">The blend can stay steady while coverage changes</title><desc id="desc">Both periods are 80/20 among passages with signal. That is 50% versus 100% coverage. Fictional example, not brand measurements.</desc>
+<rect x="0" y="0" width="900" height="377" rx="18" fill="#f2f5ef"/>
+<text x="30" y="31" fill="#47615c" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="start">JUNG AI  /  SUGGESTED VISUALIZATION  /  FICTIONAL EXAMPLE</text>
+<text x="30" y="65" fill="#172825" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">The blend can stay steady while coverage changes</text>
+<text x="30" y="130" fill="#172825" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Period A</text>
+<text x="30" y="157" fill="#47615c" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">5/10 have signal</text>
+<text x="218" y="107" fill="#172825" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">All 10 passages</text>
+<text x="553" y="107" fill="#172825" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">Among passages with signal</text>
+<rect x="218" y="115" width="111.0" height="38" rx="2" fill="#a53b54"/>
+<text x="274.0" y="139" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">4</text>
+<rect x="330.0" y="115" width="27.0" height="38" rx="2" fill="#346193"/>
+<text x="344.0" y="139" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">1</text>
+<rect x="358.0" y="115" width="139.0" height="38" rx="2" fill="#65716d"/>
+<text x="428.0" y="139" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">5</text>
+<rect x="553" y="115" width="239.0" height="38" rx="2" fill="#a53b54"/>
+<text x="673.0" y="139" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">80%</text>
+<rect x="793.0" y="115" width="59.0" height="38" rx="2" fill="#346193"/>
+<text x="823.0" y="139" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">20%</text>
+<text x="30" y="248" fill="#172825" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Period B</text>
+<text x="30" y="275" fill="#47615c" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">10/10 have signal</text>
+<text x="218" y="225" fill="#172825" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">All 10 passages</text>
+<text x="553" y="225" fill="#172825" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">Among passages with signal</text>
+<rect x="218" y="233" width="223.0" height="38" rx="2" fill="#a53b54"/>
+<text x="330.0" y="257" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">8</text>
+<rect x="442.0" y="233" width="55.0" height="38" rx="2" fill="#346193"/>
+<text x="470.0" y="257" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">2</text>
+<rect x="553" y="233" width="239.0" height="38" rx="2" fill="#a53b54"/>
+<text x="673.0" y="257" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">80%</text>
+<rect x="793.0" y="233" width="59.0" height="38" rx="2" fill="#346193"/>
+<text x="823.0" y="257" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">20%</text>
+<rect x="218" y="309" width="14" height="14" rx="2" fill="#a53b54"/>
+<text x="239" y="321" fill="#47615c" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Hero</text>
+<rect x="362" y="309" width="14" height="14" rx="2" fill="#346193"/>
+<text x="383" y="321" fill="#47615c" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Sage</text>
+<rect x="506" y="309" width="14" height="14" rx="2" fill="#65716d"/>
+<text x="527" y="321" fill="#47615c" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">No signal</text>
+<text x="30" y="355" fill="#47615c" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Both periods are 80/20 among passages with signal. That is 50% versus 100% coverage.</text>
+</svg>

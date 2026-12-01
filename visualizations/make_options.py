@@ -147,3 +147,26 @@ for i,xp in enumerate(x):
     m.append(text(xp,345,f"W{i+1}  ·  n=20",13,SUB,400,"middle"))
 save("13-composition-through-time","Stacked area for a changing mix",
      "Use only for complete comparable bins. Check exact changes in the heatmap or aligned lines.",m)
+
+m=[]
+for i,(period,h,s,none) in enumerate([("Period A",4,1,5),("Period B",8,2,0)]):
+    y=115+118*i
+    m += [text(30,y+15,period,18,INK,700),text(30,y+42,f"{h+s}/10 have signal",15,SUB),
+          text(218,y-8,"All 10 passages",14,INK,700),
+          text(553,y-8,"Among passages with signal",14,INK,700)]
+    x=218
+    for val,col,name in [(h,HERO,"Hero"),(s,SAGE,"Sage"),(none,GRAY,"No signal")]:
+        if val:
+            w=280*val/10
+            m += [rect(x,y,w-1,38,col,2),text(x+w/2,y+24,str(val),14,"#fff",700,"middle")]
+            x += w
+    x=553
+    for p,col,name in [(80,HERO,"Hero"),(20,SAGE,"Sage")]:
+        w=300*p/100
+        m += [rect(x,y,w-1,38,col,2),text(x+w/2,y+24,f"{p}%",14,"#fff",700,"middle")]
+        x += w
+for i,(col,name) in enumerate([(HERO,"Hero"),(SAGE,"Sage"),(GRAY,"No signal")]):
+    x=218+i*144
+    m += [rect(x,309,14,14,col,2),text(x+21,321,name,14,SUB)]
+save("14-coverage-and-mix","The blend can stay steady while coverage changes",
+     "Both periods are 80/20 among passages with signal. That is 50% versus 100% coverage.",m,h=377)

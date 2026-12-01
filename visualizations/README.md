@@ -63,3 +63,21 @@ python3 visualizations/make_svgs.py
 python3 visualizations/make_options.py
 python3 visualizations/archetype-evidence/make_pilot.py
 ```
+
+## Research variants and further options
+
+The [extended chart collection](../research/blend-visualizations/) includes a [local chart explorer](../research/blend-visualizations/explorer.html), with [data provenance for each chart](../research/blend-visualizations/data-status.md). It uses model-scored source texts. Its “shares” are normalized scores; they are not the hand-coded passage shares in our Nike/NASA pilot. See [measurement and positioning notes](measurement-and-positioning.md) for the three different quantities and how to label them.
+
+| If the reader asks… | Suggested view | Status and caveat |
+|---|---|---|
+| Can I see an 80/20 split as units? | [Waffle chart](../research/blend-visualizations/svg/f1-waffle.svg) | Existing model-score example. Best for a few categories; explain the denominator and rounding. |
+| Is less of the copy archetypal even though the mix looks the same? | [Coverage beside the conditional mix](14-coverage-and-mix.svg) | Fictional preview. Keep eligible, no-signal, and uncertain counts visible. |
+| Can I compare a long sequence on a single circle? | [Polar heatmap](../research/blend-visualizations/svg/c-radial-time-nasa.svg) | Existing research chart paired with a plain grid. For an equal-area-ring variant, use radius boundaries spaced linearly in squared radius, label time direction, and show missing bins. |
+| Did the leading label switch? How stable was it? | [Bump chart](../research/blend-visualizations/svg/e-bump-rank-nike.svg) and [dot-and-range chart](../research/blend-visualizations/svg/h-dot-range.svg) | Existing research charts for rank and repeat-run spread. Rank hides magnitude; repeat spread is not population uncertainty. |
+| What are the four families and their subcategories in one snapshot? | **Sunburst** | Concept. Inner ring = family; outer ring = archetype. Segment angles shift with share, so prefer aligned bars for comparisons. |
+| Where might comparable organizations sit, and how did they move? | **Compass and trajectory** | Experimental concept. Use a named angle scheme, put full compositions beside points, and do not infer opposition or “white space” without validation. |
+| Is a centered compass point diffuse or pulled in two directions? | **Entropy vs. vector length** | Experimental concept. Compare both summaries and the underlying shares. No validated “harmony” or “tension” thresholds. |
+| Do long-term change and recurring seasons coexist? | **Seasonal spiral** | Concept for multiple complete years. One turn per year, consistent season angle; include a linear equivalent. Animation is a presentation option only; preserve the static view. |
+| What words changed between two matching samples? | **Word-shift chart with passage drill-down** | Concept. Show which words drove a chosen lexical statistic, then open their passages. It does not explain why the scorer or the brand shifted. |
+
+![Fictional example: 80/20 conditional mix at both 50% and 100% signal coverage](14-coverage-and-mix.svg)
