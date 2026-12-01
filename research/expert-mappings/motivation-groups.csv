@@ -1,0 +1,41 @@
+source_id,group_as_printed,archetypes
+w03,Protection,Innocent;Ruler;Caregiver
+w03,Achievement,Rebel;Magician;Hero
+w03,Evolution,Explorer;Creator;Sage
+w03,Connection,Everyman;Lover;Jester
+w04,Connection,Jester;Everyman;Lover
+w04,Stability,Caregiver;Ruler;Creator
+w04,Spirituality,Innocent;Sage;Explorer
+w04,Legacy,Rebel;Magician;Hero
+w05,Provide structure,Creator;Ruler;Caregiver
+w05,Explore spirituality,Innocent;Sage;Explorer
+w05,Leave legacy,Rebel;Magician;Hero
+w05,Pursue connection,Everyman;Jester;Lover
+w06,Control,Creator;Ruler;Caregiver
+w06,Legacy,Magician;Hero;Rebel
+w06,Enlightenment,Explorer;Sage;Innocent
+w06,Connection,Everyman;Jester;Lover
+w08,Seek a better world,Innocent;Sage;Explorer
+w08,Leave a mark,Rebel;Magician;Hero
+w08,Connect to others,Lover;Jester;Everyman
+w08,Provide structure,Caregiver;Ruler;Creator
+w09,Pursuit of mastery,Hero;Rebel;Magician
+w09,Desire for connection,Lover;Jester;Everyman
+w09,Quest for discovery,Sage;Explorer;Innocent
+w09,Need for stability,Caregiver;Ruler;Creator
+w10,Provide structure,Creator;Ruler;Caregiver
+w10,Explore purpose,Innocent;Sage;Explorer
+w10,Leave legacy,Rebel;Magician;Hero
+w10,Connect to others,Everyman;Jester;Lover
+w11,Enlightenment,Innocent;Sage;Explorer
+w11,Adventure,Rebel;Magician;Hero
+w11,Connection,Lover;Jester;Everyman
+w11,Stability,Creator;Ruler;Caregiver
+w12,Provides structure,Creator;Ruler;Caregiver
+w12,Explore spirituality,Innocent;Sage;Explorer
+w12,Leaves a mark,Rebel;Magician;Hero
+w12,Connects to others,Everyman;Jester;Lover
+w13,Provide structure,Creator;Ruler;Caregiver
+w13,Spiritual journey,Innocent;Sage;Explorer
+w13,Leave a mark,Rebel;Magician;Hero
+w13,Connect to others,Everyman;Jester;Lover

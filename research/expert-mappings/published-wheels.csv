@@ -1,0 +1,178 @@
+source_id,archetype_as_printed,archetype,brand,note
+w02,The Sage,Sage,BBC,
+w02,The Innocent,Innocent,Dove,
+w02,The Hero,Hero,Nike,
+w02,The Regular Guy,Everyman,The Home Depot,
+w02,The Caregiver,Caregiver,Dignity Health,
+w02,The Creator,Creator,Apple,
+w02,The Explorer,Explorer,REI,
+w02,The Rebel,Rebel,Virgin,
+w02,The Lover,Lover,Godiva,
+w02,The Ruler,Ruler,Rolex,
+w02,The Jester,Jester,GEICO,
+w02,The Magician,Magician,Disney,
+w03,Innocent,Innocent,Dove,
+w03,Rebel,Rebel,Virgin,
+w03,Magician,Magician,Disney,
+w03,Hero,Hero,Nike,
+w03,Explorer,Explorer,NASA,
+w03,Creator,Creator,Apple,
+w03,Sage,Sage,National Geographic,
+w03,Jester,Jester,Haribo,
+w03,Lover,Lover,Chanel,
+w03,Regular Guy,Everyman,Heinz,
+w03,Caregiver,Caregiver,Pampers,
+w03,Ruler,Ruler,Rolex,
+w04,Everyman,Everyman,IKEA,
+w04,Caregiver,Caregiver,TOMS,
+w04,Ruler,Ruler,Rolex,
+w04,Creator,Creator,LEGO,
+w04,Innocent,Innocent,innocent drinks,
+w04,Sage,Sage,TED,
+w04,Explorer,Explorer,Red Bull,
+w04,Rebel,Rebel,Liquid Death,
+w04,Magician,Magician,Dyson,
+w04,Hero,Hero,Adidas,
+w04,Lover,Lover,Lindt,
+w04,Jester,Jester,Compare the Market,
+w05,Creator,Creator,Apple,
+w05,Ruler,Ruler,Rolex,
+w05,Caregiver,Caregiver,WWF,
+w05,Innocent,Innocent,Dove,
+w05,Sage,Sage,Google,
+w05,Explorer,Explorer,The North Face,
+w05,Outlaw,Rebel,Harley-Davidson,
+w05,Magician,Magician,Disney,
+w05,Hero,Hero,Nike,
+w05,Lover,Lover,Chanel,
+w05,Jester,Jester,M&M's,
+w05,Everyman,Everyman,IKEA,
+w06,Creator,Creator,Apple,
+w06,Ruler,Ruler,Rolex,
+w06,Caregiver,Caregiver,TOMS,
+w06,Magician,Magician,Tesla,
+w06,Hero,Hero,Nike,
+w06,Outlaw,Rebel,MTV,
+w06,Explorer,Explorer,Jeep,
+w06,Sage,Sage,TED,
+w06,Innocent,Innocent,Dove,
+w06,Lover,Lover,Dior,
+w06,Jester,Jester,M&M's,
+w06,Everyman,Everyman,IKEA,
+w07,The Innocent,Innocent,Nintendo,
+w07,The Everyman,Everyman,Target,
+w07,The Outlaw,Rebel,Liquid Death,
+w07,The Hero,Hero,Nike,
+w07,The Creator,Creator,Adobe,
+w07,The Explorer,Explorer,The North Face,
+w07,The Lover,Lover,Victoria's Secret,
+w07,The Magician,Magician,Disney,
+w07,The Jester,Jester,Old Spice,
+w07,The Caregiver,Caregiver,Johnson & Johnson,
+w07,The Sage,Sage,TED,
+w07,The Ruler,Ruler,Microsoft,image is cropped; logo partly visible and read as Microsoft
+w08,Explorer,Explorer,REI,
+w08,Outlaw,Rebel,Harley-Davidson,
+w08,Magician,Magician,Disney,
+w08,Hero,Hero,Nike,
+w08,Lover,Lover,Godiva,
+w08,Jester,Jester,GEICO,
+w08,Everyman,Everyman,The Home Depot,
+w08,Caregiver,Caregiver,CVS,
+w08,Ruler,Ruler,Rolex,
+w08,Creator,Creator,Apple,
+w08,Innocent,Innocent,Dove,
+w08,Sage,Sage,Harvard,
+w09,Hero,Hero,Duracell,
+w09,Lover,Lover,Dior,
+w09,Jester,Jester,M&M's,
+w09,Everyman,Everyman,Levi's,
+w09,Sage,Sage,Google,
+w09,Explorer,Explorer,National Geographic,
+w09,Innocent,Innocent,Dove,
+w09,Creator,Creator,YouTube,
+w09,Ruler,Ruler,Rolex,
+w09,Caregiver,Caregiver,Pampers,
+w09,Magician,Magician,Polaroid,
+w09,Rebel,Rebel,Harley-Davidson,
+w10,Creator,Creator,Gucci,fashion-only wheel
+w10,Creator,Creator,Dries Van Noten,fashion-only wheel
+w10,Creator,Creator,Jacquemus,fashion-only wheel
+w10,Creator,Creator,Ralph Lauren,fashion-only wheel
+w10,Creator,Creator,Maison Margiela,fashion-only wheel
+w10,Innocent,Innocent,La Mer,fashion-only wheel
+w10,Innocent,Innocent,Acne Studios,fashion-only wheel
+w10,Innocent,Innocent,Kenzo,fashion-only wheel
+w10,Innocent,Innocent,Ganni,fashion-only wheel
+w10,Sage,Sage,Brunello Cucinelli,fashion-only wheel
+w10,Sage,Sage,The Row,fashion-only wheel
+w10,Sage,Sage,Khaite,fashion-only wheel
+w10,Sage,Sage,Phoebe Philo,fashion-only wheel
+w10,Explorer,Explorer,Marc Jacobs,fashion-only wheel
+w10,Explorer,Explorer,Rick Owens,fashion-only wheel
+w10,Explorer,Explorer,Helmut Lang,fashion-only wheel
+w10,Explorer,Explorer,Moncler,fashion-only wheel
+w10,Explorer,Explorer,Hauser & Wirth,fashion-only wheel
+w10,Outlaw,Rebel,Balenciaga,fashion-only wheel
+w10,Outlaw,Rebel,Alexander McQueen,fashion-only wheel
+w10,Outlaw,Rebel,Jean Paul Gaultier,fashion-only wheel
+w10,Outlaw,Rebel,Vivienne Westwood,fashion-only wheel
+w10,Outlaw,Rebel,Comme des Garcons,fashion-only wheel
+w10,Magician,Magician,Hermes,fashion-only wheel
+w10,Hero,Hero,Valentino,fashion-only wheel
+w10,Hero,Hero,Prada,fashion-only wheel
+w10,Hero,Hero,Giorgio Armani,fashion-only wheel
+w10,Hero,Hero,Dior,fashion-only wheel
+w10,Lover,Lover,Cartier,fashion-only wheel
+w10,Lover,Lover,Dolce & Gabbana,fashion-only wheel
+w10,Lover,Lover,Tom Ford,fashion-only wheel
+w10,Lover,Lover,Tiffany & Co.,fashion-only wheel
+w10,Jester,Jester,Marni,fashion-only wheel
+w10,Jester,Jester,Loewe,fashion-only wheel
+w10,Jester,Jester,Casablanca,fashion-only wheel
+w10,Jester,Jester,JW Anderson,fashion-only wheel
+w10,Jester,Jester,MSCHF,fashion-only wheel
+w10,Everyman,Everyman,UGG,fashion-only wheel
+w10,Everyman,Everyman,Skims,fashion-only wheel
+w10,Everyman,Everyman,Louis Vuitton,fashion-only wheel
+w10,Everyman,Everyman,Swarovski,fashion-only wheel
+w10,Everyman,Everyman,Zara,fashion-only wheel
+w10,Caregiver,Caregiver,Lanserhof,fashion-only wheel; two more logos in this segment could not be read
+w10,Caregiver,Caregiver,Casa Cipriani,fashion-only wheel
+w10,Ruler,Ruler,Chanel,fashion-only wheel
+w11,Explorer,Explorer,The North Face,
+w11,Outlaw,Rebel,Rebel (brand),the logo reads REBEL
+w11,Magician,Magician,Disney,
+w11,Hero,Hero,Nike,
+w11,Lover,Lover,Cadbury,
+w11,Jester,Jester,Compare the Market,
+w11,Everyman,Everyman,PG Tips,
+w11,Caregiver,Caregiver,Fairy,
+w11,Ruler,Ruler,IBM,
+w11,Creator,Creator,Apple,
+w11,Innocent,Innocent,Dove,
+w11,Sage,Sage,Audi,
+w12,Creator,Creator,LEGO,
+w12,Innocent,Innocent,Dove,
+w12,Sage,Sage,TED,
+w12,Explorer,Explorer,Patagonia,
+w12,Outlaw,Rebel,Harley-Davidson,
+w12,Magician,Magician,Cirque du Soleil,
+w12,Hero,Hero,Gatorade,
+w12,Lover,Lover,Chanel,
+w12,Jester,Jester,M&M's,
+w12,Everyman,Everyman,IKEA,
+w12,Caregiver,Caregiver,UNICEF,
+w12,Ruler,Ruler,Rolex,
+w13,Creator,Creator,Apple,
+w13,Innocent,Innocent,Dove,
+w13,Sage,Sage,BBC,
+w13,Explorer,Explorer,The North Face,
+w13,Outlaw,Rebel,Harley-Davidson,
+w13,Magician,Magician,Disney,
+w13,Hero,Hero,Nike,
+w13,Lover,Lover,Godiva,
+w13,Jester,Jester,Old Spice,
+w13,Everyman,Everyman,IKEA,
+w13,Caregiver,Caregiver,UNICEF,
+w13,Ruler,Ruler,Hugo Boss,
