@@ -4,7 +4,8 @@
 
 [Strategy board (FigJam)](https://www.figma.com/board/RY89tM2pliYBTmZgUCv8rc/JungAI-%E2%80%93-Brand-Archetype-System) ·
 [Wireframes (Figma)](https://www.figma.com/design/gmytMhNBbjvZeTWoklmK33/JungAI-%E2%80%93-Design) ·
-[Project page](https://www.humanitarians.ai/jung-ai)
+[Project page](https://www.humanitarians.ai/jung-ai) ·
+[Figma boards](FIGMA-BOARDS.md)
 
 Jung AI is a Humanitarians AI marketing project. The strategy and the wireframes are Nina's; this repo
 is the written record of them and the place the build will live.
