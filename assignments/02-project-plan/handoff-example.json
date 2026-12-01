@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "run_id": "example-0001",
+  "status": "ok",
+  "error": null,
+  "input": {
+    "copy": "Rules were made by people who never had to follow them. We read the research so you don't have to guess.",
+    "whose_brand": "organization",
+    "copy_type": "website",
+    "intended_archetype": "Sage"
+  },
+  "extractor": {
+    "word_count": 21,
+    "enough_signal": true,
+    "evidence": [
+      {
+        "id": "e1",
+        "phrase": "Rules were made by people who never had to follow them",
+        "archetype": "Rebel",
+        "marker": "anti-authority positioning",
+        "strength": 3
+      },
+      {
+        "id": "e2",
+        "phrase": "We read the research so you don't have to guess",
+        "archetype": "Sage",
+        "marker": "expertise shared with the reader",
+        "strength": 2
+      }
+    ]
+  },
+  "scorer": {
+    "scores": {
+      "Innocent": 5,
+      "Everyman": 20,
+      "Hero": 10,
+      "Rebel": 62,
+      "Explorer": 8,
+      "Sage": 58,
+      "Magician": 5,
+      "Lover": 0,
+      "Jester": 12,
+      "Caregiver": 15,
+      "Creator": 5,
+      "Ruler": 5
+    },
+    "top_two": [
+      { "archetype": "Rebel", "score": 62, "confidence": "medium" },
+      { "archetype": "Sage", "score": 58, "confidence": "medium" }
+    ],
+    "label": "Mixed",
+    "label_reason": "Rebel and Sage are 4 points apart and both are well ahead of the third archetype."
+  },
+  "coach": {
+    "intended_archetype": "Sage",
+    "match": "partial",
+    "flagged_phrases": [
+      {
+        "evidence_id": "e1",
+        "phrase": "Rules were made by people who never had to follow them",
+        "pulls_toward": "Rebel",
+        "reason": "Attacks authority instead of explaining. That is a Rebel signal, not a Sage one."
+      }
+    ],
+    "summary": "The copy reads as Rebel and Sage together. One line pulls away from the intended Sage."
+  }
+}
