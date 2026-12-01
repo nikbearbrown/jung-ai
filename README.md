@@ -127,8 +127,10 @@ build the world that personality lives in.
 | [docs/competitive-analysis.md](docs/competitive-analysis.md) | What existing tools do and the gap Jung AI fills |
 | [docs/wireframes.md](docs/wireframes.md) | Every screen in the Figma design file, described |
 | [docs/customer-story.md](docs/customer-story.md) | Maya's story, the illustrative customer journey |
+| [docs/agent-architecture.md](docs/agent-architecture.md) | The three-agent design (Pattern Extractor, Scorer, Voice Coach), the Rebel-first focus, and where it differs from the strategy board |
+| [docs/visualizations.md](docs/visualizations.md) | Suggested ways to show a blend of archetypes |
 
-Everything in `docs/` was transcribed on 30 November 2026 from the two Figma files linked at the top.
+The first six files in `docs/` were transcribed on 30 November 2026 from the two Figma files linked at the top.
 The Figma files are the source; if they change, these files need updating.
 
 ## Open questions
