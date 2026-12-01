@@ -11,8 +11,8 @@ What do the twelve numbers mean?
 - **Shares of one whole.** The twelve scores add to 100 ("62% Explorer, 21% Sage…"). Easy to read
   and good for blend bars, but a high share for one archetype forces the others down, even when the
   copy is strong on two at once.
-- **Twelve independent scores.** Each archetype gets its own 0 to 100 alignment score, as in the
-  three-agent design. Copy can score high on two archetypes, or low on all twelve, which is exactly
+- **Twelve independent scores.** Each archetype gets its own 0 to 100 alignment score (all 12 are
+  scored on every run; decided 30 November 2026). Copy can score high on two archetypes, or low on all twelve, which is exactly
   what Mixed and Confused mean. Good for the wheel.
 
 The wheel works with either. The blend bar needs shares. Independent scores are the more honest
