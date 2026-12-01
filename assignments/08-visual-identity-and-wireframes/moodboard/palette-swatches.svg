@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120">
+
+<rect x="0" y="0" width="150" height="120" fill="#1C1C1C" stroke="#D9D6CF"/>
+<text x="12.0" y="96.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Ink</text>
+<text x="12.0" y="112.0" font-size="12" font-weight="400" fill="#FFFFFF" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#1C1C1C</text>
+<rect x="150" y="0" width="150" height="120" fill="#FAF7F2" stroke="#D9D6CF"/>
+<text x="162.0" y="96.0" font-size="14" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Paper</text>
+<text x="162.0" y="112.0" font-size="12" font-weight="400" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#FAF7F2</text>
+<rect x="300" y="0" width="150" height="120" fill="#8C1D18" stroke="#D9D6CF"/>
+<text x="312.0" y="96.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Deep Red</text>
+<text x="312.0" y="112.0" font-size="12" font-weight="400" fill="#FFFFFF" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#8C1D18</text>
+<rect x="450" y="0" width="150" height="120" fill="#1F4E79" stroke="#D9D6CF"/>
+<text x="462.0" y="96.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Ink Blue</text>
+<text x="462.0" y="112.0" font-size="12" font-weight="400" fill="#FFFFFF" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#1F4E79</text>
+<rect x="600" y="0" width="150" height="120" fill="#5F5A54" stroke="#D9D6CF"/>
+<text x="612.0" y="96.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Stone</text>
+<text x="612.0" y="112.0" font-size="12" font-weight="400" fill="#FFFFFF" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#5F5A54</text>
+<rect x="750" y="0" width="150" height="120" fill="#8A877F" stroke="#D9D6CF"/>
+<text x="762.0" y="96.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Graphite</text>
+<text x="762.0" y="112.0" font-size="12" font-weight="400" fill="#FFFFFF" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#8A877F</text>
+<rect x="900" y="0" width="150" height="120" fill="#D9D6CF" stroke="#D9D6CF"/>
+<text x="912.0" y="96.0" font-size="14" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Rule</text>
+<text x="912.0" y="112.0" font-size="12" font-weight="400" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#D9D6CF</text>
+<rect x="1050" y="0" width="150" height="120" fill="#FFFFFF" stroke="#D9D6CF"/>
+<text x="1062.0" y="96.0" font-size="14" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >White</text>
+<text x="1062.0" y="112.0" font-size="12" font-weight="400" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#FFFFFF</text>
+</svg>

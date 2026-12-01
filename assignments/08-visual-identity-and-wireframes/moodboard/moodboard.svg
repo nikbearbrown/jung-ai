@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1010" width="1600" height="1010">
+<rect width="1600" height="1010" fill="#FAF7F2"/>
+<text x="40.0" y="56.0" font-size="30" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Jung AI mood board</text>
+<text x="40.0" y="84.0" font-size="15" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >A specification, not a collage. The Sage: restrained, evidence-forward, patient. With a Caregiver's warmth.</text>
+<text x="40.0" y="136.0" font-size="12" font-weight="700" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.5">COLOR</text>
+<rect x="40" y="150" width="180" height="110" fill="#1C1C1C" stroke="#D9D6CF"/>
+<text x="40.0" y="282.0" font-size="15" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Ink</text>
+<text x="40.0" y="302.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#1C1C1C</text>
+<text x="40.0" y="322.0" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Body text, headings, logo,</text>
+<text x="40.0" y="337.9" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >default data marks</text>
+<rect x="232" y="150" width="180" height="110" fill="#FAF7F2" stroke="#D9D6CF"/>
+<text x="232.0" y="282.0" font-size="15" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Paper</text>
+<text x="232.0" y="302.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#FAF7F2</text>
+<text x="232.0" y="322.0" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Page background</text>
+<rect x="424" y="150" width="180" height="110" fill="#8C1D18" stroke="#D9D6CF"/>
+<text x="424.0" y="282.0" font-size="15" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Deep Red</text>
+<text x="424.0" y="302.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#8C1D18</text>
+<text x="424.0" y="322.0" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >The one accent: primary</text>
+<text x="424.0" y="337.9" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >button, the top archetype</text>
+<rect x="616" y="150" width="180" height="110" fill="#1F4E79" stroke="#D9D6CF"/>
+<text x="616.0" y="282.0" font-size="15" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Ink Blue</text>
+<text x="616.0" y="302.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#1F4E79</text>
+<text x="616.0" y="322.0" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Links, the second archetype</text>
+<rect x="808" y="150" width="180" height="110" fill="#5F5A54" stroke="#D9D6CF"/>
+<text x="808.0" y="282.0" font-size="15" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Stone</text>
+<text x="808.0" y="302.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#5F5A54</text>
+<text x="808.0" y="322.0" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Secondary text, captions</text>
+<rect x="1000" y="150" width="180" height="110" fill="#8A877F" stroke="#D9D6CF"/>
+<text x="1000.0" y="282.0" font-size="15" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Graphite</text>
+<text x="1000.0" y="302.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#8A877F</text>
+<text x="1000.0" y="322.0" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Data marks for the other</text>
+<text x="1000.0" y="337.9" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >ten archetypes (shapes</text>
+<text x="1000.0" y="353.9" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >only, not text)</text>
+<rect x="1192" y="150" width="180" height="110" fill="#D9D6CF" stroke="#D9D6CF"/>
+<text x="1192.0" y="282.0" font-size="15" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Rule</text>
+<text x="1192.0" y="302.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#D9D6CF</text>
+<text x="1192.0" y="322.0" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Hairlines, chart grid, card</text>
+<text x="1192.0" y="337.9" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >borders (decoration only)</text>
+<rect x="1384" y="150" width="180" height="110" fill="#FFFFFF" stroke="#D9D6CF"/>
+<text x="1384.0" y="282.0" font-size="15" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >White</text>
+<text x="1384.0" y="302.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >#FFFFFF</text>
+<text x="1384.0" y="322.0" font-size="11" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Cards and form fields</text>
+<text x="40.0" y="420.0" font-size="12" font-weight="700" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.5">TYPE</text>
+<text x="40.0" y="478.0" font-size="46" font-weight="600" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Know who your brand sounds like.</text>
+<text x="40.0" y="508.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Headings: Source Serif 4, weight 600. Open license (SIL OFL).</text>
+<text x="40.0" y="548.0" font-size="18" font-weight="400" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Your copy reads as Magician and Jester, close together. That is a Mixed</text>
+<text x="40.0" y="575.9" font-size="18" font-weight="400" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >result: two voices share the lead. Here are the phrases behind each one.</text>
+<text x="40.0" y="640.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Body and interface: Inter, weights 400 and 700. Open license (SIL OFL). Numbers use tabular figures.</text>
+<text x="900.0" y="420.0" font-size="12" font-weight="700" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.5">MARK</text>
+<g transform="translate(900,440)"><line x1="60.00" y1="44.00" x2="60.00" y2="24.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="46.14" x2="78.00" y2="28.82" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="52.00" x2="91.18" y2="42.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="76.00" y1="60.00" x2="96.00" y2="60.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="68.00" x2="91.18" y2="78.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="73.86" x2="87.00" y2="106.77" stroke="#8C1D18" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="60.00" y1="76.00" x2="60.00" y2="96.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="73.86" x2="42.00" y2="91.18" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="68.00" x2="28.82" y2="78.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="44.00" y1="60.00" x2="14.00" y2="60.00" stroke="#1F4E79" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="52.00" x2="28.82" y2="42.00" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="46.14" x2="42.00" y2="28.82" stroke="#1C1C1C" stroke-width="7.00" stroke-linecap="round"/>
+<text x="140" y="82" font-size="64" font-weight="600" fill="#1C1C1C" letter-spacing="-0.5" font-family="Source Serif 4, Georgia, serif">Jung<tspan dx="14.08" fill="#8C1D18">AI</tspan></text></g>
+<g transform="translate(1360,440)"><rect width="200" height="120" fill="#1C1C1C"/><g transform="translate(40,0)"><line x1="60.00" y1="44.00" x2="60.00" y2="24.00" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="46.14" x2="78.00" y2="28.82" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="52.00" x2="91.18" y2="42.00" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="76.00" y1="60.00" x2="96.00" y2="60.00" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="68.00" x2="91.18" y2="78.00" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="73.86" x2="87.00" y2="106.77" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="60.00" y1="76.00" x2="60.00" y2="96.00" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="73.86" x2="42.00" y2="91.18" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="68.00" x2="28.82" y2="78.00" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="44.00" y1="60.00" x2="14.00" y2="60.00" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="52.00" x2="28.82" y2="42.00" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="46.14" x2="42.00" y2="28.82" stroke="#FAF7F2" stroke-width="7.00" stroke-linecap="round"/></g></g>
+<text x="900.0" y="600.0" font-size="13" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Twelve spokes in a fixed order. The two long ones are Jung AI's own blend: Sage first, Caregiver second.</text>
+<text x="40.0" y="712.0" font-size="12" font-weight="700" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.5">TEXTURE AND LINE</text>
+<rect x="40" y="728" width="280" height="150" fill="#FFFFFF" stroke="#D9D6CF"/>
+<line x1="60" y1="728" x2="60" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="80" y1="728" x2="80" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="100" y1="728" x2="100" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="120" y1="728" x2="120" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="140" y1="728" x2="140" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="160" y1="728" x2="160" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="180" y1="728" x2="180" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="200" y1="728" x2="200" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="220" y1="728" x2="220" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="240" y1="728" x2="240" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="260" y1="728" x2="260" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="280" y1="728" x2="280" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="300" y1="728" x2="300" y2="878" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="40" y1="748" x2="320" y2="748" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="40" y1="768" x2="320" y2="768" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="40" y1="788" x2="320" y2="788" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="40" y1="808" x2="320" y2="808" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="40" y1="828" x2="320" y2="828" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="40" y1="848" x2="320" y2="848" stroke="#D9D6CF" stroke-width="1"/>
+<line x1="40" y1="868" x2="320" y2="868" stroke="#D9D6CF" stroke-width="1"/>
+<text x="40.0" y="900.0" font-size="14" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Hairline grid</text>
+<text x="40.0" y="920.0" font-size="12" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Thin rules and chart rings, like graph paper</text>
+<text x="40.0" y="937.4" font-size="12" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >in a notebook.</text>
+<rect x="340" y="728" width="280" height="150" fill="#FFFFFF" stroke="#D9D6CF"/>
+<text x="360.0" y="790.0" font-size="17" font-weight="400" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >make the impossible</text>
+<line x1="360" y1="797" x2="508" y2="797" stroke="#8C1D18" stroke-width="2.5"/>
+<rect x="518" y="774" width="22" height="22" fill="#8C1D18"/><text x="529.0" y="790.0" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >A</text>
+<text x="360.0" y="835.0" font-size="17" font-weight="400" fill="#1C1C1C" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >life is too short</text>
+<line x1="360" y1="842" x2="478" y2="842" stroke="#1F4E79" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="488" y="819" width="22" height="22" fill="#1F4E79"/><text x="499.0" y="835.0" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >B</text>
+<text x="340.0" y="900.0" font-size="14" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Margin note</text>
+<text x="340.0" y="920.0" font-size="12" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >A marked phrase with a letter tag and an</text>
+<text x="340.0" y="937.4" font-size="12" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >underline. Evidence shown, not asserted.</text>
+<rect x="640" y="728" width="280" height="150" fill="#FAF7F2" stroke="#D9D6CF"/>
+<text x="640.0" y="900.0" font-size="14" font-weight="700" fill="#1C1C1C" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Flat paper</text>
+<text x="640.0" y="920.0" font-size="12" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Off-white ground. No gradients, no glow, no</text>
+<text x="640.0" y="937.4" font-size="12" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >glass.</text>
+<text x="960.0" y="712.0" font-size="12" font-weight="700" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">INSPIRATION GRID: TEN IMAGES TO FIND (placeholders, no third-party images embedded)</text>
+<rect x="960" y="728" width="112" height="84" fill="none" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="1016.0" y="776.0" font-size="20" font-weight="700" fill="#5F5A54" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >1</text>
+<text x="960.0" y="828.0" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Reference-book page</text>
+<text x="960.0" y="841.6" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >with margin notes</text>
+<rect x="1084" y="728" width="112" height="84" fill="none" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="1140.0" y="776.0" font-size="20" font-weight="700" fill="#5F5A54" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >2</text>
+<text x="1084.0" y="828.0" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Printed star chart</text>
+<text x="1084.0" y="841.6" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >or compass rose</text>
+<rect x="1208" y="728" width="112" height="84" fill="none" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="1264.0" y="776.0" font-size="20" font-weight="700" fill="#5F5A54" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >3</text>
+<text x="1208.0" y="828.0" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Editor's proof with</text>
+<text x="1208.0" y="841.6" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >pencil marks</text>
+<rect x="1332" y="728" width="112" height="84" fill="none" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="1388.0" y="776.0" font-size="20" font-weight="700" fill="#5F5A54" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >4</text>
+<text x="1332.0" y="828.0" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Library card catalog</text>
+<text x="1332.0" y="841.6" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >drawer</text>
+<rect x="1456" y="728" width="112" height="84" fill="none" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="1512.0" y="776.0" font-size="20" font-weight="700" fill="#5F5A54" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >5</text>
+<text x="1456.0" y="828.0" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Hand-set type in a</text>
+<text x="1456.0" y="841.6" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >tray</text>
+<rect x="960" y="858" width="112" height="84" fill="none" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="1016.0" y="906.0" font-size="20" font-weight="700" fill="#5F5A54" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >6</text>
+<text x="960.0" y="958.0" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Plain desk, one</text>
+<text x="960.0" y="971.6" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >notebook, daylight</text>
+<rect x="1084" y="858" width="112" height="84" fill="none" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="1140.0" y="906.0" font-size="20" font-weight="700" fill="#5F5A54" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >7</text>
+<text x="1084.0" y="958.0" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Field guide plate</text>
+<text x="1084.0" y="971.6" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >with labels</text>
+<rect x="1208" y="858" width="112" height="84" fill="none" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="1264.0" y="906.0" font-size="20" font-weight="700" fill="#5F5A54" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >8</text>
+<text x="1208.0" y="958.0" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Clock or instrument</text>
+<text x="1208.0" y="971.6" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >dial, twelve marks</text>
+<rect x="1332" y="858" width="112" height="84" fill="none" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="1388.0" y="906.0" font-size="20" font-weight="700" fill="#5F5A54" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >9</text>
+<text x="1332.0" y="958.0" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Two people reading</text>
+<text x="1332.0" y="971.6" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >one page</text>
+<rect x="1456" y="858" width="112" height="84" fill="none" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="1512.0" y="906.0" font-size="20" font-weight="700" fill="#5F5A54" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >10</text>
+<text x="1456.0" y="958.0" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Chalkboard diagram,</text>
+<text x="1456.0" y="971.6" font-size="10.5" font-weight="400" fill="#5F5A54" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >half erased</text>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1652" width="1200" height="1652">
+<title>Jung AI wireframe: What's an Archetype?</title>
+<rect width="1200" height="1652" fill="#FFFFFF"/>
+<rect x="0.0" y="0.0" width="1200.0" height="64.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<g transform="translate(60,14) scale(0.3)"><line x1="60.00" y1="44.00" x2="60.00" y2="24.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="46.14" x2="78.00" y2="28.82" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="52.00" x2="91.18" y2="42.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="76.00" y1="60.00" x2="96.00" y2="60.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="68.00" x2="91.18" y2="78.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="73.86" x2="87.00" y2="106.77" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="60.00" y1="76.00" x2="60.00" y2="96.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="73.86" x2="42.00" y2="91.18" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="68.00" x2="28.82" y2="78.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="44.00" y1="60.00" x2="14.00" y2="60.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="52.00" x2="28.82" y2="42.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="46.14" x2="42.00" y2="28.82" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/></g>
+<text x="104.0" y="38.0" font-size="16" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >JungAI</text>
+<text x="190.0" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Home</text>
+<text x="238.8" y="38.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >What's an Archetype?</text>
+<line x1="238.8" y1="46" x2="370.8" y2="46" stroke="#222222" stroke-width="2"/>
+<text x="394.8" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Archetypes</text>
+<text x="483.8" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Maya's Story</text>
+<text x="586.2" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >How It Works</text>
+<text x="688.6" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Find your archetype</text>
+<text x="837.9" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Sample result</text>
+<rect x="1036.0" y="13.0" width="104.0" height="38" rx="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="1088.0" y="37.0" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >Try JungAI</text>
+<circle cx="1022.0" cy="20.0" r="11" fill="#222222"/>
+<text x="1022.0" y="24.0" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >1</text>
+<text x="60.0" y="94.0" font-size="10.5" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">1 OPENING</text>
+<text x="60.0" y="150.0" font-size="34" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Archetypes are the oldest branding tool in the world.</text>
+<rect x="60.0" y="178.0" width="620.0" height="6" fill="#CFCFCF"/>
+<rect x="60.0" y="192.0" width="620.0" height="6" fill="#CFCFCF"/>
+<rect x="60.0" y="206.0" width="372.0" height="6" fill="#CFCFCF"/>
+<line x1="0" y1="244.0" x2="1200" y2="244.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="274.0" font-size="10.5" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">2 WHERE IT COMES FROM</text>
+<text x="60.0" y="314.0" font-size="26" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Carl Jung built the framework.</text>
+<text x="60.0" y="346.5" font-size="26" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Brands borrowed it.</text>
+<rect x="60.0" y="374.0" width="480.0" height="6" fill="#CFCFCF"/>
+<rect x="60.0" y="388.0" width="480.0" height="6" fill="#CFCFCF"/>
+<rect x="60.0" y="402.0" width="480.0" height="6" fill="#CFCFCF"/>
+<rect x="60.0" y="416.0" width="480.0" height="6" fill="#CFCFCF"/>
+<rect x="60.0" y="430.0" width="288.0" height="6" fill="#CFCFCF"/>
+<rect x="640.0" y="274.0" width="500.0" height="190.0" fill="none" stroke="#9A9A9A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="890.0" y="362.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >[Illustration: Jung and the collective</text>
+<text x="890.0" y="380.8" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >unconscious]</text>
+<line x1="0" y1="494.0" x2="1200" y2="494.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="524.0" font-size="10.5" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">3 THE SAME STORIES</text>
+<text x="60.0" y="564.0" font-size="26" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Every culture tells the same stories.</text>
+<rect x="60.0" y="594.0" width="344.0" height="120.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="80.0" y="630.0" font-size="17" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >The hero</text>
+<rect x="80.0" y="652.0" width="304.0" height="6" fill="#CFCFCF"/>
+<rect x="80.0" y="666.0" width="304.0" height="6" fill="#CFCFCF"/>
+<rect x="80.0" y="680.0" width="182.4" height="6" fill="#CFCFCF"/>
+<rect x="428.0" y="594.0" width="344.0" height="120.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="448.0" y="630.0" font-size="17" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >The sage</text>
+<rect x="448.0" y="652.0" width="304.0" height="6" fill="#CFCFCF"/>
+<rect x="448.0" y="666.0" width="304.0" height="6" fill="#CFCFCF"/>
+<rect x="448.0" y="680.0" width="182.4" height="6" fill="#CFCFCF"/>
+<rect x="796.0" y="594.0" width="344.0" height="120.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="816.0" y="630.0" font-size="17" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >The rebel</text>
+<rect x="816.0" y="652.0" width="304.0" height="6" fill="#CFCFCF"/>
+<rect x="816.0" y="666.0" width="304.0" height="6" fill="#CFCFCF"/>
+<rect x="816.0" y="680.0" width="182.4" height="6" fill="#CFCFCF"/>
+<line x1="0" y1="754.0" x2="1200" y2="754.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="784.0" font-size="10.5" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">4 WHY BRANDS USE THEM</text>
+<text x="60.0" y="824.0" font-size="26" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Brands that use archetypes win on three levels.</text>
+<text x="60.0" y="876.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Emotional connection</text>
+<rect x="60.0" y="896.0" width="314.0" height="6" fill="#CFCFCF"/>
+<rect x="60.0" y="910.0" width="314.0" height="6" fill="#CFCFCF"/>
+<rect x="60.0" y="924.0" width="188.4" height="6" fill="#CFCFCF"/>
+<text x="428.0" y="876.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Instant recognition</text>
+<rect x="428.0" y="896.0" width="314.0" height="6" fill="#CFCFCF"/>
+<rect x="428.0" y="910.0" width="314.0" height="6" fill="#CFCFCF"/>
+<rect x="428.0" y="924.0" width="188.4" height="6" fill="#CFCFCF"/>
+<text x="796.0" y="876.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Trust and credibility</text>
+<rect x="796.0" y="896.0" width="314.0" height="6" fill="#CFCFCF"/>
+<rect x="796.0" y="910.0" width="314.0" height="6" fill="#CFCFCF"/>
+<rect x="796.0" y="924.0" width="188.4" height="6" fill="#CFCFCF"/>
+<line x1="0" y1="964.0" x2="1200" y2="964.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="994.0" font-size="10.5" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">5 EXAMPLES</text>
+<text x="60.0" y="1034.0" font-size="26" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >You've met these brands, and their archetypes.</text>
+<rect x="60.0" y="1064.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="74.0" y="1094.0" font-size="13" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Example brand 1</text>
+<text x="74.0" y="1114.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >its archetype</text>
+<rect x="74.0" y="1130.0" width="228.5" height="6" fill="#CFCFCF"/>
+<rect x="74.0" y="1144.0" width="137.1" height="6" fill="#CFCFCF"/>
+<rect x="334.5" y="1064.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="348.5" y="1094.0" font-size="13" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Example brand 2</text>
+<text x="348.5" y="1114.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >its archetype</text>
+<rect x="348.5" y="1130.0" width="228.5" height="6" fill="#CFCFCF"/>
+<rect x="348.5" y="1144.0" width="137.1" height="6" fill="#CFCFCF"/>
+<rect x="609.0" y="1064.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="623.0" y="1094.0" font-size="13" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Example brand 3</text>
+<text x="623.0" y="1114.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >its archetype</text>
+<rect x="623.0" y="1130.0" width="228.5" height="6" fill="#CFCFCF"/>
+<rect x="623.0" y="1144.0" width="137.1" height="6" fill="#CFCFCF"/>
+<rect x="883.5" y="1064.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="897.5" y="1094.0" font-size="13" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Example brand 4</text>
+<text x="897.5" y="1114.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >its archetype</text>
+<rect x="897.5" y="1130.0" width="228.5" height="6" fill="#CFCFCF"/>
+<rect x="897.5" y="1144.0" width="137.1" height="6" fill="#CFCFCF"/>
+<text x="60.0" y="1196.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" text-decoration="underline">See all 12 archetypes</text>
+<line x1="0" y1="1226.0" x2="1200" y2="1226.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="1256.0" font-size="10.5" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">6 WHY NOW</text>
+<rect x="60.0" y="1272.0" width="1080.0" height="150.0" fill="#EDEDED" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="90.0" y="1318.0" font-size="24" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >AI writes more brand copy every day, and it drifts.</text>
+<rect x="90.0" y="1344.0" width="112.0" height="38" rx="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="146.0" y="1368.0" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >Try JungAI</text>
+<circle cx="88.0" cy="1344.0" r="11" fill="#222222"/>
+<text x="88.0" y="1348.0" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >1</text>
+<text x="90.0" y="1408.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Credit: Margaret Mark and Carol Pearson, The Hero and the Outlaw (2001)</text>
+<rect x="0.0" y="1456.0" width="1200.0" height="150.0" fill="#EDEDED" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="60.0" y="1496.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >JungAI</text>
+<text x="60.0" y="1518.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Archetype detection for brand copy</text>
+<rect x="60.0" y="1534.0" width="250.0" height="30.0" fill="none" stroke="#9A9A9A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="70.0" y="1554.0" font-size="11" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >[Humanitarians AI / Northeastern credit]</text>
+<text x="640.0" y="1496.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Explore</text>
+<rect x="640.0" y="1512.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="640.0" y="1528.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="640.0" y="1544.0" width="54.0" height="6" fill="#CFCFCF"/>
+<text x="810.0" y="1496.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Tool</text>
+<rect x="810.0" y="1512.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="810.0" y="1528.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="810.0" y="1544.0" width="54.0" height="6" fill="#CFCFCF"/>
+<text x="980.0" y="1496.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >About</text>
+<rect x="980.0" y="1512.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="980.0" y="1528.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="980.0" y="1544.0" width="54.0" height="6" fill="#CFCFCF"/>
+<text x="60.0" y="1634.0" font-size="11" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Low-fidelity wireframe. Design: Nina (Figma file). Redrawn from the written description in docs/wireframes.md. [ ] = placeholder in the design.</text>
+</svg>

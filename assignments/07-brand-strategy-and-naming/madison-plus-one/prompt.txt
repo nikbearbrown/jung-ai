@@ -1,0 +1,15 @@
+You are drafting brand foundation copy for a startup brand. Use only the facts below. Do not add statistics, customers or claims that are not in the facts.
+
+FACTS
+- Product: Jung AI reads a piece of brand copy and tells you which of the 12 Jungian brand archetypes it sounds like, how sure it is, and whether the personality is single, mixed or confused.
+- It scores all 12 archetypes on every run, 0 to 100 each, reports the top two with confidence, and shows the phrases behind the result.
+- For: organizations (brand managers, agency creative teams, content teams using AI) and people (students, job seekers, freelancers, executives).
+- It is not a sentiment tool, a style checker, a copy rewriter or a personality test. A result is evidence, not a verdict.
+- Insight: brands spend heavily defining a personality, then lose it one post at a time, and nothing measures the loss.
+- Tone: the Sage. Clear, calm, evidence-based. Truthful, kind, no flattery.
+- Key thought: Know who your brand sounds like.
+
+TASK
+1. Write a one-sentence mission statement (what it does, who it serves, how it creates value).
+2. Write a unique value proposition in this form: "Our product helps [specific audience] achieve [specific result] through [unique offering]."
+Return only the two items, labeled Mission and UVP.

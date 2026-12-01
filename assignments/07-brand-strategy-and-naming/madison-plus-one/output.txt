@@ -1,0 +1,3 @@
+**Mission:** Jung AI reads brand copy and identifies which of the 12 Jungian archetypes it sounds like, giving brand managers, creative teams, and individuals the evidence they need to know and protect their brand's personality.
+
+**UVP:** Our product helps brand managers and agency creative teams achieve archetype clarity through evidence-based copy analysis that scores all 12 Jungian archetypes and surfaces the phrases behind the result.

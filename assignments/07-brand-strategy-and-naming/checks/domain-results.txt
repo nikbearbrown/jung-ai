@@ -1,0 +1,51 @@
+Run (UTC): 2026-12-01 03:09   Run (local): 2026-11-30 22:09 EST
+Controls (known registered names; each should say 200):
+  github.com 200
+  claude.ai 200
+  github.io 200
+  web.app 200
+domain | RDAP status | registered since | registrar | nameservers
+jungai.com | 200 | 2011-08-20 | Gname.com Pte. Ltd. | ns1.afternic.com. ns2.afternic.com. 
+jungai.ai | 404 | - | - | -
+jungai.io | 404 | - | - | -
+jungai.app | 404 | - | - | -
+jung-ai.com | 200 | 2025-02-13 | GoDaddy.com, LLC | ns39.domaincontrol.com. ns40.domaincontrol.com. 
+jung-ai.ai | 404 | - | - | -
+jung-ai.io | 404 | - | - | -
+jung-ai.app | 404 | - | - | -
+archetypecheck.com | 404 | - | - | -
+archetypecheck.ai | 404 | - | - | -
+archetypecheck.io | 404 | - | - | -
+archetypecheck.app | 404 | - | - | -
+archetypemeter.com | 404 | - | - | -
+archetypemeter.ai | 404 | - | - | -
+archetypemeter.io | 404 | - | - | -
+archetypemeter.app | 404 | - | - | -
+archetypescore.com | 200 | 2026-10-02 | Cloudflare, Inc. | deb.ns.cloudflare.com. ned.ns.cloudflare.com. 
+archetypescore.ai | 404 | - | - | -
+archetypescore.io | 404 | - | - | -
+archetypescore.app | 404 | - | - | -
+archetypemonitor.com | 404 | - | - | -
+archetypemonitor.ai | 404 | - | - | -
+archetypemonitor.io | 404 | - | - | -
+archetypemonitor.app | 404 | - | - | -
+copyarchetype.com | 404 | - | - | -
+copyarchetype.ai | 404 | - | - | -
+copyarchetype.io | 404 | - | - | -
+copyarchetype.app | 404 | - | - | -
+twelvefold.com | 200 | 2004-10-11 | GoDaddy.com, LLC | ns-1103.awsdns-09.org. ns-1721.awsdns-23.co.uk. 
+twelvefold.ai | 200 | 2023-02-11 | NameCheap, Inc. | adi.ns.cloudflare.com. houston.ns.cloudflare.com. 
+twelvefold.io | 200 | 2023-02-23 | MarkMonitor Inc. | keanu.ns.cloudflare.com. sasha.ns.cloudflare.com. 
+twelvefold.app | 200 | 2026-05-29 | Name.com, Inc. | ns1.vercel-dns.com. ns2.vercel-dns.com. 
+soundslike.com | 200 | 2025-08-19 | Dynadot Inc | ns5.afternic.com. ns6.afternic.com. 
+soundslike.ai | 200 | 2025-10-16 | NameCheap, Inc. | dns1.registrar-servers.com. dns2.registrar-servers.com. 
+soundslike.io | 200 | 2025-12-06 | GoDaddy.com, LLC | ns1.afternic.com. ns2.afternic.com. 
+soundslike.app | 200 | 2019-05-12 | Key-Systems LLC | dns12.pointhq.com. dns15.pointhq.com. 
+twelvespoke.com | 404 | - | - | -
+twelvespoke.ai | 404 | - | - | -
+twelvespoke.io | 404 | - | - | -
+twelvespoke.app | 404 | - | - | -
+mythoscope.com | 200 | 2022-08-23 | NameCheap, Inc. | ns1.afternic.com. ns2.afternic.com. 
+mythoscope.ai | 200 | 2026-04-18 | Cloudflare, Inc | marlowe.ns.cloudflare.com. rick.ns.cloudflare.com. 
+mythoscope.io | 200 | 2026-04-25 | Porkbun LLC | curitiba.ns.porkbun.com. fortaleza.ns.porkbun.com. 
+mythoscope.app | 200 | 2026-03-25 | CloudFlare, Inc. | marlowe.ns.cloudflare.com. rick.ns.cloudflare.com. 

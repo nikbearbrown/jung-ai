@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1186" width="1200" height="1186">
+<title>Jung AI wireframe: The 12 Archetypes</title>
+<rect width="1200" height="1186" fill="#FFFFFF"/>
+<rect x="0.0" y="0.0" width="1200.0" height="64.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<g transform="translate(60,14) scale(0.3)"><line x1="60.00" y1="44.00" x2="60.00" y2="24.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="46.14" x2="78.00" y2="28.82" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="52.00" x2="91.18" y2="42.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="76.00" y1="60.00" x2="96.00" y2="60.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="68.00" x2="91.18" y2="78.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="73.86" x2="87.00" y2="106.77" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="60.00" y1="76.00" x2="60.00" y2="96.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="73.86" x2="42.00" y2="91.18" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="68.00" x2="28.82" y2="78.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="44.00" y1="60.00" x2="14.00" y2="60.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="52.00" x2="28.82" y2="42.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="46.14" x2="42.00" y2="28.82" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/></g>
+<text x="104.0" y="38.0" font-size="16" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >JungAI</text>
+<text x="190.0" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Home</text>
+<text x="238.8" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >What's an Archetype?</text>
+<text x="394.8" y="38.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Archetypes</text>
+<line x1="394.8" y1="46" x2="460.8" y2="46" stroke="#222222" stroke-width="2"/>
+<text x="483.8" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Maya's Story</text>
+<text x="586.2" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >How It Works</text>
+<text x="688.6" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Find your archetype</text>
+<text x="837.9" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Sample result</text>
+<rect x="1036.0" y="13.0" width="104.0" height="38" rx="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="1088.0" y="37.0" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >Try JungAI</text>
+<circle cx="1022.0" cy="20.0" r="11" fill="#222222"/>
+<text x="1022.0" y="24.0" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >1</text>
+<text x="60.0" y="94.0" font-size="10.5" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">1 INTRO</text>
+<text x="60.0" y="150.0" font-size="34" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >The 12 Archetypes</text>
+<rect x="60.0" y="174.0" width="560.0" height="6" fill="#CFCFCF"/>
+<rect x="60.0" y="188.0" width="336.0" height="6" fill="#CFCFCF"/>
+<rect x="660.0" y="124.0" width="480.0" height="44.0" fill="none" stroke="#9A9A9A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="676.0" y="151.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >[Add one line on the Jung, Mark and Pearson lineage]</text>
+<line x1="0" y1="224.0" x2="1200" y2="224.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="254.0" font-size="10.5" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">2 FILTER AND CARDS</text>
+<text x="60.0" y="290.0" font-size="13" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Group by motivation:</text>
+<rect x="210.0" y="270.0" width="50.2" height="30" rx="15" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="235.1" y="290.0" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >All</text>
+<rect x="270.2" y="270.0" width="116.8" height="30" rx="15" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+<text x="328.6" y="290.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >Independence</text>
+<rect x="397.0" y="270.0" width="79.8" height="30" rx="15" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+<text x="436.9" y="290.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >Mastery</text>
+<rect x="486.8" y="270.0" width="94.6" height="30" rx="15" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+<text x="534.1" y="290.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >Belonging</text>
+<rect x="591.4" y="270.0" width="94.6" height="30" rx="15" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+<text x="638.7" y="290.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >Stability</text>
+<circle cx="202.0" cy="270.0" r="11" fill="#222222"/>
+<text x="202.0" y="274.0" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >5</text>
+<rect x="60.0" y="324.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="74.0" y="352.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Innocent</text>
+<text x="74.0" y="374.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To experience paradise</text>
+<rect x="334.5" y="324.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="348.5" y="352.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Everyman</text>
+<text x="348.5" y="374.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To connect and belong</text>
+<rect x="609.0" y="324.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="623.0" y="352.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Hero</text>
+<text x="623.0" y="374.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To prove worth through</text>
+<text x="623.0" y="391.2" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >courageous action</text>
+<rect x="883.5" y="324.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="897.5" y="352.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Rebel</text>
+<text x="897.5" y="374.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To overturn what isn't working</text>
+<rect x="60.0" y="442.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="74.0" y="470.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Explorer</text>
+<text x="74.0" y="492.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To experience freedom and find</text>
+<text x="74.0" y="509.2" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >yourself</text>
+<rect x="334.5" y="442.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="348.5" y="470.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Sage</text>
+<text x="348.5" y="492.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To understand the world and</text>
+<text x="348.5" y="509.2" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >share wisdom</text>
+<rect x="609.0" y="442.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="623.0" y="470.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Magician</text>
+<text x="623.0" y="492.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To make dreams come true</text>
+<rect x="883.5" y="442.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="897.5" y="470.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Lover</text>
+<text x="897.5" y="492.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To find and give love</text>
+<rect x="60.0" y="560.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="74.0" y="588.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Jester</text>
+<text x="74.0" y="610.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To live in the moment with</text>
+<text x="74.0" y="627.2" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >full enjoyment</text>
+<rect x="334.5" y="560.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="348.5" y="588.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Caregiver</text>
+<text x="348.5" y="610.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To protect and care for others</text>
+<rect x="609.0" y="560.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="623.0" y="588.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Creator</text>
+<text x="623.0" y="610.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To create something of</text>
+<text x="623.0" y="627.2" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >enduring value</text>
+<rect x="883.5" y="560.0" width="256.5" height="100.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="897.5" y="588.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Ruler</text>
+<text x="897.5" y="610.0" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >To create prosperity and</text>
+<text x="897.5" y="627.2" font-size="11.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >success</text>
+<circle cx="312.5" cy="328.0" r="11" fill="#222222"/>
+<text x="312.5" y="332.0" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >4</text>
+<line x1="0" y1="700.0" x2="1200" y2="700.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="730.0" font-size="10.5" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">3 THE THREE LABELS</text>
+<text x="60.0" y="770.0" font-size="26" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Single, Mixed or Confused</text>
+<rect x="60.0" y="800.0" width="344.0" height="96.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="80.0" y="834.0" font-size="17" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Single</text>
+<text x="80.0" y="860.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >One archetype clearly leads.</text>
+<rect x="428.0" y="800.0" width="344.0" height="96.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="448.0" y="834.0" font-size="17" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Mixed</text>
+<text x="448.0" y="860.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Two archetypes share the lead.</text>
+<rect x="796.0" y="800.0" width="344.0" height="96.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="816.0" y="834.0" font-size="17" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Confused</text>
+<text x="816.0" y="860.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >No archetype leads.</text>
+<rect x="60.0" y="920.0" width="112.0" height="38" rx="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="116.0" y="944.0" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >Find yours</text>
+<circle cx="58.0" cy="920.0" r="11" fill="#222222"/>
+<text x="58.0" y="924.0" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >2</text>
+<rect x="0.0" y="990.0" width="1200.0" height="150.0" fill="#EDEDED" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="60.0" y="1030.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >JungAI</text>
+<text x="60.0" y="1052.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Archetype detection for brand copy</text>
+<rect x="60.0" y="1068.0" width="250.0" height="30.0" fill="none" stroke="#9A9A9A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="70.0" y="1088.0" font-size="11" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >[Humanitarians AI / Northeastern credit]</text>
+<text x="640.0" y="1030.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Explore</text>
+<rect x="640.0" y="1046.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="640.0" y="1062.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="640.0" y="1078.0" width="54.0" height="6" fill="#CFCFCF"/>
+<text x="810.0" y="1030.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Tool</text>
+<rect x="810.0" y="1046.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="810.0" y="1062.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="810.0" y="1078.0" width="54.0" height="6" fill="#CFCFCF"/>
+<text x="980.0" y="1030.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >About</text>
+<rect x="980.0" y="1046.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="980.0" y="1062.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="980.0" y="1078.0" width="54.0" height="6" fill="#CFCFCF"/>
+<text x="60.0" y="1168.0" font-size="11" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Low-fidelity wireframe. Design: Nina (Figma file). Redrawn from the written description in docs/wireframes.md. [ ] = placeholder in the design.</text>
+</svg>

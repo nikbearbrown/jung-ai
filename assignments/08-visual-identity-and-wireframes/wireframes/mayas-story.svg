@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1410" width="1200" height="1410">
+<title>Jung AI wireframe: Maya's Story</title>
+<rect width="1200" height="1410" fill="#FFFFFF"/>
+<rect x="0.0" y="0.0" width="1200.0" height="64.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<g transform="translate(60,14) scale(0.3)"><line x1="60.00" y1="44.00" x2="60.00" y2="24.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="46.14" x2="78.00" y2="28.82" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="52.00" x2="91.18" y2="42.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="76.00" y1="60.00" x2="96.00" y2="60.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="73.86" y1="68.00" x2="91.18" y2="78.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="68.00" y1="73.86" x2="87.00" y2="106.77" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="60.00" y1="76.00" x2="60.00" y2="96.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="73.86" x2="42.00" y2="91.18" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="68.00" x2="28.82" y2="78.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="44.00" y1="60.00" x2="14.00" y2="60.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="46.14" y1="52.00" x2="28.82" y2="42.00" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/>
+<line x1="52.00" y1="46.14" x2="42.00" y2="28.82" stroke="#222222" stroke-width="7.00" stroke-linecap="round"/></g>
+<text x="104.0" y="38.0" font-size="16" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >JungAI</text>
+<text x="190.0" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Home</text>
+<text x="238.8" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >What's an Archetype?</text>
+<text x="394.8" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Archetypes</text>
+<text x="483.8" y="38.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Maya's Story</text>
+<line x1="483.8" y1="46" x2="563.0" y2="46" stroke="#222222" stroke-width="2"/>
+<text x="586.2" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >How It Works</text>
+<text x="688.6" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Find your archetype</text>
+<text x="837.9" y="38.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Sample result</text>
+<rect x="1036.0" y="13.0" width="104.0" height="38" rx="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="1088.0" y="37.0" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >Try JungAI</text>
+<circle cx="1022.0" cy="20.0" r="11" fill="#222222"/>
+<text x="1022.0" y="24.0" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >1</text>
+<text x="60.0" y="94.0" font-size="10.5" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="1.2">LONG-FORM PAGE: THE CUSTOMER JOURNEY</text>
+<text x="60.0" y="154.0" font-size="36" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Maya's Story</text>
+<text x="60.0" y="186.0" font-size="15" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >The Brand Whisperer's Quest. The birth of JungAI, a hero's journey.</text>
+<line x1="0" y1="224.0" x2="1200" y2="224.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="268.0" font-size="30" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >1</text>
+<text x="104.0" y="266.0" font-size="19" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >The ordinary world</text>
+<text x="360.0" y="262.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >A brand consultant watches clients struggle with AI-written content.</text>
+<rect x="360.0" y="290.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="304.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="318.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="332.0" width="384.0" height="6" fill="#CFCFCF"/>
+<line x1="0" y1="364.0" x2="1200" y2="364.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="408.0" font-size="30" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >2</text>
+<text x="104.0" y="406.0" font-size="19" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >The call to adventure</text>
+<text x="360.0" y="402.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >A sentiment dashboard is all green, and everything sounds wrong.</text>
+<rect x="360.0" y="430.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="444.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="458.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="472.0" width="384.0" height="6" fill="#CFCFCF"/>
+<rect x="1020.0" y="384.0" width="120.0" height="100.0" fill="#EDEDED" stroke="#9A9A9A" stroke-width="1.5"/>
+<line x1="1020.0" y1="384.0" x2="1140.0" y2="484.0" stroke="#9A9A9A"/>
+<line x1="1140.0" y1="384.0" x2="1020.0" y2="484.0" stroke="#9A9A9A"/>
+<rect x="1028.0" y="420.5" width="104.0" height="27.0" fill="#FFFFFF"/>
+<text x="1080.0" y="439.5" font-size="12" font-weight="400" fill="#555555" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >[Image: assumed]</text>
+<line x1="0" y1="504.0" x2="1200" y2="504.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="548.0" font-size="30" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >3</text>
+<text x="104.0" y="546.0" font-size="19" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >Crossing the threshold</text>
+<text x="360.0" y="542.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >She builds a tool that scores copy against all 12 archetypes.</text>
+<rect x="360.0" y="570.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="584.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="598.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="612.0" width="384.0" height="6" fill="#CFCFCF"/>
+<line x1="0" y1="644.0" x2="1200" y2="644.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="688.0" font-size="30" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >4</text>
+<text x="104.0" y="686.0" font-size="19" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >The ordeal</text>
+<text x="360.0" y="682.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >A team's content reads as Confused. They work back to the archetype they meant.</text>
+<rect x="360.0" y="710.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="724.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="738.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="752.0" width="384.0" height="6" fill="#CFCFCF"/>
+<rect x="1020.0" y="664.0" width="120.0" height="100.0" fill="#EDEDED" stroke="#9A9A9A" stroke-width="1.5"/>
+<line x1="1020.0" y1="664.0" x2="1140.0" y2="764.0" stroke="#9A9A9A"/>
+<line x1="1140.0" y1="664.0" x2="1020.0" y2="764.0" stroke="#9A9A9A"/>
+<rect x="1028.0" y="700.5" width="104.0" height="27.0" fill="#FFFFFF"/>
+<text x="1080.0" y="719.5" font-size="12" font-weight="400" fill="#555555" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >[Image: assumed]</text>
+<line x1="0" y1="784.0" x2="1200" y2="784.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="828.0" font-size="30" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >5</text>
+<text x="104.0" y="826.0" font-size="19" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >The reward</text>
+<text x="360.0" y="822.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Teams begin running a personality check before content goes live.</text>
+<rect x="360.0" y="850.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="864.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="878.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="892.0" width="384.0" height="6" fill="#CFCFCF"/>
+<line x1="0" y1="924.0" x2="1200" y2="924.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<text x="60.0" y="968.0" font-size="30" font-weight="700" fill="#9A9A9A" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >6</text>
+<text x="104.0" y="966.0" font-size="19" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >The return</text>
+<text x="360.0" y="962.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Maya explains what changed: it measures who the copy sounds like.</text>
+<rect x="360.0" y="990.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="1004.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="1018.0" width="640.0" height="6" fill="#CFCFCF"/>
+<rect x="360.0" y="1032.0" width="384.0" height="6" fill="#CFCFCF"/>
+<line x1="0" y1="1064.0" x2="1200" y2="1064.0" stroke="#9A9A9A" stroke-dasharray="2 4"/>
+<rect x="60.0" y="1094.0" width="1080.0" height="90.0" fill="none" stroke="#9A9A9A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="90.0" y="1146.0" font-size="14" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >[Closing call to action: assumed here, not in the description]</text>
+<rect x="980.0" y="1120.0" width="130.0" height="38" rx="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="1045.0" y="1144.0" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >Try JungAI</text>
+<circle cx="978.0" cy="1120.0" r="11" fill="#222222"/>
+<text x="978.0" y="1124.0" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" >1</text>
+<rect x="0.0" y="1214.0" width="1200.0" height="150.0" fill="#EDEDED" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="60.0" y="1254.0" font-size="15" font-weight="700" fill="#222222" text-anchor="start" font-family="Source Serif 4, Georgia, serif" >JungAI</text>
+<text x="60.0" y="1276.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Archetype detection for brand copy</text>
+<rect x="60.0" y="1292.0" width="250.0" height="30.0" fill="none" stroke="#9A9A9A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="70.0" y="1312.0" font-size="11" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >[Humanitarians AI / Northeastern credit]</text>
+<text x="640.0" y="1254.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Explore</text>
+<rect x="640.0" y="1270.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="640.0" y="1286.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="640.0" y="1302.0" width="54.0" height="6" fill="#CFCFCF"/>
+<text x="810.0" y="1254.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Tool</text>
+<rect x="810.0" y="1270.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="810.0" y="1286.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="810.0" y="1302.0" width="54.0" height="6" fill="#CFCFCF"/>
+<text x="980.0" y="1254.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >About</text>
+<rect x="980.0" y="1270.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="980.0" y="1286.0" width="90.0" height="6" fill="#CFCFCF"/>
+<rect x="980.0" y="1302.0" width="54.0" height="6" fill="#CFCFCF"/>
+<text x="60.0" y="1392.0" font-size="11" font-weight="400" fill="#555555" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif" >Low-fidelity wireframe. Design: Nina (Figma file). Redrawn from the written description in docs/wireframes.md. [ ] = placeholder in the design. Stage text is shortened from docs/customer-story.md; the story is illustrative. The description says only 'long-form page', so the row layout is this drawing's reading.</text>
+</svg>
