@@ -8,6 +8,10 @@
 
 Start with a human-triggered offline run on a known company and an approved export. The operator chooses the company, relevant brand or sub-brand, a dated window, the official publisher accounts or approved exports, platform/locale, caps for posts and media, and the intended archetype if one is known. Confirm account ownership via the company's official sites or another primary source before collecting. Capture source access method, effective date range and what is excluded in the plan. Keep live account configuration and credentials outside Git; approval to collect is separate from API authentication. Use exact publisher IDs, not a model-generated search URL.
 
+## Workflow diagram
+
+Proposed flow, including source failures, evidence checks and human review.
+
 ```mermaid
 flowchart TD
   A["Operator confirms company, sources and dates"] --> B{"Plan and access approved?"}
@@ -19,7 +23,10 @@ flowchart TD
   C -- Denied or retries exhausted --> R["Record source unavailable, not zero"]
   N --> D["Deduplicate and record coverage"]
   R --> D
-  D --> P["Extract caption cues, image OCR and visible evidence separately"]
+  D --> K{"Required sources available?"}
+  K -- No --> W["Withhold planned aggregate; human may approve a narrower scope"]
+  W --> H
+  K -- Yes --> P["Extract caption cues, image OCR and visible evidence separately"]
   P --> S["Score 12 archetypes by modality and post"]
   S --> E{"Evidence usable and traceable?"}
   E -- No --> U["Abstain or send item to reviewer"]

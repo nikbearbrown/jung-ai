@@ -2,6 +2,10 @@
 
 **Status:** documentation for a reported local n8n prototype; no workflow export or scoring prompt is checked in and this entry does not verify a run.
 
+## Workflow diagram
+
+The diagram records the reported prototype path; its payloads and failure behavior have not been verified.
+
 ```mermaid
 flowchart LR
   I["Operator submits copy"] --> W["n8n webhook"]

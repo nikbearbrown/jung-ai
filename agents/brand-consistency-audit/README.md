@@ -4,6 +4,37 @@
 
 Jung AI can ask two questions about the same piece without combining their answers. **Archetype** interprets what the content expresses against 12 curated anchors. **Consistency** measures how typical its style is relative to comparable published work. A familiar archetype can still be expressed in an unusual brand voice, and brand-consistent work can express more than one archetype.
 
+## Workflow diagram
+
+This diagram describes the proposed workflow. Text and image measurements, optional peer comparisons, and archetype interpretation remain separate through human review.
+
+```mermaid
+flowchart TD
+  A["Operator supplies draft or approved post"] --> B["Select brand canon, channel, format, language and era"]
+  B --> C["Version approved references and record provenance, permissions and coverage"]
+  C --> D["Group duplicates and split by campaign or time for calibration and evaluation"]
+  D --> T["Measure text style with a pinned interpretable baseline"]
+  D --> I["Measure available image style separately from subject matter"]
+  T --> Q{"Enough comparable reference data for this measurement?"}
+  I --> Q
+  Q -- No --> U["Report insufficient reference data and coverage gaps"]
+  Q -- Yes --> F["Report own-brand rank, sample counts, ties and feature deviations"]
+  F --> P{"Optional peer comparison requested?"}
+  P -- No --> R["Assemble separate findings and supporting evidence"]
+  P -- Yes --> K{"Comparable peer and category references available?"}
+  K -- No --> U
+  K -- Yes --> V["Benchmark peers against category examples with held-out evaluation"]
+  V --> N["Report supported peer resemblance or no clear match"]
+  N --> R
+  U --> R
+  B --> H["Interpret archetypes with separate curated anchors and rubric"]
+  H --> J["Return archetype evidence and reading, or abstain"]
+  J --> R
+  R --> E["Human reviews own-brand fit, optional peer result and archetype interpretation"]
+```
+
+Missing or unsupported images leave image style unassessed; they do not block a supported text result. A language model may explain measured deviations but cannot change the measurements. Review produces findings, with no automatic rewriting or posting.
+
 ## Pipeline
 
 1. **Scope the comparison.** An operator supplies the draft or approved company post, selects the brand canon and comparison channel, format, language and era. Reuse the approved post-level handoff from the [company social audit](../company-social-archetype-audit/) when available. Separate written brand guidelines (intent) from published work (observed behavior).
