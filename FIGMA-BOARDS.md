@@ -38,3 +38,8 @@ rendered from each `README.md` (pandoc, then Chrome print, then PNG), pushed to 
 `figma-board-assets` branch, and dropped onto new boards by script. The board layouts are in
 `boards2.json` on that branch. Two boards (the visualization board and Assignment 2) were made
 first with a looser layout, so their items sit further apart.
+
+## Build your own copies
+
+To make these boards on your own Figma account with the Figma connector, with editable text in
+place of page images, follow [`figma/README.md`](figma/README.md).

@@ -147,6 +147,7 @@ build the world that personality lives in.
 | [research/expert-mappings/](research/expert-mappings/) | 177 brand-to-archetype assignments transcribed from 12 published archetype wheels |
 | [research/brand-breakdowns/](research/brand-breakdowns/) | Do the published mappings hold? Nike, NASA, Apple and Dove scored on their own text, by genre and over time, plus the published evidence |
 | [research/blend-visualizations/](research/blend-visualizations/) | Ways to show a blend and its change over time: Nightingale roses, stacked shares, rank charts, dot-and-range, an interactive explorer |
+| [figma/](figma/) | Rebuild every board on your own Figma: what to install, and one paste-ready prompt per board for the Figma connector |
 
 The first six files in `docs/` were transcribed on 30 November 2026 from the two Figma files linked at the top.
 The Figma files are the source; if they change, these files need updating.
