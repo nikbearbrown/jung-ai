@@ -112,7 +112,7 @@ def main():
     for slug, name, folders, writeup in BOARDS:
         text, n_graphics, n_diagrams = prompt(slug, name, folders, writeup)
         (OUT / f"{slug}.md").write_text(text)
-        rows.append(f"| {name} | [`prompts/{slug}.md`](prompts/{slug}.md) | {n_diagrams} | {n_graphics} |")
+        rows.append(f"| {name} | [`{slug}.md`]({slug}.md) | {n_diagrams} | {n_graphics} |")
     table = ["| Board | Prompt | Diagrams | Graphics |", "|---|---|---|---|"] + rows
     (OUT / "INDEX.md").write_text(
         "# Board prompts\n\nWritten by `figma/make_prompts.py`. Counts are read from the repo.\n\n"
