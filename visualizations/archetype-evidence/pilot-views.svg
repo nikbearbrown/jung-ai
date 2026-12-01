@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 791" role="img" aria-labelledby="title desc">
+<title id="title">Nike and NASA: brand archetype evidence in 36 selected passages</title>
+<desc id="desc">The same data in composition bars, a numeric heatmap and area-scaled rose charts. Each organization and year has nine selected excerpts. The comparison does not establish brand proportions or a trend. The companion TSV contains all values.</desc>
+<rect x="0.000" y="0.000" width="1000.000" height="791.000" rx="18" fill="#f1f2ec"/>
+<text x="36.000" y="37.000" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#4e605d" text-anchor="start">JUNG AI  /  VISUALIZATION STUDY 01</text>
+<text x="36.000" y="73.000" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#192524" text-anchor="start">One brand can tell more than one story</text>
+<text x="36.000" y="101.000" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#4e605d" text-anchor="start">36 selected passages from 12 official pages  ·  Nine per organization and year  ·  No population or trend estimate</text>
+<rect x="30.000" y="120.000" width="940.000" height="198.000" rx="12" fill="#ffffff"/>
+<text x="50.000" y="150.000" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#192524" text-anchor="start">01  /  Composition bars</text>
+<text x="50.000" y="173.000" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#4e605d" text-anchor="start">Read across each bar to see the mix. Segment widths are shares of all selected passages.</text>
+<text x="50.000" y="202.000" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#192524" text-anchor="start">Nike 2024</text>
+<rect x="173.000" y="186.000" width="251.667" height="24.000" rx="0" fill="#a53b54"/>
+<text x="299.333" y="202.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Hero 33%</text>
+<rect x="425.667" y="186.000" width="335.889" height="24.000" rx="0" fill="#7551a3"/>
+<text x="594.111" y="202.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Creator 44%</text>
+<rect x="762.556" y="186.000" width="83.222" height="24.000" rx="0" fill="#ae630d"/>
+<text x="804.667" y="202.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Lover 11%</text>
+<rect x="846.778" y="186.000" width="83.222" height="24.000" rx="0" fill="#64748b"/>
+<text x="888.889" y="202.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Unclear 11%</text>
+<text x="50.000" y="232.000" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#192524" text-anchor="start">Nike 2025</text>
+<rect x="173.000" y="216.000" width="420.111" height="24.000" rx="0" fill="#a53b54"/>
+<text x="383.556" y="232.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Hero 56%</text>
+<rect x="594.111" y="216.000" width="167.444" height="24.000" rx="0" fill="#7551a3"/>
+<text x="678.333" y="232.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Creator 22%</text>
+<rect x="762.556" y="216.000" width="83.222" height="24.000" rx="0" fill="#994420"/>
+<text x="804.667" y="232.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Rebel 11%</text>
+<rect x="846.778" y="216.000" width="83.222" height="24.000" rx="0" fill="#52712b"/>
+<text x="888.889" y="232.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Everyman 11%</text>
+<text x="50.000" y="262.000" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#192524" text-anchor="start">NASA 2024</text>
+<rect x="173.000" y="246.000" width="167.444" height="24.000" rx="0" fill="#087e76"/>
+<text x="257.222" y="262.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Explorer 22%</text>
+<rect x="341.444" y="246.000" width="251.667" height="24.000" rx="0" fill="#346193"/>
+<text x="467.778" y="262.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Sage 33%</text>
+<rect x="594.111" y="246.000" width="167.444" height="24.000" rx="0" fill="#7551a3"/>
+<text x="678.333" y="262.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Creator 22%</text>
+<rect x="762.556" y="246.000" width="83.222" height="24.000" rx="0" fill="#577803"/>
+<text x="804.667" y="262.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Care 11%</text>
+<rect x="846.778" y="246.000" width="83.222" height="24.000" rx="0" fill="#64748b"/>
+<text x="888.889" y="262.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Unclear 11%</text>
+<text x="50.000" y="292.000" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#192524" text-anchor="start">NASA 2025</text>
+<rect x="173.000" y="276.000" width="83.222" height="24.000" rx="0" fill="#a53b54"/>
+<text x="215.111" y="292.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Hero 11%</text>
+<rect x="257.222" y="276.000" width="167.444" height="24.000" rx="0" fill="#087e76"/>
+<text x="341.444" y="292.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Explorer 22%</text>
+<rect x="425.667" y="276.000" width="335.889" height="24.000" rx="0" fill="#346193"/>
+<text x="594.111" y="292.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Sage 44%</text>
+<rect x="762.556" y="276.000" width="167.444" height="24.000" rx="0" fill="#7551a3"/>
+<text x="846.778" y="292.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Creator 22%</text>
+<rect x="30.000" y="332.000" width="940.000" height="222.000" rx="12" fill="#ffffff"/>
+<text x="50.000" y="362.000" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#192524" text-anchor="start">02  /  Evidence heatmap</text>
+<text x="50.000" y="385.000" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#4e605d" text-anchor="start">Find the same archetype across periods. Zero means no primary label in these excerpts.</text>
+<text x="219.000" y="414.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#4e605d" text-anchor="middle">Hero</text>
+<text x="50.000" y="439.000" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#192524" text-anchor="start">Nike 2024</text>
+<rect x="180.000" y="421.000" width="78.000" height="25.000" rx="3" fill="#b66478"/>
+<text x="219.000" y="438.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">33%</text>
+<text x="50.000" y="468.000" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#192524" text-anchor="start">Nike 2025</text>
+<rect x="180.000" y="450.000" width="78.000" height="25.000" rx="3" fill="#a53b54"/>
+<text x="219.000" y="467.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">56%</text>
+<text x="50.000" y="497.000" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#192524" text-anchor="start">NASA 2024</text>
+<rect x="180.000" y="479.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="219.000" y="496.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<text x="50.000" y="526.000" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#192524" text-anchor="start">NASA 2025</text>
+<rect x="180.000" y="508.000" width="78.000" height="25.000" rx="3" fill="#d0a0ab"/>
+<text x="219.000" y="525.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">11%</text>
+<text x="302.000" y="414.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#4e605d" text-anchor="middle">Explorer</text>
+<rect x="263.000" y="421.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="302.000" y="438.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="263.000" y="450.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="302.000" y="467.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="263.000" y="479.000" width="78.000" height="25.000" rx="3" fill="#5ea9a4"/>
+<text x="302.000" y="496.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">22%</text>
+<rect x="263.000" y="508.000" width="78.000" height="25.000" rx="3" fill="#5ea9a4"/>
+<text x="302.000" y="525.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">22%</text>
+<text x="385.000" y="414.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#4e605d" text-anchor="middle">Sage</text>
+<rect x="346.000" y="421.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="385.000" y="438.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="346.000" y="450.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="385.000" y="467.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="346.000" y="479.000" width="78.000" height="25.000" rx="3" fill="#5f82a8"/>
+<text x="385.000" y="496.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">33%</text>
+<rect x="346.000" y="508.000" width="78.000" height="25.000" rx="3" fill="#48709d"/>
+<text x="385.000" y="525.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">44%</text>
+<text x="468.000" y="414.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#4e605d" text-anchor="middle">Creator</text>
+<rect x="429.000" y="421.000" width="78.000" height="25.000" rx="3" fill="#8262ab"/>
+<text x="468.000" y="438.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">44%</text>
+<rect x="429.000" y="450.000" width="78.000" height="25.000" rx="3" fill="#a38cc0"/>
+<text x="468.000" y="467.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">22%</text>
+<rect x="429.000" y="479.000" width="78.000" height="25.000" rx="3" fill="#a38cc0"/>
+<text x="468.000" y="496.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">22%</text>
+<rect x="429.000" y="508.000" width="78.000" height="25.000" rx="3" fill="#a38cc0"/>
+<text x="468.000" y="525.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">22%</text>
+<text x="551.000" y="414.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#4e605d" text-anchor="middle">Lover</text>
+<rect x="512.000" y="421.000" width="78.000" height="25.000" rx="3" fill="#d4b28c"/>
+<text x="551.000" y="438.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">11%</text>
+<rect x="512.000" y="450.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="551.000" y="467.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="512.000" y="479.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="551.000" y="496.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="512.000" y="508.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="551.000" y="525.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<text x="634.000" y="414.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#4e605d" text-anchor="middle">Rebel</text>
+<rect x="595.000" y="421.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="634.000" y="438.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="595.000" y="450.000" width="78.000" height="25.000" rx="3" fill="#caa494"/>
+<text x="634.000" y="467.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">11%</text>
+<rect x="595.000" y="479.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="634.000" y="496.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="595.000" y="508.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="634.000" y="525.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<text x="717.000" y="414.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#4e605d" text-anchor="middle">Everyman</text>
+<rect x="678.000" y="421.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="717.000" y="438.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="678.000" y="450.000" width="78.000" height="25.000" rx="3" fill="#aab899"/>
+<text x="717.000" y="467.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">11%</text>
+<rect x="678.000" y="479.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="717.000" y="496.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="678.000" y="508.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="717.000" y="525.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<text x="800.000" y="414.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#4e605d" text-anchor="middle">Caregiver</text>
+<rect x="761.000" y="421.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="800.000" y="438.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="761.000" y="450.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="800.000" y="467.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="761.000" y="479.000" width="78.000" height="25.000" rx="3" fill="#adbb87"/>
+<text x="800.000" y="496.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">11%</text>
+<rect x="761.000" y="508.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="800.000" y="525.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<text x="883.000" y="414.000" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#4e605d" text-anchor="middle">Unclear</text>
+<rect x="844.000" y="421.000" width="78.000" height="25.000" rx="3" fill="#b2bac4"/>
+<text x="883.000" y="438.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">11%</text>
+<rect x="844.000" y="450.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="883.000" y="467.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="844.000" y="479.000" width="78.000" height="25.000" rx="3" fill="#b2bac4"/>
+<text x="883.000" y="496.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">11%</text>
+<rect x="844.000" y="508.000" width="78.000" height="25.000" rx="3" fill="#f2f2f2"/>
+<text x="883.000" y="525.000" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#192524" text-anchor="middle">0%</text>
+<rect x="30.000" y="568.000" width="940.000" height="201.000" rx="12" fill="#ffffff"/>
+<text x="50.000" y="598.000" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#192524" text-anchor="start">03  /  Nightingale-style roses</text>
+<text x="50.000" y="620.000" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#4e605d" text-anchor="start">Same angle per archetype. Wedge area is proportional to share; all circles use the same scale.</text>
+<circle cx="160" cy="688" r="42.000" fill="none" stroke="#dce5e1"/>
+<circle cx="160" cy="688" r="59.397" fill="none" stroke="#dce5e1"/>
+<path d="M 160 688 L 205.748 671.903 A 48.497 48.497 0 0 1 208.271 692.681 Z" fill="#a53b54"><title>Nike 2024: Hero 3/9</title></path>
+<path d="M 160 688 L 159.323 715.992 A 28.000 28.000 0 0 1 147.591 713.100 Z" fill="#ae630d"><title>Nike 2024: Lover 1/9</title></path>
+<path d="M 160 688 L 104.261 693.405 A 56.000 56.000 0 0 1 107.175 669.413 Z" fill="#7551a3"><title>Nike 2024: Creator 4/9</title></path>
+<path d="M 160 688 L 141.944 666.599 A 28.000 28.000 0 0 1 152.644 660.983 Z" fill="#64748b"><title>Nike 2024: Unclear 1/9</title></path>
+<text x="160.000" y="754.000" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#192524" text-anchor="middle">Nike 2024</text>
+<circle cx="385" cy="688" r="42.000" fill="none" stroke="#dce5e1"/>
+<circle cx="385" cy="688" r="59.397" fill="none" stroke="#dce5e1"/>
+<path d="M 385 688 L 444.061 667.219 A 62.610 62.610 0 0 1 447.318 694.043 Z" fill="#a53b54"><title>Nike 2025: Hero 5/9</title></path>
+<path d="M 385 688 L 412.706 692.046 A 28.000 28.000 0 0 1 408.421 703.344 Z" fill="#994420"><title>Nike 2025: Rebel 1/9</title></path>
+<path d="M 385 688 L 397.409 713.100 A 28.000 28.000 0 0 1 385.677 715.992 Z" fill="#52712b"><title>Nike 2025: Everyman 1/9</title></path>
+<path d="M 385 688 L 345.587 691.822 A 39.598 39.598 0 0 1 347.647 674.857 Z" fill="#7551a3"><title>Nike 2025: Creator 2/9</title></path>
+<text x="385.000" y="754.000" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#192524" text-anchor="middle">Nike 2025</text>
+<circle cx="610" cy="688" r="42.000" fill="none" stroke="#dce5e1"/>
+<circle cx="610" cy="688" r="59.397" fill="none" stroke="#dce5e1"/>
+<path d="M 610 688 L 620.403 649.793 A 39.598 39.598 0 0 1 635.534 657.735 Z" fill="#087e76"><title>NASA 2024: Explorer 2/9</title></path>
+<path d="M 610 688 L 643.028 652.487 A 48.497 48.497 0 0 1 654.917 669.712 Z" fill="#346193"><title>NASA 2024: Sage 3/9</title></path>
+<path d="M 610 688 L 586.579 703.344 A 28.000 28.000 0 0 1 582.294 692.046 Z" fill="#577803"><title>NASA 2024: Caregiver 1/9</title></path>
+<path d="M 610 688 L 570.587 691.822 A 39.598 39.598 0 0 1 572.647 674.857 Z" fill="#7551a3"><title>NASA 2024: Creator 2/9</title></path>
+<path d="M 610 688 L 591.944 666.599 A 28.000 28.000 0 0 1 602.644 660.983 Z" fill="#64748b"><title>NASA 2024: Unclear 1/9</title></path>
+<text x="610.000" y="754.000" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#192524" text-anchor="middle">NASA 2024</text>
+<circle cx="835" cy="688" r="42.000" fill="none" stroke="#dce5e1"/>
+<circle cx="835" cy="688" r="59.397" fill="none" stroke="#dce5e1"/>
+<path d="M 835 688 L 845.403 649.793 A 39.598 39.598 0 0 1 860.534 657.735 Z" fill="#087e76"><title>NASA 2025: Explorer 2/9</title></path>
+<path d="M 835 688 L 873.137 646.993 A 56.000 56.000 0 0 1 886.866 666.883 Z" fill="#346193"><title>NASA 2025: Sage 4/9</title></path>
+<path d="M 835 688 L 861.413 678.707 A 28.000 28.000 0 0 1 862.869 690.702 Z" fill="#a53b54"><title>NASA 2025: Hero 1/9</title></path>
+<path d="M 835 688 L 795.587 691.822 A 39.598 39.598 0 0 1 797.647 674.857 Z" fill="#7551a3"><title>NASA 2025: Creator 2/9</title></path>
+<text x="835.000" y="754.000" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#192524" text-anchor="middle">NASA 2025</text>
+</svg>

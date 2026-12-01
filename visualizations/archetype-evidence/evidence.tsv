@@ -1,0 +1,37 @@
+source_id	passage	locator	primary	alternate	evidence_paraphrase
+nike-win	a	Opening body paragraph	Hero		Elite competitors are driven by victory; pursuing it is presented as inspiration for athletes.
+nike-win	b	Second body paragraph	Hero	Rebel	The path to the top is framed in terms of grit, determination and sacrifice; the writer also rejects apologizing for wanting victory.
+nike-win	c	Chief marketing officer quote following film launch details	Hero		The central story is what it takes to excel and leave a legacy.
+nike-jam	a	Body paragraph on six years of development	Creator	Sage	The copy foregrounds a purpose-built shoe developed through years of sport-lab testing and input from dancers.
+nike-jam	b	Paragraph beginning with design for durability and mobility	Creator		Apparel is reworked with reinforcement in high-wear areas and changes to how it moves.
+nike-jam	c	Paragraph on Futura's past work	Creator		Artwork, studio motifs and signature elements are turned into new clothing designs.
+nike-paris	a	Jacquemus quote about the film as an ode to Paris	Lover	Creator	The designer describes a romantic attachment to Paris, its beauty and the artistic feeling of the city.
+nike-paris	b	Paragraph describing the pieces and Air Max design	Creator	Lover	The text describes reshaping familiar clothing and reworking a classic sole with a distinct design.
+nike-paris	c	Final paragraph with collection availability	Unclear		Retail channels and release dates provide logistics without an evident narrative motive.
+nike-so-win	a	Headline section and opening lines about what women are told	Rebel	Hero	Repeated prohibitions about how women athletes are expected to behave set up defiance of those norms.
+nike-so-win	b	Final body paragraph before the Jordan Chiles quote	Hero		Confidence and athletic achievements are framed as proof of what effort and self-belief can accomplish.
+nike-so-win	c	Jordan Chiles quote	Hero		Winning is framed as overcoming obstacles and discovering one's ability, not just medals.
+nike-why	a	Body paragraph on the audience's fear of trying	Hero		The salient obstacle is the fear of failure and the challenge is to keep trying anyway.
+nike-why	b	Paragraph describing greatness as a choice	Hero		Choosing to begin is portrayed as the first act of courage.
+nike-why	c	Paragraph on the original Walt Stack ad	Everyman	Hero	The origin story stresses that sport welcomes people across ages and backgrounds, including an older everyday runner.
+nike-kit	a	Lead paragraph on the integrated kit	Creator	Hero	The performance challenge is approached by inventing a coordinated set of bespoke equipment.
+nike-kit	b	The Nike Fly Suit opening paragraph	Creator	Sage	Designers make a new suit for a specific aerodynamic problem and explain the effects of air resistance.
+nike-kit	c	Paragraph introducing three innovations via race decisions	Hero	Creator	The story frames a runner's ambitious personal goal around small, deliberate performance decisions.
+nasa-europa	a	Mission goal paragraph	Explorer	Sage	The framing is a first visit to investigate a possible habitat beneath an unfamiliar icy world.
+nasa-europa	b	Virtual guest invitation	Explorer	Everyman	The public is invited to join the launch as virtual travelers and receive a commemorative passport mark.
+nasa-europa	c	Online Events paragraph	Unclear		The passage directs readers to listings and streaming information.
+nasa-temp24	a	Lead body paragraph	Sage		NASA scientists state the global temperature finding and compare it with a named historical baseline.
+nasa-temp24	b	Reference to investigating volcanic influence	Sage		The report considers whether a major eruption might help explain part of the observed temperature pattern.
+nasa-temp24	c	NASA administrator quote after the lead	Caregiver	Sage	The speaker frames data access as a way to reduce climate risks and support resilient communities.
+nasa-rollout	a	First paragraph of special report	Creator		A purpose-built aircraft debuts as a means of making quieter supersonic travel possible.
+nasa-rollout	b	Deputy Administrator pull quote	Creator	Magician	The aircraft is presented as the result of a collective ambition to redesign the future of supersonic flight.
+nasa-rollout	c	Quesst Mission paragraph	Sage	Creator	The team's stated next task is to gather evidence on whether the technology can make overland supersonic flight viable.
+nasa-firefly	a	Lead body paragraph	Explorer	Sage	Instruments heading to the Moon are part of learning about a new destination and preparing for future crews.
+nasa-firefly	b	Deputy Administrator quote	Explorer		The landing mission is framed as a step in sustained exploration of the Moon and eventually Mars.
+nasa-firefly	c	Paragraph beginning with planned lunar tests	Creator	Sage	The emphasis moves to testing tools for drilling, sampling, navigation, computing and dust mitigation.
+nasa-temp25	a	Lead body paragraph	Sage		A measurement-based result identifies 2024 as the warmest in the agency's record.
+nasa-temp25	b	Paragraph with annual baseline threshold and uncertainty	Sage		The report explains how mathematical uncertainty qualifies the annual estimate.
+nasa-temp25	c	Paragraph pointing readers to GISS data and methods	Sage		Readers are directed to both the measurements and the procedure behind the published finding.
+nasa-firstflight	a	Paragraph on cockpit and external vision system	Creator		A no-front-window cockpit is made usable with a specifically designed camera and display system.
+nasa-firstflight	b	Pilot takeoff narrative	Hero		The passage foregrounds the test pilot's composure, preparation and execution during a rare first flight.
+nasa-firstflight	c	Paragraph on collecting community sound responses	Sage	Caregiver	The program will collect ground measurements and residents' reports to inform a noise standard.

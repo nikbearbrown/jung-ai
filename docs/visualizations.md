@@ -2,7 +2,7 @@
 
 Suggested 30 November 2026. Nobody's copy is all one archetype. A brand or a person is a
 combination, and the current result screens show only the top two. These are ways to show the whole
-blend. None is designed or built yet.
+blend. These are visualization prototypes, not shipped screens.
 
 ## One decision comes first
 
@@ -16,7 +16,7 @@ What do the twelve numbers mean?
   what Mixed and Confused mean. Good for the wheel.
 
 The wheel works with either. The blend bar needs shares. Independent scores are the more honest
-fit for the Single, Mixed and Confused labels, and shares can be derived from them for display.
+fit for the Single, Mixed and Confused labels, and a separate passage-level count can be used to show a blend. Do not normalize scores into percentages and label them as measured text prevalence.
 
 ## The suggestions
 
@@ -66,3 +66,7 @@ scores. Drag any of them onto a Figma or FigJam canvas and it arrives as editabl
 ![The archetype wheel as Single, Mixed and Confused](../visualizations/01-archetype-wheel-three-labels.svg)
 
 ![Intended against actual](../visualizations/03-intended-vs-actual.svg)
+
+## Evidence-backed visualization pilot
+
+[Compare Nike and NASA in three views](../visualizations/archetype-evidence/): composition bars, a heatmap, and Nightingale-style polar-area roses. The source registry and annotated passages let you check each count. The earlier SVGs above use illustrative scores; the pilot uses selected passages from dated official pages.
