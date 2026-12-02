@@ -63,7 +63,8 @@ def prompt(slug, name, folders, writeup):
         "",
         "````text",
         "Build one FigJam board on my own Figma account with the Figma MCP server.",
-        "You are in a local clone of github.com/nikbearbrown/jung-ai.",
+        "You are in a local clone of github.com/nikbearbrown/jung-ai. If figma/README.md is not in the"
+        " current folder, stop and ask me where the clone is.",
         "",
         f"Board name: {name}",
         f"Write-up to follow: {writeup}",

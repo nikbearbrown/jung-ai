@@ -110,6 +110,12 @@ its link and what you could not place, and wait for me to say "next".
   steps. Boards with many graphics will take longer. It uses a fair amount of a Claude plan; build
   one or two boards in a sitting, not sixteen.
 - **Two Figma entries can exist.** See step 3 of the setup.
+- **The sign-in does not last.** In testing on 1 and 2 December 2026 it lapsed within a day, and
+  once within minutes while two Claude Code sessions were using Figma at the same time. Use one
+  session at a time, and expect to sign in again at the start of a sitting. If Claude says the
+  Figma token expired, type `/mcp`, sign in again, and tell it to carry on.
+- **Start Claude Code inside the repo folder.** A run started from another folder could not find
+  the files and had to go looking for the repo.
 - **Two plans means a question.** If your account has more than one Figma plan (for example a
   personal one and a school one), Claude asks which to use. Answer with the plan name.
 - **A new board could be opened by link without logging in.** That is how the test board behaved on

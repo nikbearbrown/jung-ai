@@ -4,7 +4,7 @@ Paste everything in the box into Claude Code, opened in your clone of this repo.
 
 ````text
 Build one FigJam board on my own Figma account with the Figma MCP server.
-You are in a local clone of github.com/nikbearbrown/jung-ai.
+You are in a local clone of github.com/nikbearbrown/jung-ai. If figma/README.md is not in the current folder, stop and ask me where the clone is.
 
 Board name: Jung AI – A10 Brand Storytelling
 Write-up to follow: assignments/10-brand-storytelling/README.md
